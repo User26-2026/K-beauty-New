@@ -1,22 +1,30 @@
 {
-  "fetched_at": "2026-12-03T07:20:34.719316Z",
+  "fetched_at": "2026-12-04T06:35:42.297946Z",
   "errors": [
     [
+      "sales",
+      "HTTPSConnectionPool(host='statistics-api.wildberries.ru', port=443): Max retries exceeded with url: /api/v1/supplier/sales?dateFrom=2026-10-05&flag=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='statistics-api.wildberries.ru', port=443) at 0x7815d1288a10>, 'Connection to statistics-api.wildberries.ru timed out. (connect timeout=60)'))"
+    ],
+    [
       "stocks",
-      "404 Client Error: Not Found for url: https://statistics-api.wildberries.ru/api/v1/supplier/stocks?dateFrom=2026-11-30"
+      "HTTPSConnectionPool(host='statistics-api.wildberries.ru', port=443): Max retries exceeded with url: /api/v1/supplier/stocks?dateFrom=2026-12-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='statistics-api.wildberries.ru', port=443) at 0x7815d12a6a10>, 'Connection to statistics-api.wildberries.ru timed out. (connect timeout=60)'))"
+    ],
+    [
+      "orders",
+      "HTTPSConnectionPool(host='statistics-api.wildberries.ru', port=443): Max retries exceeded with url: /api/v1/supplier/orders?dateFrom=2026-10-05&flag=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='statistics-api.wildberries.ru', port=443) at 0x7815d1276b10>, 'Connection to statistics-api.wildberries.ru timed out. (connect timeout=60)'))"
     ],
     [
       "report_detail",
-      "404 Client Error: Not Found for url: https://statistics-api.wildberries.ru/api/v1/supplier/reportDetailByPeriod?dateFrom=2026-11-03&dateTo=2026-12-03&rrdid=0"
+      "HTTPSConnectionPool(host='statistics-api.wildberries.ru', port=443): Max retries exceeded with url: /api/v1/supplier/reportDetailByPeriod?dateFrom=2026-11-04&dateTo=2026-12-04&rrdid=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='statistics-api.wildberries.ru', port=443) at 0x7815d12b2dd0>, 'Connection to statistics-api.wildberries.ru timed out. (connect timeout=60)'))"
     ],
     [
       "incomes",
-      "404 Client Error: Not Found for url: https://statistics-api.wildberries.ru/api/v1/supplier/incomes?dateFrom=2026-09-04"
+      "HTTPSConnectionPool(host='statistics-api.wildberries.ru', port=443): Max retries exceeded with url: /api/v1/supplier/incomes?dateFrom=2026-09-05 (Caused by ConnectTimeoutError(<HTTPSConnection(host='statistics-api.wildberries.ru', port=443) at 0x7815d1288150>, 'Connection to statistics-api.wildberries.ru timed out. (connect timeout=60)'))"
+    ],
+    [
+      "advertising",
+      "HTTPSConnectionPool(host='advert-api.wildberries.ru', port=443): Max retries exceeded with url: /adv/v1/promotion/count (Caused by ConnectTimeoutError(<HTTPSConnection(host='advert-api.wildberries.ru', port=443) at 0x7815d12b53d0>, 'Connection to advert-api.wildberries.ru timed out. (connect timeout=60)'))"
     ]
   ],
-  "tasks_ok": [
-    "sales",
-    "orders",
-    "advertising"
-  ]
+  "tasks_ok": []
 }
