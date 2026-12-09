@@ -1,0 +1,39 @@
+# Как настроить Claude (обычные чаты) и Cowork для K-beauty
+
+## Что в пакете
+- `instructions/1_WB.md`, `2_Ozon.md`, `3_Server.md`, `4_Dorabotki.md` — готовые инструкции для 4 проектов.
+- `skills/*.zip` — 13 скилов, каждый отдельным архивом.
+- `kbeauty-agent-plugin.zip` — плагин для Cowork (все скилы + слэш-команды).
+
+## Шаг 1. Коннекторы (один раз на аккаунт)
+claude.ai → Settings → Connectors: Google Drive, Google Sheets, Google Docs — подключены и включены.
+
+## Шаг 2. Скилы (один раз на аккаунт)
+claude.ai → Settings → Capabilities → Skills → Upload skill → по очереди загрузить каждый zip из папки `skills/`.
+Скилы срабатывают сами по смыслу запроса во всех чатах и проектах.
+
+## Шаг 3. Четыре проекта (claude.ai или Claude Desktop → Projects → New project)
+| Проект | Инструкция (вставить в Instructions целиком) |
+|---|---|
+| WB — магазин K-beauty | `instructions/1_WB.md` |
+| Ozon — магазин KOREADOM | `instructions/2_Ozon.md` |
+| Сервер wb-agent | `instructions/3_Server.md` |
+| Доработки агента | `instructions/4_Dorabotki.md` |
+
+В каждом проекте:
+1. Instructions → вставить текст файла целиком.
+2. Files → Add from Google Drive → папка «K-Beauty агент» → «Данные» (юнит-модель, приоритеты, Ракета). Для WB дополнительно можно загрузить с компьютера ОСТАТКИ_КОРЕЯ_03.06.xlsx и нужные прайсы (они большие, в Drive их нет).
+3. В чате включить коннекторы Google Sheets / Drive / Docs (значок коннекторов под полем ввода).
+4. Для «Доработки агента» и «Сервер wb-agent» — подключить GitHub (Add from GitHub → User26-2026/K-beauty-New или User26-2026/wb-agent), если коннектор GitHub есть.
+
+Первое сообщение для проверки в каждом проекте: «Проверь доступ: открой Журнал агента ВБ и лист „Claude — Источники данных“, скажи, чего не хватает».
+
+## Шаг 4. Cowork (Claude Desktop)
+1. Скачать репозиторий: github.com/User26-2026/K-beauty-New → ветка claude/influencer-analysis → Code → Download ZIP → распаковать (или git clone).
+2. Cowork → Plugins → Upload → `kbeauty-agent-plugin.zip`.
+3. Cowork → новый проект/задача → выбрать распакованную папку K-beauty-New.
+4. Проверить, что включены коннекторы Google Sheets / Drive / Docs.
+5. Команды: /svodka, /svodka-dnya, /unitka, /seo, /reklama, /sklady, /ozon, /nelikvid, /otvety, /kontrol.
+
+## Что уже работает без вас
+8 запланированных задач в облачном Claude Code пишут в Журнал (листы «Claude — …», «Сводки», очереди ответов). Дублировать их в Cowork не нужно. Но каждой задаче надо один раз включить коннекторы: claude.ai → Code → Scheduled → задача → Connectors → Google Sheets, Docs, Drive.

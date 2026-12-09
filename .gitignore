@@ -5,3 +5,4 @@ outputs_tmp/
 *.zip
 ~$*.xlsx
 outputs/briefs/
+outputs/claude_projects/
