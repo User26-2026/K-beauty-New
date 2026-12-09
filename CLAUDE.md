@@ -77,6 +77,37 @@
 - Из облачного контейнера Claude хосты WB закрыты — работаем с данными,
   которые закоммитил сбор.
 
+## Google Таблицы и задачи по расписанию
+
+- «K-Beauty — отчёты агента» — `16F-iUxrwnfGGcvrGV8RuI8WBQ7MZfJ1v5FM_JqxGK0A`,
+  https://docs.google.com/spreadsheets/d/16F-iUxrwnfGGcvrGV8RuI8WBQ7MZfJ1v5FM_JqxGK0A
+  Листы: Сводка дня, Реклама, Склады, Ozon, Неликвид, Сбор данных, Источники данных.
+  Папка Drive «K-Beauty агент» — https://drive.google.com/drive/folders/1xQEmUit7f91JRSECHnrZVYwQa3No8MI_
+- «Журнал агента ВБ» (сервер wb-agent) — `16ZhIG3RdXFerfMw9Gu7Zpd1MAMcJyHaCJIK9SO2nq4w`,
+  https://docs.google.com/spreadsheets/d/16ZhIG3RdXFerfMw9Gu7Zpd1MAMcJyHaCJIK9SO2nq4w
+  Листы и колонки — в скиле `wb-agent-server`.
+- Регламенты сервера (Google Docs, `https://docs.google.com/document/d/<ID>`):
+  реклама `1MgTAUU9Q4caV1w3WwYXjqW073XcIKO2RWYusr4mRJMA`,
+  отзывы и вопросы `1A9PnaTCmlUIWbLI2cuxrJfORtqH3noit9MA5pdfLNHk`,
+  юнитка и план `16ToGeqeUrD3NdUwpTow0oF3IlearyrShZstH9Ie0avA`,
+  поставки `1hmo61S4SkD7EQ9NunuVfxHCQ_8a9My2r_DXQyHzXIlU`.
+
+Облачные задачи Claude Code (claude.ai → Code → Scheduled), время МСК:
+
+| Задача | Когда | Куда пишет |
+|---|---|---|
+| WB: утренняя сводка | пн–сб 09:23 | отчёты → «Сводка дня» |
+| Черновики ответов на отзывы и вопросы (WB + Ozon) | 09:21, 13:21, 17:21, 20:21 | журнал → «Очередь ответов» |
+| Сводка дня в «Журнал агента ВБ» (для Telegram) | ежедневно 20:40 | журнал → «Сводки»; сервер шлёт в Telegram в 21:00 |
+| WB: реклама за неделю | пн 10:13 | отчёты → «Реклама» |
+| WB: склады и локальность | пн 10:47 | отчёты → «Склады» |
+| Ozon: тарифы, юнитка, реклама | ср 12:17 | отчёты → «Ozon» |
+| WB: неликвид и хранение | 1-го числа 11:43 | отчёты → «Неликвид» |
+| Контроль: проверка работы агентов и сбора данных | ежедневно 21:37 | отчёты → «Сбор данных» |
+
+Коннекторы Google Sheets/Drive/Docs к задаче подключает владелец вручную:
+claude.ai → Code → Scheduled → задача → Connectors. Через API они не подключаются.
+
 ## Цвета приоритетов
 
 - Зеленый = приоритет 1, запуск в первую очередь.
