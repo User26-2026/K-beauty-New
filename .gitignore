@@ -4,3 +4,4 @@ __pycache__/
 outputs_tmp/
 *.zip
 ~$*.xlsx
+outputs/briefs/
