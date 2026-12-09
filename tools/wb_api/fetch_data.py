@@ -1,9 +1,14 @@
 """Сбор данных из WB API (только чтение) → data/wb_api/.
 
 Из GitHub Actions резолвятся:
-  - statistics-api.wildberries.ru (продажи, заказы, остатки, фин.отчёт)
-  - advert-api.wildberries.ru   (рекламные кампании, ставки, статистика)
+  - statistics-api.wildberries.ru      (продажи, заказы, фин.отчёт v5)
+  - seller-analytics-api.wildberries.ru (остатки по складам — отчёт warehouse_remains)
+  - supplies-api.wildberries.ru        (поставки FBW — замена старых incomes)
+  - advert-api.wildberries.ru          (рекламные кампании, ставки, статистика)
 suppliers-api.wildberries.ru не резолвится из облачных runners GitHub.
+
+Токену WB нужны категории: Статистика, Аналитика, Поставки, Продвижение
+(только чтение). Без «Аналитики» не будет остатков, без «Поставок» — поставок.
 """
 import os, json, time, datetime, requests
 from pathlib import Path
@@ -11,7 +16,13 @@ from pathlib import Path
 WB_TOKEN = os.getenv('WB_TOKEN', '')
 
 BASE_STAT  = 'https://statistics-api.wildberries.ru'
+BASE_ANALYTICS = 'https://seller-analytics-api.wildberries.ru'
+BASE_SUPPLIES  = 'https://supplies-api.wildberries.ru'
 BASE_ADV   = 'https://advert-api.wildberries.ru'
+
+# Ошибки под-запросов (реклама, запасные эндпоинты) — пишем в fetch_meta.json,
+# чтобы ежедневная сводка видела частичные сбои, а не только упавшие задачи.
+SUB_ERRORS = []
 
 OUT = Path(__file__).parent.parent.parent / 'data' / 'wb_api'
 OUT.mkdir(parents=True, exist_ok=True)
@@ -32,23 +43,39 @@ def get(base, path, params=None, retries=3):
                 time.sleep(60)
                 continue
             r.raise_for_status()
+            if r.status_code == 204 or not r.content:
+                return None  # 204 No Content — данных за период нет
             return r.json()
+        except requests.exceptions.HTTPError as e:
+            # 4xx (кроме 429) повторять бессмысленно — эндпоинт/параметры не те
+            code = e.response.status_code if e.response is not None else 0
+            if 400 <= code < 500 or attempt == retries - 1:
+                raise
+            time.sleep(2 ** attempt)
         except requests.exceptions.RequestException:
             if attempt == retries - 1:
                 raise
             time.sleep(2 ** attempt)
 
 
-def post(base, path, payload, retries=3):
+def post(base, path, payload, params=None, retries=3):
     url = base.rstrip('/') + '/' + path.lstrip('/')
     for attempt in range(retries):
         try:
-            r = requests.post(url, headers=headers(), json=payload, timeout=60)
+            r = requests.post(url, headers=headers(), params=params, json=payload, timeout=60)
             if r.status_code == 429:
                 time.sleep(60)
                 continue
             r.raise_for_status()
+            if r.status_code == 204 or not r.content:
+                return None
             return r.json()
+        except requests.exceptions.HTTPError as e:
+            # 4xx (кроме 429) повторять бессмысленно — эндпоинт/параметры не те
+            code = e.response.status_code if e.response is not None else 0
+            if 400 <= code < 500 or attempt == retries - 1:
+                raise
+            time.sleep(2 ** attempt)
         except requests.exceptions.RequestException:
             if attempt == retries - 1:
                 raise
@@ -74,7 +101,40 @@ def fetch_sales():
 
 
 def fetch_stocks():
-    """Остатки на складах."""
+    """Остатки по складам.
+
+    Старый /api/v1/supplier/stocks (statistics-api) отвечает 404 — WB его
+    отключил. Основной путь — отчёт «Остатки на складах» из Analytics API:
+    создать задание → дождаться status=done → скачать.
+    Формат ответа: список по nmId/баркоду с вложенным списком warehouses
+    [{warehouseName, quantity}]. Сохраняем как есть в stocks.json.
+    """
+    try:
+        task = get(BASE_ANALYTICS, '/api/v1/warehouse_remains', params={
+            'groupByNm': 'true', 'groupByBarcode': 'true', 'groupBySa': 'true',
+            'groupByBrand': 'true', 'groupBySubject': 'true',
+        })
+        task_id = ((task or {}).get('data') or {}).get('taskId')
+        if not task_id:
+            raise RuntimeError(f'warehouse_remains: нет taskId в ответе {str(task)[:200]}')
+        status = None
+        for _ in range(24):  # до ~2 минут (лимит статуса — 1 запрос / 5 сек)
+            time.sleep(5)
+            st = get(BASE_ANALYTICS, f'/api/v1/warehouse_remains/tasks/{task_id}/status')
+            status = ((st or {}).get('data') or {}).get('status')
+            if status == 'done':
+                break
+            if status in ('canceled', 'purged'):
+                raise RuntimeError(f'warehouse_remains: задание {status}')
+        if status != 'done':
+            raise RuntimeError(f'warehouse_remains: не дождались отчёта (status={status})')
+        data = get(BASE_ANALYTICS, f'/api/v1/warehouse_remains/tasks/{task_id}/download')
+        save('stocks', data)
+        return
+    except Exception as e:
+        SUB_ERRORS.append(('stocks_analytics', str(e)))
+        print(f'  warehouse_remains не сработал: {e} — пробую старый эндпоинт')
+    # Запасной путь — старый метод статистики (на случай, если WB его вернёт)
     data = get(BASE_STAT, '/api/v1/supplier/stocks',
                params={'dateFrom': days_ago(3)})
     save('stocks', data)
@@ -88,23 +148,50 @@ def fetch_orders():
 
 
 def fetch_report_detail():
-    """Детализированный финансовый отчёт за 30 дней.
-    rrdid=0 — начать с первой записи.
+    """Детализированный финансовый отчёт (реализация) за 30 дней.
+
+    v1 отключён (404), актуальная версия — v5. Пагинация: rrdid = rrd_id
+    последней строки предыдущей страницы, пока WB не вернёт пустой ответ (204).
+    Лимит метода — 1 запрос в минуту.
     """
-    data = get(BASE_STAT, '/api/v1/supplier/reportDetailByPeriod',
-               params={
-                   'dateFrom': days_ago(30),
-                   'dateTo': datetime.date.today().isoformat(),
-                   'rrdid': 0,
-               })
-    save('report_detail', data)
+    date_from, date_to = days_ago(30), datetime.date.today().isoformat()
+    out, rrdid = [], 0
+    for page in range(20):
+        part = get(BASE_STAT, '/api/v5/supplier/reportDetailByPeriod', params={
+            'dateFrom': date_from, 'dateTo': date_to,
+            'rrdid': rrdid, 'limit': 100000, 'period': 'daily',
+        })
+        if not part:
+            break
+        out.extend(part)
+        rrdid = part[-1].get('rrd_id') or 0
+        if len(part) < 100000 or not rrdid:
+            break
+        time.sleep(61)
+    save('report_detail', out)
 
 
 def fetch_incomes():
-    """Поставки (FBO приходы) за 90 дней."""
-    data = get(BASE_STAT, '/api/v1/supplier/incomes',
-               params={'dateFrom': days_ago(90)})
-    save('incomes', data)
+    """Поставки FBW за 90 дней.
+
+    Старый /api/v1/supplier/incomes отвечает 404. Замена — FBW Supplies API:
+    POST /api/v1/supplies со списком поставок по датам создания.
+    """
+    payload = {'dates': [{'from': days_ago(90),
+                          'till': datetime.date.today().isoformat(),
+                          'type': 'createDate'}]}
+    out, offset, limit = [], 0, 1000
+    for _ in range(20):
+        part = post(BASE_SUPPLIES, '/api/v1/supplies', payload,
+                    params={'limit': limit, 'offset': offset})
+        if not part:
+            break
+        out.extend(part if isinstance(part, list) else [part])
+        if not isinstance(part, list) or len(part) < limit:
+            break
+        offset += limit
+        time.sleep(1)
+    save('incomes', out)
 
 
 def fetch_adv_campaigns():
@@ -163,8 +250,8 @@ def fetch_adv_fullstats(ids):
     date_to = datetime.date.today().isoformat()
     # Разные поколения v3 ждут разные имена окна дат — пробуем по очереди.
     param_variants = [
+        {'beginDate': date_from, 'endDate': date_to},  # формат v3 по докам WB
         {'from': date_from, 'to': date_to},
-        {'beginDate': date_from, 'endDate': date_to},
         {'dateFrom': date_from, 'dateTo': date_to},
         {},  # только ids — некоторые версии отдают агрегат за всё время
     ]
@@ -173,11 +260,19 @@ def fetch_adv_fullstats(ids):
         chunk = ids[i:i + 100]
         base = {'ids': ','.join(str(c) for c in chunk)}
         part = None
+        last_err = None
         for extra in param_variants:
-            part = get(BASE_ADV, '/adv/v3/fullstats', params={**base, **extra})
+            try:
+                part = get(BASE_ADV, '/adv/v3/fullstats', params={**base, **extra})
+            except Exception as e:  # 400 на чужие имена параметров — пробуем дальше
+                last_err, part = e, None
+                time.sleep(20)
+                continue
             if part:  # непустой ответ — параметры подошли
                 print(f'    fullstats params ok: {list(extra) or "ids-only"}')
                 break
+        if not part and last_err:
+            SUB_ERRORS.append(('adv_fullstats', str(last_err)))
         if isinstance(part, list):
             out.extend(part)
         elif part:
@@ -258,6 +353,7 @@ def fetch_advertising():
         except Exception as e:
             print(f'  err {label}: {e}')
             sub_errors.append((label, str(e)))
+            SUB_ERRORS.append((label, str(e)))
     if sub_errors:
         # Сигнализируем наверх, но только если упало вообще всё рекламное.
         if len(sub_errors) == len(sub_tasks):
@@ -293,6 +389,7 @@ if __name__ == '__main__':
         'fetched_at': datetime.datetime.utcnow().isoformat() + 'Z',
         'errors': errors,
         'tasks_ok': [t[0] for t in TASKS if t[0] not in {e[0] for e in errors}],
+        'sub_errors': SUB_ERRORS,
     }
     (OUT / 'fetch_meta.json').write_text(json.dumps(meta, ensure_ascii=False, indent=2))
 

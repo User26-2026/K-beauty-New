@@ -1,3 +1,19 @@
+# Запуск агента
+
+## Claude Code (облако claude.ai/code или локально)
+
+1. Открыть репозиторий `user26-2026/k-beauty-new` в Claude Code. `CLAUDE.md` и скилы из
+   `.claude/skills/` подхватываются сами.
+2. Данные WB приходят каждый день в 08:37 МСК (GitHub Actions), Ozon — по понедельникам.
+3. Запланированные задачи (сводка, реклама, склады, Ozon) заведены в claude.ai/code → Scheduled.
+4. Скилы и команды — список в `CLAUDE.md`, раздел «Скилы».
+
+## Claude Desktop Cowork
+
+Инструкция: `cowork/README_COWORK.md`. Плагин: `outputs/cowork/kbeauty-agent-plugin.zip`.
+
+---
+
 # Как перенести этот проект в Claude Code / Claude Web с Git
 
 ## Вариант А. Если Claude работает через web + подключенный Git
