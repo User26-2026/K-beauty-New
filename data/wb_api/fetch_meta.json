@@ -1,22 +1,29 @@
 {
-  "fetched_at": "2026-12-08T18:58:05.602559Z",
+  "fetched_at": "2026-12-09T20:25:33.404607Z",
   "errors": [
     [
-      "stocks",
-      "404 Client Error: Not Found for url: https://statistics-api.wildberries.ru/api/v1/supplier/stocks?dateFrom=2026-12-05"
-    ],
-    [
       "report_detail",
-      "404 Client Error: Not Found for url: https://statistics-api.wildberries.ru/api/v1/supplier/reportDetailByPeriod?dateFrom=2026-11-08&dateTo=2026-12-08&rrdid=0"
+      "404 Client Error: Not Found for url: https://statistics-api.wildberries.ru/api/v5/supplier/reportDetailByPeriod?dateFrom=2026-11-09&dateTo=2026-12-09&rrdid=0&limit=100000&period=daily"
     ],
     [
       "incomes",
-      "404 Client Error: Not Found for url: https://statistics-api.wildberries.ru/api/v1/supplier/incomes?dateFrom=2026-09-09"
+      "403 Client Error: Forbidden for url: https://supplies-api.wildberries.ru/api/v1/supplies?limit=1000&offset=0"
     ]
   ],
   "tasks_ok": [
     "sales",
+    "stocks",
     "orders",
     "advertising"
+  ],
+  "sub_errors": [
+    [
+      "adv_details",
+      "404 Client Error: Not Found for url: https://advert-api.wildberries.ru/adv/v1/promotion/adverts"
+    ],
+    [
+      "adv_fullstats",
+      "400 Client Error: Bad Request for url: https://advert-api.wildberries.ru/adv/v3/fullstats?ids=29902176%2C28482325%2C38605347%2C26718628%2C22387881%2C25891370%2C42446155%2C34433932%2C37724821%2C34167047%2C27119386%2C30045393%2C25911259%2C42371808%2C26718562%2C42372000%2C33986232%2C27321308%2C30045435%2C26517661%2C34435553%2C42371780%2C22387845%2C42135576%2C25767341%2C26718743%2C27141280%2C27321062%2C27317403%2C22502184%2C25891371%2C34167026%2C42446037%2C35972422%2C36791161%2C37724826%2C25926073%2C25891358%2C36382101%2C36791391%2C27149138%2C42446174%2C28593924%2C27320236%2C22556374%2C25767297%2C29901646%2C42349343%2C25891357%2C40859156%2C36792658%2C25911263%2C22497508%2C26718718%2C34121371%2C25767296%2C22502183%2C25891368%2C42339608%2C22502178%2C25891392%2C42371805%2C40610890%2C42349302%2C29896293%2C33986266%2C34435608%2C34435257%2C28861022%2C42371795%2C28482333%2C35619101%2C41022594%2C26718603%2C25767343%2C42446127%2C28097912%2C34432787%2C24906288%2C31209365%2C29901699%2C25926763%2C22504212%2C27495476%2C42371784%2C27349424%2C35594783%2C27382320%2C26734000%2C34435212%2C24028055%2C41022591%2C30693147%2C42133943%2C36792440%2C30405253%2C31175341%2C22350096%2C28479525%2C22498948&beginDate=2026-11-09&endDate=2026-12-09"
+    ]
   ]
 }
