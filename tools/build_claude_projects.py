@@ -3,7 +3,7 @@
 - instructions/<проект>.md — инструкции проекта (своё + общие правила);
 - skills/<скил>.zip — каждый скил отдельным архивом для Settings → Skills;
 - kbeauty-agent-plugin.zip — плагин Cowork;
-- K-beauty_Claude_пакет.zip — всё вместе.
+- K-beauty_Claude_пакет.zip — инструкции и скилы папками (без вложенных zip).
 """
 import shutil, subprocess, sys, zipfile
 from pathlib import Path
@@ -37,6 +37,11 @@ shutil.copy(SRC / "README.md", OUT / "КАК_НАСТРОИТЬ.md")
 bundle = OUT / "K-beauty_Claude_пакет.zip"
 with zipfile.ZipFile(bundle, "w", zipfile.ZIP_DEFLATED) as z:
     for p in sorted(OUT.rglob("*")):
-        if p.is_file() and p != bundle:
+        if p.is_file() and p.suffix != ".zip":
             z.write(p, p.relative_to(OUT))
+    # скилы — папками, без вложенных zip
+    for d in sorted((ROOT / ".claude" / "skills").iterdir()):
+        for p in sorted(d.rglob("*")):
+            if p.is_file():
+                z.write(p, f"skills/{d.name}/{p.relative_to(d)}")
 print("Готово:", OUT)
