@@ -56,6 +56,7 @@
 | `influencer-analysis` | блогеры и внешний трафик |
 | `api-fetch-maintenance` | сбор данных WB/Ozon через GitHub Actions |
 | `agent-maintenance` | правила агента, скилы, плагин Cowork |
+| `wb-agent-server` | сервер wb-agent: команды через Google Таблицу, отзывы, ставки, сводка дня |
 
 ## Источники данных: что приоритетнее
 
