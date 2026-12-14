@@ -70,7 +70,7 @@
 
 ## Сбор данных и токены
 
-- WB: GitHub Actions `wb_api_fetch.yml`, ежедневно 08:37 МСК, скрипт
+- WB: GitHub Actions `wb_api_fetch.yml`, ежедневно 00:37 и 04:07 МСК, скрипт
   `tools/wb_api/fetch_data.py`. Ozon: `ozon_api_fetch.yml`, пн 08:41 МСК.
 - Ключи (`WB_TOKEN`, `OZON_CLIENT_ID`, `OZON_API_KEY`) — только GitHub Secrets
   или локальный `.env`. Токены в чат не просим и не коммитим.
