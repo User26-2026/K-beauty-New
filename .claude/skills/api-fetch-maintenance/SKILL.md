@@ -9,7 +9,7 @@ description: Обслуживание серверного сбора данны
 
 | Что | Workflow | Скрипт | Расписание | Куда пишет |
 |---|---|---|---|---|
-| WB: продажи, заказы, остатки, фин.отчёт, поставки, реклама | `.github/workflows/wb_api_fetch.yml` | `tools/wb_api/fetch_data.py` | ежедневно 05:37 UTC (08:37 МСК) | `data/wb_api/*.json` |
+| WB: продажи, заказы, остатки, фин.отчёт, поставки, реклама | `.github/workflows/wb_api_fetch.yml` | `tools/wb_api/fetch_data.py` | ежедневно 21:37 UTC (00:37 МСК) + страховочный 01:07 UTC (04:07 МСК) | `data/wb_api/*.json` |
 | Ozon: комиссии, тарифы, логистика | `.github/workflows/ozon_api_fetch.yml` | `tools/ozon_api/fetch_tariffs.py` | пн 05:41 UTC | `data/ozon_api/`, `outputs/ozon/` |
 
 Workflow коммитит результат в ветку, на которой запущен (по расписанию — ветка по умолчанию репозитория). Ключи — только GitHub Secrets: `WB_TOKEN`, `OZON_CLIENT_ID`, `OZON_API_KEY`. Токен в чат не просить и в репозиторий не коммитить.
@@ -23,7 +23,7 @@ Workflow коммитит результат в ветку, на которой 
 ## Частые причины
 
 - **404** — WB отключил версию метода. Актуальные: фин.отчёт `statistics-api /api/v5/supplier/reportDetailByPeriod`; остатки — `seller-analytics-api /api/v1/warehouse_remains` (задание → status → download); поставки — `supplies-api POST /api/v1/supplies`. Сверять с dev.wildberries.ru.
-- **401/403** — у токена нет категории (Статистика, Аналитика, Поставки, Продвижение) или токен истёк — пользователь перевыпускает токен и обновляет секрет.
+- **401/403** — у токена нет категории (Статистика, Аналитика, Поставки, Продвижение, Финансы — фин.отчёт с finance-api) или токен истёк — пользователь перевыпускает токен и обновляет секрет.
 - **429** — лимит; не уменьшать паузы в скрипте (fullstats — 1 запрос/мин, reportDetail — 1 запрос/мин).
 - Ozon «ключи не заданы» — нет секрета `OZON_CLIENT_ID` или `OZON_API_KEY`.
 
