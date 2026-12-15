@@ -9,19 +9,19 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 49
+        "quantity": 55
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 16
+        "quantity": 14
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 2723
+        "quantity": 2717
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 454
+        "quantity": 448
       },
       {
         "warehouseName": "Коледино",
@@ -75,7 +75,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 205
+        "quantity": 216
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
@@ -83,15 +83,15 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 2079
+        "quantity": 2043
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 630
+        "quantity": 601
       },
       {
         "warehouseName": "Склад WB РФ ЮФО",
-        "quantity": 12
+        "quantity": 10
       },
       {
         "warehouseName": "Склад WB РФ ПФО",
@@ -99,7 +99,7 @@
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 603
+        "quantity": 598
       },
       {
         "warehouseName": "Электросталь",
@@ -141,7 +141,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 356
+        "quantity": 363
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
@@ -149,15 +149,15 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 1897
+        "quantity": 1861
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 566
+        "quantity": 558
       },
       {
         "warehouseName": "Склад WB РФ ЮФО",
-        "quantity": 14
+        "quantity": 11
       },
       {
         "warehouseName": "Склад WB РФ ПФО",
@@ -165,7 +165,7 @@
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 203
+        "quantity": 178
       },
       {
         "warehouseName": "Коледино",
@@ -215,19 +215,19 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 255
+        "quantity": 265
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 11
+        "quantity": 10
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 1197
+        "quantity": 1162
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 975
+        "quantity": 966
       },
       {
         "warehouseName": "Склад WB РФ ЮФО",
@@ -235,11 +235,11 @@
       },
       {
         "warehouseName": "Склад WB РФ ПФО",
-        "quantity": 17
+        "quantity": 13
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 6
+        "quantity": 3
       },
       {
         "warehouseName": "Краснодар",
@@ -255,7 +255,7 @@
       },
       {
         "warehouseName": "СК Великий Камень",
-        "quantity": 20
+        "quantity": 1
       }
     ]
   },
@@ -269,11 +269,11 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 4
+        "quantity": 3
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 17
+        "quantity": 18
       },
       {
         "warehouseName": "Всего находится на складах",
@@ -331,7 +331,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 81
+        "quantity": 83
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
@@ -339,15 +339,15 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 801
+        "quantity": 788
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 365
+        "quantity": 363
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 126
+        "quantity": 115
       },
       {
         "warehouseName": "Коледино",
@@ -389,27 +389,61 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 378
+        "quantity": 366
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 72
+        "quantity": 85
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 292
+        "quantity": 268
       },
       {
         "warehouseName": "Склад ПФЦ РФ",
-        "quantity": 171
+        "quantity": 157
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 120
+        "quantity": 110
       },
       {
         "warehouseName": "Электросталь",
         "quantity": 1
+      }
+    ]
+  },
+  {
+    "brand": "farmstay",
+    "subjectName": "Шампуни",
+    "vendorCode": "FARMSTAY - Collagen Water Full Shampoo & Conditioner [530ml]",
+    "nmId": 207475898,
+    "barcode": "2039455150044",
+    "volume": 1.7,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 42
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 661
+      },
+      {
+        "warehouseName": "Склад WB РФ ЦФО",
+        "quantity": 245
+      },
+      {
+        "warehouseName": "Краснодар",
+        "quantity": 93
+      },
+      {
+        "warehouseName": "Тула",
+        "quantity": 184
+      },
+      {
+        "warehouseName": "СПБ Шушары",
+        "quantity": 139
       }
     ]
   },
@@ -423,15 +457,15 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 166
+        "quantity": 159
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 3
+        "quantity": 5
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 549
+        "quantity": 534
       },
       {
         "warehouseName": "Склад WB РФ УФО",
@@ -439,7 +473,7 @@
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 294
+        "quantity": 279
       },
       {
         "warehouseName": "Коледино",
@@ -468,40 +502,6 @@
     ]
   },
   {
-    "brand": "farmstay",
-    "subjectName": "Шампуни",
-    "vendorCode": "FARMSTAY - Collagen Water Full Shampoo & Conditioner [530ml]",
-    "nmId": 207475898,
-    "barcode": "2039455150044",
-    "volume": 1.7,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 40
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 668
-      },
-      {
-        "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 252
-      },
-      {
-        "warehouseName": "Краснодар",
-        "quantity": 93
-      },
-      {
-        "warehouseName": "Тула",
-        "quantity": 184
-      },
-      {
-        "warehouseName": "СПБ Шушары",
-        "quantity": 139
-      }
-    ]
-  },
-  {
     "brand": "ENOUGH",
     "subjectName": "Кремы",
     "vendorCode": "ENOUGH collagen moisture BB Cream SPF47 PA+++ N",
@@ -515,11 +515,11 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 602
+        "quantity": 600
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 85
+        "quantity": 83
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
@@ -595,15 +595,19 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 49
+        "quantity": 52
+      },
+      {
+        "warehouseName": "В пути возвраты на склад WB",
+        "quantity": 1
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 500
+        "quantity": 493
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 224
+        "quantity": 217
       },
       {
         "warehouseName": "Электросталь",
@@ -633,23 +637,23 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 30
+        "quantity": 28
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 3
+        "quantity": 7
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 508
+        "quantity": 504
       },
       {
         "warehouseName": "Склад ПФЦ РФ",
-        "quantity": 273
+        "quantity": 270
       },
       {
         "warehouseName": "Склад WB РФ ПФО",
-        "quantity": 221
+        "quantity": 220
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
@@ -671,7 +675,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 160
+        "quantity": 151
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
@@ -679,7 +683,7 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 340
+        "quantity": 336
       },
       {
         "warehouseName": "Коледино",
@@ -708,10 +712,6 @@
       {
         "warehouseName": "СПБ Шушары",
         "quantity": 49
-      },
-      {
-        "warehouseName": "СК Великий Камень",
-        "quantity": 4
       }
     ]
   },
@@ -729,89 +729,31 @@
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 15
+        "quantity": 6
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 413
+        "quantity": 418
       },
       {
         "warehouseName": "Склад ПФЦ РФ",
         "quantity": 184
       },
       {
+        "warehouseName": "Склад WB РФ ДФО",
+        "quantity": 1
+      },
+      {
         "warehouseName": "Склад WB РФ ЮФО",
         "quantity": 1
       },
       {
         "warehouseName": "Склад WB РФ ПФО",
-        "quantity": 228
-      }
-    ]
-  },
-  {
-    "brand": "ENOUGH",
-    "subjectName": "Тональные кремы",
-    "vendorCode": "ENOUGH - Gold Snail Moisture Foundation [Tone 13]",
-    "nmId": 207796789,
-    "barcode": "2039459246705",
-    "volume": 0.5,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 71
-      },
-      {
-        "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 3
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 388
-      },
-      {
-        "warehouseName": "Склад WB РФ СФО",
-        "quantity": 62
-      },
-      {
-        "warehouseName": "Склад WB РФ ЮФО",
-        "quantity": 3
-      },
-      {
-        "warehouseName": "Склад WB РФ ПФО",
-        "quantity": 3
+        "quantity": 227
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 203
-      },
-      {
-        "warehouseName": "Коледино",
-        "quantity": 2
-      },
-      {
-        "warehouseName": "Краснодар",
-        "quantity": 24
-      },
-      {
-        "warehouseName": "Тула",
-        "quantity": 2
-      },
-      {
-        "warehouseName": "Котовск",
-        "quantity": 4
-      },
-      {
-        "warehouseName": "Самара (Новосемейкино)",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "СПБ Шушары",
-        "quantity": 83
-      },
-      {
-        "warehouseName": "Воронеж",
-        "quantity": 1
+        "quantity": 5
       }
     ]
   },
@@ -846,6 +788,72 @@
     ]
   },
   {
+    "brand": "ENOUGH",
+    "subjectName": "Тональные кремы",
+    "vendorCode": "ENOUGH - Gold Snail Moisture Foundation [Tone 13]",
+    "nmId": 207796789,
+    "barcode": "2039459246705",
+    "volume": 0.5,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 65
+      },
+      {
+        "warehouseName": "В пути возвраты на склад WB",
+        "quantity": 3
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 381
+      },
+      {
+        "warehouseName": "Склад WB РФ СФО",
+        "quantity": 62
+      },
+      {
+        "warehouseName": "Склад WB РФ ЮФО",
+        "quantity": 3
+      },
+      {
+        "warehouseName": "Склад WB РФ ПФО",
+        "quantity": 3
+      },
+      {
+        "warehouseName": "Склад WB РФ ЦФО",
+        "quantity": 196
+      },
+      {
+        "warehouseName": "Коледино",
+        "quantity": 2
+      },
+      {
+        "warehouseName": "Краснодар",
+        "quantity": 24
+      },
+      {
+        "warehouseName": "Тула",
+        "quantity": 2
+      },
+      {
+        "warehouseName": "Котовск",
+        "quantity": 4
+      },
+      {
+        "warehouseName": "Самара (Новосемейкино)",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "СПБ Шушары",
+        "quantity": 83
+      },
+      {
+        "warehouseName": "Воронеж",
+        "quantity": 1
+      }
+    ]
+  },
+  {
     "brand": "round lab",
     "subjectName": "Пенки",
     "vendorCode": "ROUND LAB MUGWORT CALMING CLEANSER_150ml",
@@ -855,7 +863,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 10
+        "quantity": 14
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
@@ -863,7 +871,7 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 434
+        "quantity": 429
       },
       {
         "warehouseName": "Склад WB РФ УФО",
@@ -871,7 +879,7 @@
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 67
+        "quantity": 62
       },
       {
         "warehouseName": "Коледино",
@@ -913,23 +921,45 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 36
+        "quantity": 35
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 3
+        "quantity": 5
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 388
+        "quantity": 386
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 387
+        "quantity": 386
+      }
+    ]
+  },
+  {
+    "brand": "SKL TECH",
+    "subjectName": "Фигурки и статуэтки",
+    "vendorCode": "СГ-Белая с узорами",
+    "nmId": 190314124,
+    "barcode": "2039006433831",
+    "volume": 3.62,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 6
       },
       {
-        "warehouseName": "Склад WB РФ СКФО",
-        "quantity": 1
+        "warehouseName": "В пути возвраты на склад WB",
+        "quantity": 2
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 401
+      },
+      {
+        "warehouseName": "Склад ПФЦ РФ",
+        "quantity": 401
       }
     ]
   },
@@ -943,23 +973,15 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 162
+        "quantity": 177
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 13
+        "quantity": 10
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 240
-      },
-      {
-        "warehouseName": "Склад WB РФ ДФО",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "Склад WB РФ СФО",
-        "quantity": 24
+        "quantity": 215
       },
       {
         "warehouseName": "Коледино",
@@ -988,32 +1010,6 @@
     ]
   },
   {
-    "brand": "SKL TECH",
-    "subjectName": "Фигурки и статуэтки",
-    "vendorCode": "СГ-Белая с узорами",
-    "nmId": 190314124,
-    "barcode": "2039006433831",
-    "volume": 3.62,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 7
-      },
-      {
-        "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 402
-      },
-      {
-        "warehouseName": "Склад ПФЦ РФ",
-        "quantity": 402
-      }
-    ]
-  },
-  {
     "brand": "ENOUGH",
     "subjectName": "Тональные кремы",
     "vendorCode": "Collagen_Enough_Moisture_Foundation_13",
@@ -1023,19 +1019,19 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 26
+        "quantity": 31
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 6
+        "quantity": 7
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 364
+        "quantity": 357
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 48
+        "quantity": 41
       },
       {
         "warehouseName": "Электросталь",
@@ -1114,48 +1110,6 @@
     ]
   },
   {
-    "brand": "Petitfee",
-    "subjectName": "Патчи",
-    "vendorCode": "Petitfee 98% Collagen & CoQ10 Hydro Gel Eye Patch",
-    "nmId": 179611231,
-    "barcode": "2038707872192",
-    "volume": 0.5,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 102
-      },
-      {
-        "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 275
-      },
-      {
-        "warehouseName": "Склад WB РФ ПФО",
-        "quantity": 3
-      },
-      {
-        "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 266
-      },
-      {
-        "warehouseName": "Краснодар",
-        "quantity": 3
-      },
-      {
-        "warehouseName": "Тула",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "СПБ Шушары",
-        "quantity": 2
-      }
-    ]
-  },
-  {
     "brand": "farmstay",
     "subjectName": "Кремы",
     "vendorCode": "FARMSTAY ESCARGOT NOBLESSE INTENSIVE CREAM",
@@ -1215,15 +1169,15 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 14
+        "quantity": 16
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 344
+        "quantity": 341
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 225
+        "quantity": 222
       },
       {
         "warehouseName": "Коледино",
@@ -1248,6 +1202,48 @@
     ]
   },
   {
+    "brand": "Petitfee",
+    "subjectName": "Патчи",
+    "vendorCode": "Petitfee 98% Collagen & CoQ10 Hydro Gel Eye Patch",
+    "nmId": 179611231,
+    "barcode": "2038707872192",
+    "volume": 0.5,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 96
+      },
+      {
+        "warehouseName": "В пути возвраты на склад WB",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 259
+      },
+      {
+        "warehouseName": "Склад WB РФ ПФО",
+        "quantity": 3
+      },
+      {
+        "warehouseName": "Склад WB РФ ЦФО",
+        "quantity": 250
+      },
+      {
+        "warehouseName": "Краснодар",
+        "quantity": 3
+      },
+      {
+        "warehouseName": "Тула",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "СПБ Шушары",
+        "quantity": 2
+      }
+    ]
+  },
+  {
     "brand": "Jigott",
     "subjectName": "Тоники",
     "vendorCode": "JIGOTT - Ultimate Real Collagen Toner [300ml]",
@@ -1257,7 +1253,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 3
+        "quantity": 2
       },
       {
         "warehouseName": "Всего находится на складах",
@@ -1307,7 +1303,7 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 324
+        "quantity": 323
       },
       {
         "warehouseName": "Склад WB РФ СФО",
@@ -1319,7 +1315,7 @@
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 92
+        "quantity": 91
       },
       {
         "warehouseName": "Коледино",
@@ -1407,7 +1403,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 18
+        "quantity": 23
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
@@ -1415,11 +1411,11 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 277
+        "quantity": 273
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 62
+        "quantity": 58
       },
       {
         "warehouseName": "Склад WB РФ ПФО",
@@ -1447,52 +1443,6 @@
       },
       {
         "warehouseName": "Пенза",
-        "quantity": 1
-      }
-    ]
-  },
-  {
-    "brand": "Jigott",
-    "subjectName": "Кремы",
-    "vendorCode": "JIGOTT - Snail Reparing Cream [100ml]",
-    "nmId": 207483179,
-    "barcode": "2039455222093",
-    "volume": 0.45,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 73
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 222
-      },
-      {
-        "warehouseName": "Склад WB РФ СФО",
-        "quantity": 187
-      },
-      {
-        "warehouseName": "Склад WB РФ ПФО",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "Коледино",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "Краснодар",
-        "quantity": 5
-      },
-      {
-        "warehouseName": "Тула",
-        "quantity": 2
-      },
-      {
-        "warehouseName": "СПБ Шушары",
-        "quantity": 25
-      },
-      {
-        "warehouseName": "Воронеж",
         "quantity": 1
       }
     ]
@@ -1532,6 +1482,56 @@
     ]
   },
   {
+    "brand": "Jigott",
+    "subjectName": "Кремы",
+    "vendorCode": "JIGOTT - Snail Reparing Cream [100ml]",
+    "nmId": 207483179,
+    "barcode": "2039455222093",
+    "volume": 0.45,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 64
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 216
+      },
+      {
+        "warehouseName": "Склад WB РФ СФО",
+        "quantity": 180
+      },
+      {
+        "warehouseName": "Склад WB РФ ПФО",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "Склад WB РФ ЦФО",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "Коледино",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "Краснодар",
+        "quantity": 5
+      },
+      {
+        "warehouseName": "Тула",
+        "quantity": 2
+      },
+      {
+        "warehouseName": "СПБ Шушары",
+        "quantity": 25
+      },
+      {
+        "warehouseName": "Воронеж",
+        "quantity": 1
+      }
+    ]
+  },
+  {
     "brand": "round lab",
     "subjectName": "Кремы",
     "vendorCode": "ROUND LAB BIRCH JUICE MOISTURIZING CREAM_80ml",
@@ -1541,11 +1541,11 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 3
+        "quantity": 5
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 268
+        "quantity": 266
       },
       {
         "warehouseName": "Склад WB РФ УФО",
@@ -1553,7 +1553,7 @@
       },
       {
         "warehouseName": "Склад WB РФ ПФО",
-        "quantity": 4
+        "quantity": 2
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
@@ -1590,52 +1590,6 @@
     ]
   },
   {
-    "brand": "ENOUGH",
-    "subjectName": "Тональные кремы",
-    "vendorCode": "ENOUGH COLLAGEN 3IN1 21",
-    "nmId": 151132052,
-    "barcode": "2037584562721",
-    "volume": 0.4,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 24
-      },
-      {
-        "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 3
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 241
-      },
-      {
-        "warehouseName": "Склад WB РФ СФО",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "Склад WB РФ УФО",
-        "quantity": 13
-      },
-      {
-        "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 12
-      },
-      {
-        "warehouseName": "Коледино",
-        "quantity": 7
-      },
-      {
-        "warehouseName": "Электросталь",
-        "quantity": 207
-      },
-      {
-        "warehouseName": "Самара (Новосемейкино)",
-        "quantity": 1
-      }
-    ]
-  },
-  {
     "brand": "Celimax",
     "subjectName": "Кремы",
     "vendorCode": "CELIMAX THE VITA-A RETINAL SHOT TIGHTENING BOOSTER [15ml]",
@@ -1643,10 +1597,6 @@
     "barcode": "2046404491455",
     "volume": 0.18,
     "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 1
-      },
       {
         "warehouseName": "В пути возвраты на склад WB",
         "quantity": 3
@@ -1674,16 +1624,16 @@
     ]
   },
   {
-    "brand": "SKL TECH",
-    "subjectName": "Фигурки и статуэтки",
-    "vendorCode": "dm7dm9",
-    "nmId": 103431353,
-    "barcode": "2036855490633",
-    "volume": 5.76,
+    "brand": "ENOUGH",
+    "subjectName": "Тональные кремы",
+    "vendorCode": "ENOUGH COLLAGEN 3IN1 21",
+    "nmId": 151132052,
+    "barcode": "2037584562721",
+    "volume": 0.4,
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 24
+        "quantity": 31
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
@@ -1691,22 +1641,30 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 215
+        "quantity": 229
       },
       {
-        "warehouseName": "Склад WB РФ ЮФО",
+        "warehouseName": "Склад WB РФ СФО",
         "quantity": 1
       },
       {
-        "warehouseName": "Склад WB РФ ПФО",
-        "quantity": 210
+        "warehouseName": "Склад WB РФ УФО",
+        "quantity": 2
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 3
+        "quantity": 11
       },
       {
-        "warehouseName": "Краснодар",
+        "warehouseName": "Коледино",
+        "quantity": 7
+      },
+      {
+        "warehouseName": "Электросталь",
+        "quantity": 207
+      },
+      {
+        "warehouseName": "Самара (Новосемейкино)",
         "quantity": 1
       }
     ]
@@ -1721,11 +1679,11 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 13
+        "quantity": 11
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 229
+        "quantity": 228
       },
       {
         "warehouseName": "Склад WB РФ СФО",
@@ -1733,7 +1691,7 @@
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 138
+        "quantity": 137
       },
       {
         "warehouseName": "Электросталь",
@@ -1758,6 +1716,44 @@
     ]
   },
   {
+    "brand": "SKL TECH",
+    "subjectName": "Фигурки и статуэтки",
+    "vendorCode": "dm7dm9",
+    "nmId": 103431353,
+    "barcode": "2036855490633",
+    "volume": 5.76,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 21
+      },
+      {
+        "warehouseName": "В пути возвраты на склад WB",
+        "quantity": 4
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 213
+      },
+      {
+        "warehouseName": "Склад WB РФ ЮФО",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "Склад WB РФ ПФО",
+        "quantity": 209
+      },
+      {
+        "warehouseName": "Склад WB РФ ЦФО",
+        "quantity": 2
+      },
+      {
+        "warehouseName": "Краснодар",
+        "quantity": 1
+      }
+    ]
+  },
+  {
     "brand": "COSRX",
     "subjectName": "Пенки",
     "vendorCode": "COSRX_Salicylic_Acid_Cleanser",
@@ -1766,12 +1762,16 @@
     "volume": 0.57,
     "warehouses": [
       {
+        "warehouseName": "В пути до получателей",
+        "quantity": 2
+      },
+      {
         "warehouseName": "Всего находится на складах",
-        "quantity": 235
+        "quantity": 233
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 127
+        "quantity": 125
       },
       {
         "warehouseName": "Коледино",
@@ -1801,15 +1801,15 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 10
+        "quantity": 11
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 216
+        "quantity": 215
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 84
+        "quantity": 83
       },
       {
         "warehouseName": "Коледино",
@@ -1830,32 +1830,6 @@
       {
         "warehouseName": "СПБ Шушары",
         "quantity": 5
-      }
-    ]
-  },
-  {
-    "brand": "ENOUGH",
-    "subjectName": "Тональные кремы",
-    "vendorCode": "Enough Collagen Foundation Cover Up Ultra X10 13 тон",
-    "nmId": 170198835,
-    "barcode": "2038199532246",
-    "volume": 0.4,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 42
-      },
-      {
-        "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 4
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 175
-      },
-      {
-        "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 175
       }
     ]
   },
@@ -1894,6 +1868,32 @@
     ]
   },
   {
+    "brand": "ENOUGH",
+    "subjectName": "Тональные кремы",
+    "vendorCode": "Enough Collagen Foundation Cover Up Ultra X10 13 тон",
+    "nmId": 170198835,
+    "barcode": "2038199532246",
+    "volume": 0.4,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 46
+      },
+      {
+        "warehouseName": "В пути возвраты на склад WB",
+        "quantity": 4
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 168
+      },
+      {
+        "warehouseName": "Склад WB РФ ЦФО",
+        "quantity": 168
+      }
+    ]
+  },
+  {
     "brand": "VT COSMETICS",
     "subjectName": "Сыворотки",
     "vendorCode": "VT Reedle Shot",
@@ -1902,8 +1902,12 @@
     "volume": 0.4,
     "warehouses": [
       {
+        "warehouseName": "В пути до получателей",
+        "quantity": 3
+      },
+      {
         "warehouseName": "Всего находится на складах",
-        "quantity": 217
+        "quantity": 214
       },
       {
         "warehouseName": "Склад WB РФ УФО",
@@ -1911,7 +1915,7 @@
       },
       {
         "warehouseName": "Склад WB РФ ПФО",
-        "quantity": 5
+        "quantity": 2
       },
       {
         "warehouseName": "Коледино",
@@ -1941,19 +1945,27 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 30
+        "quantity": 27
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 5
+        "quantity": 4
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 178
+        "quantity": 179
       },
       {
         "warehouseName": "Склад ПФЦ РФ",
-        "quantity": 178
+        "quantity": 176
+      },
+      {
+        "warehouseName": "Склад WB РФ ЦФО",
+        "quantity": 2
+      },
+      {
+        "warehouseName": "СК Великий Камень",
+        "quantity": 1
       }
     ]
   },
@@ -2021,15 +2033,15 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 10
+        "quantity": 11
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 196
+        "quantity": 194
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 63
+        "quantity": 61
       },
       {
         "warehouseName": "Коледино",
@@ -2067,61 +2079,15 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 196
+        "quantity": 195
       },
       {
         "warehouseName": "Склад ПФЦ РФ",
         "quantity": 195
-      },
-      {
-        "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 1
-      }
-    ]
-  },
-  {
-    "brand": "Petitfee",
-    "subjectName": "Маски гидрогелевые",
-    "vendorCode": "PETITFEE - Artichoke Soothing Hydrogel Face Mask [5pcs]",
-    "nmId": 226114831,
-    "barcode": "2039871725611",
-    "volume": 0.86,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 17
-      },
-      {
-        "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 177
-      },
-      {
-        "warehouseName": "Склад WB РФ СФО",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 83
-      },
-      {
-        "warehouseName": "Краснодар",
-        "quantity": 3
-      },
-      {
-        "warehouseName": "Тула",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "СК Великий Камень",
-        "quantity": 89
       }
     ]
   },
@@ -2135,15 +2101,15 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 9
+        "quantity": 13
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 185
+        "quantity": 181
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 93
+        "quantity": 89
       },
       {
         "warehouseName": "Коледино",
@@ -2160,6 +2126,44 @@
       {
         "warehouseName": "Тула",
         "quantity": 51
+      }
+    ]
+  },
+  {
+    "brand": "Petitfee",
+    "subjectName": "Маски гидрогелевые",
+    "vendorCode": "PETITFEE - Artichoke Soothing Hydrogel Face Mask [5pcs]",
+    "nmId": 226114831,
+    "barcode": "2039871725611",
+    "volume": 0.86,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 15
+      },
+      {
+        "warehouseName": "В пути возвраты на склад WB",
+        "quantity": 2
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 177
+      },
+      {
+        "warehouseName": "Склад WB РФ ЦФО",
+        "quantity": 84
+      },
+      {
+        "warehouseName": "Краснодар",
+        "quantity": 3
+      },
+      {
+        "warehouseName": "Тула",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "СК Великий Камень",
+        "quantity": 89
       }
     ]
   },
@@ -2219,7 +2223,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 26
+        "quantity": 30
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
@@ -2227,11 +2231,11 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 157
+        "quantity": 153
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 18
+        "quantity": 14
       },
       {
         "warehouseName": "Краснодар",
@@ -2290,6 +2294,78 @@
     ]
   },
   {
+    "brand": "ENOUGH",
+    "subjectName": "Тональные кремы",
+    "vendorCode": " ENOUGH COLLAGEN 3IN1 13",
+    "nmId": 151132051,
+    "barcode": "2037584726598",
+    "volume": 0.24,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 12
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 169
+      },
+      {
+        "warehouseName": "Склад WB РФ СФО",
+        "quantity": 153
+      },
+      {
+        "warehouseName": "Тула",
+        "quantity": 16
+      }
+    ]
+  },
+  {
+    "brand": "VT COSMETICS",
+    "subjectName": "Сыворотки",
+    "vendorCode": "VT PDRN Essence 100",
+    "nmId": 1119249556,
+    "barcode": "8803463004286",
+    "volume": 0.3,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 6
+      },
+      {
+        "warehouseName": "В пути возвраты на склад WB",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 174
+      },
+      {
+        "warehouseName": "Склад WB РФ УФО",
+        "quantity": 40
+      },
+      {
+        "warehouseName": "Склад WB РФ ЦФО",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "Коледино",
+        "quantity": 67
+      },
+      {
+        "warehouseName": "Тула",
+        "quantity": 26
+      },
+      {
+        "warehouseName": "Самара (Новосемейкино)",
+        "quantity": 10
+      },
+      {
+        "warehouseName": "СПБ Шушары",
+        "quantity": 30
+      }
+    ]
+  },
+  {
     "brand": "Petitfee",
     "subjectName": "Маски гидрогелевые",
     "vendorCode": "PETITFEE - Agave Cooling Hydrogel Face Mask [5pcs]",
@@ -2299,7 +2375,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 104
+        "quantity": 110
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
@@ -2307,11 +2383,11 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 77
+        "quantity": 66
       },
       {
-        "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 11
+        "warehouseName": "Склад WB РФ ДФО",
+        "quantity": 1
       },
       {
         "warehouseName": "Коледино",
@@ -2331,109 +2407,7 @@
       },
       {
         "warehouseName": "СК Великий Камень",
-        "quantity": 33
-      }
-    ]
-  },
-  {
-    "brand": "ENOUGH",
-    "subjectName": "Тональные кремы",
-    "vendorCode": " ENOUGH COLLAGEN 3IN1 13",
-    "nmId": 151132051,
-    "barcode": "2037584726598",
-    "volume": 0.24,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 7
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 175
-      },
-      {
-        "warehouseName": "Склад WB РФ СФО",
-        "quantity": 159
-      },
-      {
-        "warehouseName": "Тула",
-        "quantity": 16
-      }
-    ]
-  },
-  {
-    "brand": "farmstay",
-    "subjectName": "Сыворотки",
-    "vendorCode": "FARMSTAY ESCARGOT NOBLESSE INTENSIVE AMPOULE",
-    "nmId": 419630142,
-    "barcode": "2044029059760",
-    "volume": 0.86,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 98
-      },
-      {
-        "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 4
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 79
-      },
-      {
-        "warehouseName": "Краснодар",
-        "quantity": 28
-      },
-      {
-        "warehouseName": "Тула",
-        "quantity": 13
-      },
-      {
-        "warehouseName": "СПБ Шушары",
-        "quantity": 38
-      }
-    ]
-  },
-  {
-    "brand": "VT COSMETICS",
-    "subjectName": "Сыворотки",
-    "vendorCode": "VT PDRN Essence 100",
-    "nmId": 1119249556,
-    "barcode": "8803463004286",
-    "volume": 0.3,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 6
-      },
-      {
-        "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 2
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 173
-      },
-      {
-        "warehouseName": "Склад WB РФ УФО",
-        "quantity": 40
-      },
-      {
-        "warehouseName": "Коледино",
-        "quantity": 67
-      },
-      {
-        "warehouseName": "Тула",
-        "quantity": 26
-      },
-      {
-        "warehouseName": "Самара (Новосемейкино)",
-        "quantity": 10
-      },
-      {
-        "warehouseName": "СПБ Шушары",
-        "quantity": 30
+        "quantity": 32
       }
     ]
   },
@@ -2472,6 +2446,40 @@
     ]
   },
   {
+    "brand": "farmstay",
+    "subjectName": "Сыворотки",
+    "vendorCode": "FARMSTAY ESCARGOT NOBLESSE INTENSIVE AMPOULE",
+    "nmId": 419630142,
+    "barcode": "2044029059760",
+    "volume": 0.86,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 86
+      },
+      {
+        "warehouseName": "В пути возвраты на склад WB",
+        "quantity": 5
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 79
+      },
+      {
+        "warehouseName": "Краснодар",
+        "quantity": 28
+      },
+      {
+        "warehouseName": "Тула",
+        "quantity": 13
+      },
+      {
+        "warehouseName": "СПБ Шушары",
+        "quantity": 38
+      }
+    ]
+  },
+  {
     "brand": "JMSolution",
     "subjectName": "Маски тканевые косметические",
     "vendorCode": "JMSOLUTION - Mask Pack Disney",
@@ -2481,7 +2489,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 24
+        "quantity": 26
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
@@ -2489,11 +2497,11 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 143
+        "quantity": 141
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 123
+        "quantity": 121
       },
       {
         "warehouseName": "Тула",
@@ -2519,15 +2527,15 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 2
+        "quantity": 3
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 161
+        "quantity": 160
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 99
+        "quantity": 98
       },
       {
         "warehouseName": "Электросталь",
@@ -2557,15 +2565,15 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 9
+        "quantity": 11
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 154
+        "quantity": 151
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 91
+        "quantity": 88
       },
       {
         "warehouseName": "Тула",
@@ -2587,15 +2595,15 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 13
+        "quantity": 14
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 147
+        "quantity": 146
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 32
+        "quantity": 31
       },
       {
         "warehouseName": "Склад WB РФ ПФО",
@@ -2616,40 +2624,6 @@
       {
         "warehouseName": "СПБ Шушары",
         "quantity": 14
-      }
-    ]
-  },
-  {
-    "brand": "Petitfee",
-    "subjectName": "Патчи",
-    "vendorCode": "Petitfee Agave Cooling Hydrogel Eye Mask",
-    "nmId": 151175877,
-    "barcode": "2037593729689",
-    "volume": 0.41,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 33
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 122
-      },
-      {
-        "warehouseName": "Краснодар",
-        "quantity": 38
-      },
-      {
-        "warehouseName": "Тула",
-        "quantity": 37
-      },
-      {
-        "warehouseName": "Самара (Новосемейкино)",
-        "quantity": 11
-      },
-      {
-        "warehouseName": "СПБ Шушары",
-        "quantity": 36
       }
     ]
   },
@@ -2696,6 +2670,40 @@
     ]
   },
   {
+    "brand": "Petitfee",
+    "subjectName": "Патчи",
+    "vendorCode": "Petitfee Agave Cooling Hydrogel Eye Mask",
+    "nmId": 151175877,
+    "barcode": "2037593729689",
+    "volume": 0.41,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 32
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 122
+      },
+      {
+        "warehouseName": "Краснодар",
+        "quantity": 38
+      },
+      {
+        "warehouseName": "Тула",
+        "quantity": 37
+      },
+      {
+        "warehouseName": "Самара (Новосемейкино)",
+        "quantity": 11
+      },
+      {
+        "warehouseName": "СПБ Шушары",
+        "quantity": 36
+      }
+    ]
+  },
+  {
     "brand": "ENOUGH",
     "subjectName": "Тональные кремы",
     "vendorCode": "Collagen_Enough_Moisture_Foundation_21",
@@ -2705,7 +2713,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 9
+        "quantity": 16
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
@@ -2713,11 +2721,11 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 142
+        "quantity": 135
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 80
+        "quantity": 73
       },
       {
         "warehouseName": "Коледино",
@@ -2738,52 +2746,6 @@
       {
         "warehouseName": "Сарапул",
         "quantity": 1
-      }
-    ]
-  },
-  {
-    "brand": "DEOPROCE",
-    "subjectName": "Шампуни",
-    "vendorCode": "DEOPROCE SHAMPOO - BLACK GARLIC[200ml]",
-    "nmId": 608841921,
-    "barcode": "2047215059148",
-    "volume": 0.86,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 13
-      },
-      {
-        "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 135
-      },
-      {
-        "warehouseName": "Склад WB РФ СФО",
-        "quantity": 50
-      },
-      {
-        "warehouseName": "Коледино",
-        "quantity": 7
-      },
-      {
-        "warehouseName": "Краснодар",
-        "quantity": 23
-      },
-      {
-        "warehouseName": "Тула",
-        "quantity": 9
-      },
-      {
-        "warehouseName": "Самара (Новосемейкино)",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "СПБ Шушары",
-        "quantity": 45
       }
     ]
   },
@@ -2846,52 +2808,6 @@
     ]
   },
   {
-    "brand": "manyo",
-    "subjectName": "Сыворотки",
-    "vendorCode": "Manyo_Galac_Vita_Serum",
-    "nmId": 198156472,
-    "barcode": "2039239495040",
-    "volume": 0.19,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 23
-      },
-      {
-        "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 4
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 122
-      },
-      {
-        "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 47
-      },
-      {
-        "warehouseName": "Электросталь",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "Краснодар",
-        "quantity": 16
-      },
-      {
-        "warehouseName": "Тула",
-        "quantity": 35
-      },
-      {
-        "warehouseName": "Самара (Новосемейкино)",
-        "quantity": 4
-      },
-      {
-        "warehouseName": "СПБ Шушары",
-        "quantity": 19
-      }
-    ]
-  },
-  {
     "brand": "EKEL",
     "subjectName": "Кремы",
     "vendorCode": "EKEL Ampule Сream Сollagen [70ml]",
@@ -2926,6 +2842,98 @@
       {
         "warehouseName": "СПБ Шушары",
         "quantity": 27
+      }
+    ]
+  },
+  {
+    "brand": "manyo",
+    "subjectName": "Сыворотки",
+    "vendorCode": "Manyo_Galac_Vita_Serum",
+    "nmId": 198156472,
+    "barcode": "2039239495040",
+    "volume": 0.19,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 19
+      },
+      {
+        "warehouseName": "В пути возвраты на склад WB",
+        "quantity": 5
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 122
+      },
+      {
+        "warehouseName": "Склад WB РФ ЦФО",
+        "quantity": 47
+      },
+      {
+        "warehouseName": "Электросталь",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "Краснодар",
+        "quantity": 16
+      },
+      {
+        "warehouseName": "Тула",
+        "quantity": 35
+      },
+      {
+        "warehouseName": "Самара (Новосемейкино)",
+        "quantity": 4
+      },
+      {
+        "warehouseName": "СПБ Шушары",
+        "quantity": 19
+      }
+    ]
+  },
+  {
+    "brand": "DEOPROCE",
+    "subjectName": "Шампуни",
+    "vendorCode": "DEOPROCE SHAMPOO - BLACK GARLIC[200ml]",
+    "nmId": 608841921,
+    "barcode": "2047215059148",
+    "volume": 0.86,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 13
+      },
+      {
+        "warehouseName": "В пути возвраты на склад WB",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 131
+      },
+      {
+        "warehouseName": "Склад WB РФ СФО",
+        "quantity": 46
+      },
+      {
+        "warehouseName": "Коледино",
+        "quantity": 7
+      },
+      {
+        "warehouseName": "Краснодар",
+        "quantity": 23
+      },
+      {
+        "warehouseName": "Тула",
+        "quantity": 9
+      },
+      {
+        "warehouseName": "Самара (Новосемейкино)",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "СПБ Шушары",
+        "quantity": 45
       }
     ]
   },
@@ -3039,7 +3047,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
@@ -3047,7 +3055,7 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 140
+        "quantity": 139
       },
       {
         "warehouseName": "Склад WB РФ ПФО",
@@ -3055,7 +3063,7 @@
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 5
+        "quantity": 4
       },
       {
         "warehouseName": "Коледино",
@@ -3114,6 +3122,28 @@
     ]
   },
   {
+    "brand": "SKL TECH",
+    "subjectName": "Фигурки и статуэтки",
+    "vendorCode": "dm7dm11-45",
+    "nmId": 555134309,
+    "barcode": "2046492459160",
+    "volume": 10.08,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 8
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 133
+      },
+      {
+        "warehouseName": "Склад WB РФ ПФО",
+        "quantity": 133
+      }
+    ]
+  },
+  {
     "brand": "Petitfee",
     "subjectName": "Маски гидрогелевые",
     "vendorCode": "PETITFEE - Gold Hydrogel Mask Pack [5pcs]",
@@ -3123,19 +3153,19 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 9
+        "quantity": 8
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 1
+        "quantity": 2
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 131
+        "quantity": 130
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 19
+        "quantity": 18
       },
       {
         "warehouseName": "Склад WB РФ ЮФО",
@@ -3160,28 +3190,6 @@
       {
         "warehouseName": "СПБ Шушары",
         "quantity": 1
-      }
-    ]
-  },
-  {
-    "brand": "SKL TECH",
-    "subjectName": "Фигурки и статуэтки",
-    "vendorCode": "dm7dm11-45",
-    "nmId": 555134309,
-    "barcode": "2046492459160",
-    "volume": 10.08,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 7
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 134
-      },
-      {
-        "warehouseName": "Склад WB РФ ПФО",
-        "quantity": 134
       }
     ]
   },
@@ -3309,7 +3317,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 7
+        "quantity": 6
       },
       {
         "warehouseName": "Всего находится на складах",
@@ -3343,7 +3351,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 10
+        "quantity": 12
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
@@ -3351,11 +3359,11 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 112
+        "quantity": 108
       },
       {
         "warehouseName": "Склад WB РФ СФО",
-        "quantity": 96
+        "quantity": 92
       },
       {
         "warehouseName": "Краснодар",
@@ -3377,7 +3385,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 12
+        "quantity": 10
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
@@ -3385,11 +3393,11 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 108
+        "quantity": 107
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 54
+        "quantity": 53
       },
       {
         "warehouseName": "Тула",
@@ -3398,48 +3406,6 @@
       {
         "warehouseName": "СПБ Шушары",
         "quantity": 44
-      }
-    ]
-  },
-  {
-    "brand": "ENOUGH",
-    "subjectName": "Тональные кремы",
-    "vendorCode": "Enough Rich Gold Double Wea Radiance Foundation 21 тон",
-    "nmId": 170198109,
-    "barcode": "2038199512200",
-    "volume": 0.4,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 76
-      },
-      {
-        "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 43
-      },
-      {
-        "warehouseName": "Коледино",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "Электросталь",
-        "quantity": 5
-      },
-      {
-        "warehouseName": "Невинномысск",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "Сарапул",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "СПБ Шушары",
-        "quantity": 35
       }
     ]
   },
@@ -3474,6 +3440,44 @@
       {
         "warehouseName": "СК Великий Камень",
         "quantity": 1
+      }
+    ]
+  },
+  {
+    "brand": "ENOUGH",
+    "subjectName": "Тональные кремы",
+    "vendorCode": "Enough Rich Gold Double Wea Radiance Foundation 21 тон",
+    "nmId": 170198109,
+    "barcode": "2038199512200",
+    "volume": 0.4,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 71
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 43
+      },
+      {
+        "warehouseName": "Коледино",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "Электросталь",
+        "quantity": 5
+      },
+      {
+        "warehouseName": "Невинномысск",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "Сарапул",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "СПБ Шушары",
+        "quantity": 35
       }
     ]
   },
@@ -3542,40 +3546,6 @@
     ]
   },
   {
-    "brand": "Petitfee",
-    "subjectName": "Патчи",
-    "vendorCode": "Petitfee B-Glucan Deep Firming Eye Mask",
-    "nmId": 180988755,
-    "barcode": "2038754577699",
-    "volume": 0.93,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 44
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 67
-      },
-      {
-        "warehouseName": "Краснодар",
-        "quantity": 32
-      },
-      {
-        "warehouseName": "Тула",
-        "quantity": 3
-      },
-      {
-        "warehouseName": "СПБ Шушары",
-        "quantity": 12
-      },
-      {
-        "warehouseName": "СК Великий Камень",
-        "quantity": 20
-      }
-    ]
-  },
-  {
     "brand": "Celimax",
     "subjectName": "Пэды косметические",
     "vendorCode": "CELIMAX JI WOO GAE CICA BHA BLEMISH TONER PAD_10EA [30ml]",
@@ -3585,19 +3555,23 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 13
+        "quantity": 15
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 2
+        "quantity": 1
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 95
+        "quantity": 94
       },
       {
         "warehouseName": "Склад WB РФ УФО",
-        "quantity": 8
+        "quantity": 6
+      },
+      {
+        "warehouseName": "Склад WB РФ ЦФО",
+        "quantity": 1
       },
       {
         "warehouseName": "Коледино",
@@ -3656,32 +3630,36 @@
     ]
   },
   {
-    "brand": "SKL TECH",
-    "subjectName": "Фигурки и статуэтки",
-    "vendorCode": "dm7dm5-45",
-    "nmId": 555212357,
-    "barcode": "2046493158611",
-    "volume": 10.08,
+    "brand": "Petitfee",
+    "subjectName": "Патчи",
+    "vendorCode": "Petitfee B-Glucan Deep Firming Eye Mask",
+    "nmId": 180988755,
+    "barcode": "2038754577699",
+    "volume": 0.93,
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 7
+        "quantity": 44
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 103
+        "quantity": 66
       },
       {
-        "warehouseName": "Склад WB РФ СФО",
-        "quantity": 2
+        "warehouseName": "Краснодар",
+        "quantity": 32
       },
       {
-        "warehouseName": "Склад WB РФ ПФО",
-        "quantity": 100
+        "warehouseName": "Тула",
+        "quantity": 3
       },
       {
-        "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 1
+        "warehouseName": "СПБ Шушары",
+        "quantity": 12
+      },
+      {
+        "warehouseName": "СК Великий Камень",
+        "quantity": 19
       }
     ]
   },
@@ -3716,6 +3694,36 @@
     ]
   },
   {
+    "brand": "SKL TECH",
+    "subjectName": "Фигурки и статуэтки",
+    "vendorCode": "dm7dm5-45",
+    "nmId": 555212357,
+    "barcode": "2046493158611",
+    "volume": 10.08,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 5
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 103
+      },
+      {
+        "warehouseName": "Склад WB РФ СФО",
+        "quantity": 2
+      },
+      {
+        "warehouseName": "Склад WB РФ ПФО",
+        "quantity": 100
+      },
+      {
+        "warehouseName": "Склад WB РФ ЦФО",
+        "quantity": 1
+      }
+    ]
+  },
+  {
     "brand": "Celimax",
     "subjectName": "Сыворотки",
     "vendorCode": "CELIMAX PORE+DARK SPOT BRIGHTENING SERUM_30ml [30ml]",
@@ -3725,7 +3733,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 1
+        "quantity": 3
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
@@ -3733,11 +3741,11 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 102
+        "quantity": 100
       },
       {
         "warehouseName": "Склад WB РФ УФО",
-        "quantity": 32
+        "quantity": 30
       },
       {
         "warehouseName": "Склад WB РФ ПФО",
@@ -3831,7 +3839,11 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 12
+        "quantity": 8
+      },
+      {
+        "warehouseName": "В пути возвраты на склад WB",
+        "quantity": 1
       },
       {
         "warehouseName": "Всего находится на складах",
@@ -3881,15 +3893,15 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 22
+        "quantity": 26
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 80
+        "quantity": 74
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 47
+        "quantity": 41
       },
       {
         "warehouseName": "Коледино",
@@ -3910,6 +3922,36 @@
     ]
   },
   {
+    "brand": "SKL TECH",
+    "subjectName": "Фигурки и статуэтки",
+    "vendorCode": "dm7dm3-50",
+    "nmId": 555208894,
+    "barcode": "2046493126122",
+    "volume": 15.63,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 9
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 89
+      },
+      {
+        "warehouseName": "Склад ПФЦ РФ",
+        "quantity": 87
+      },
+      {
+        "warehouseName": "Склад WB РФ УФО",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "Склад WB РФ ЦФО",
+        "quantity": 1
+      }
+    ]
+  },
+  {
     "brand": "SKIN1004",
     "subjectName": "Маски косметические",
     "vendorCode": "SKIN1004 - Madagascar Centella Hyalu-Cica Sleeping Pack [30ml]",
@@ -3919,7 +3961,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 3
+        "quantity": 2
       },
       {
         "warehouseName": "Всего находится на складах",
@@ -3962,36 +4004,6 @@
   {
     "brand": "SKL TECH",
     "subjectName": "Фигурки и статуэтки",
-    "vendorCode": "dm7dm3-50",
-    "nmId": 555208894,
-    "barcode": "2046493126122",
-    "volume": 15.63,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 9
-      },
-      {
-        "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 88
-      },
-      {
-        "warehouseName": "Склад ПФЦ РФ",
-        "quantity": 87
-      },
-      {
-        "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 1
-      }
-    ]
-  },
-  {
-    "brand": "SKL TECH",
-    "subjectName": "Фигурки и статуэтки",
     "vendorCode": "dm7dm13",
     "nmId": 103442522,
     "barcode": "2036855637533",
@@ -4021,7 +4033,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 7
+        "quantity": 8
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
@@ -4029,11 +4041,11 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 83
+        "quantity": 82
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 59
+        "quantity": 58
       },
       {
         "warehouseName": "Краснодар",
@@ -4109,15 +4121,19 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 40
+        "quantity": 37
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 3
+        "quantity": 1
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 45
+        "quantity": 48
+      },
+      {
+        "warehouseName": "Склад WB РФ ПФО",
+        "quantity": 1
       },
       {
         "warehouseName": "Краснодар",
@@ -4125,7 +4141,7 @@
       },
       {
         "warehouseName": "СК Великий Камень",
-        "quantity": 44
+        "quantity": 46
       }
     ]
   },
@@ -4207,7 +4223,7 @@
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 75
+        "quantity": 74
       },
       {
         "warehouseName": "Склад WB РФ СФО",
@@ -4215,7 +4231,7 @@
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 13
+        "quantity": 12
       },
       {
         "warehouseName": "Краснодар",
@@ -4245,19 +4261,15 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 11
+        "quantity": 13
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 64
-      },
-      {
-        "warehouseName": "Склад WB РФ СФО",
-        "quantity": 2
+        "quantity": 60
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 14
+        "quantity": 12
       },
       {
         "warehouseName": "Коледино",
@@ -4291,15 +4303,15 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 14
+        "quantity": 15
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 58
+        "quantity": 55
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 17
+        "quantity": 14
       },
       {
         "warehouseName": "Коледино",
@@ -4332,10 +4344,6 @@
     "volume": 0.41,
     "warehouses": [
       {
-        "warehouseName": "В пути до получателей",
-        "quantity": 1
-      },
-      {
         "warehouseName": "Всего находится на складах",
         "quantity": 70
       },
@@ -4367,19 +4375,19 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 13
+        "quantity": 14
       },
       {
         "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 4
+        "quantity": 5
       },
       {
         "warehouseName": "Всего находится на складах",
-        "quantity": 49
+        "quantity": 47
       },
       {
         "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 22
+        "quantity": 20
       },
       {
         "warehouseName": "Тула",
@@ -4426,40 +4434,6 @@
     ]
   },
   {
-    "brand": "Petitfee",
-    "subjectName": "Патчи",
-    "vendorCode": "PETITFEE Aura Quartz Hydrogel Eye Mask Pure Opal",
-    "nmId": 180992464,
-    "barcode": "2038754611973",
-    "volume": 0.41,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 5
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 54
-      },
-      {
-        "warehouseName": "Склад WB РФ СФО",
-        "quantity": 40
-      },
-      {
-        "warehouseName": "Коледино",
-        "quantity": 2
-      },
-      {
-        "warehouseName": "Краснодар",
-        "quantity": 11
-      },
-      {
-        "warehouseName": "Невинномысск",
-        "quantity": 1
-      }
-    ]
-  },
-  {
     "brand": "Камера видеонаблюдения IP Wi-Fi",
     "subjectName": "Камеры видеонаблюдения",
     "vendorCode": "videokamera4gneww",
@@ -4498,6 +4472,40 @@
       {
         "warehouseName": "СПБ Шушары",
         "quantity": 10
+      }
+    ]
+  },
+  {
+    "brand": "Petitfee",
+    "subjectName": "Патчи",
+    "vendorCode": "PETITFEE Aura Quartz Hydrogel Eye Mask Pure Opal",
+    "nmId": 180992464,
+    "barcode": "2038754611973",
+    "volume": 0.41,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 4
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 54
+      },
+      {
+        "warehouseName": "Склад WB РФ СФО",
+        "quantity": 40
+      },
+      {
+        "warehouseName": "Коледино",
+        "quantity": 2
+      },
+      {
+        "warehouseName": "Краснодар",
+        "quantity": 11
+      },
+      {
+        "warehouseName": "Невинномысск",
+        "quantity": 1
       }
     ]
   },
@@ -4716,40 +4724,6 @@
     ]
   },
   {
-    "brand": "ENOUGH",
-    "subjectName": "Тональные кремы",
-    "vendorCode": "ENOUGH - Gold Snail Moisture Foundation [Tone 21]",
-    "nmId": 207796898,
-    "barcode": "2039459247900",
-    "volume": 0.39,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 6
-      },
-      {
-        "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 2
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 33
-      },
-      {
-        "warehouseName": "Краснодар",
-        "quantity": 25
-      },
-      {
-        "warehouseName": "Тула",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "СПБ Шушары",
-        "quantity": 7
-      }
-    ]
-  },
-  {
     "brand": "DEOPROCE",
     "subjectName": "Шампуни",
     "vendorCode": "DEOPROCE SHAMPOO+BALSAM - BLACK GARLIC[2000ml]",
@@ -4848,6 +4822,40 @@
       {
         "warehouseName": "СПБ Шушары",
         "quantity": 20
+      }
+    ]
+  },
+  {
+    "brand": "ENOUGH",
+    "subjectName": "Тональные кремы",
+    "vendorCode": "ENOUGH - Gold Snail Moisture Foundation [Tone 21]",
+    "nmId": 207796898,
+    "barcode": "2039459247900",
+    "volume": 0.39,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 5
+      },
+      {
+        "warehouseName": "В пути возвраты на склад WB",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 33
+      },
+      {
+        "warehouseName": "Краснодар",
+        "quantity": 25
+      },
+      {
+        "warehouseName": "Тула",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "СПБ Шушары",
+        "quantity": 7
       }
     ]
   },
@@ -4952,36 +4960,6 @@
     ]
   },
   {
-    "brand": "SKL TECH",
-    "subjectName": "Фигурки и статуэтки",
-    "vendorCode": "dm7dm11-50",
-    "nmId": 555135716,
-    "barcode": "2046492485985",
-    "volume": 14.86,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 13
-      },
-      {
-        "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 2
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 19
-      },
-      {
-        "warehouseName": "Склад WB РФ ПФО",
-        "quantity": 18
-      },
-      {
-        "warehouseName": "Склад WB РФ ЦФО",
-        "quantity": 1
-      }
-    ]
-  },
-  {
     "brand": "DEOPROCE",
     "subjectName": "Шампуни",
     "vendorCode": "DEOPROCE SHAMPOO - BLACK GARLIC[600ml] без колпачка",
@@ -5000,6 +4978,36 @@
       {
         "warehouseName": "СПБ Шушары",
         "quantity": 30
+      }
+    ]
+  },
+  {
+    "brand": "SKL TECH",
+    "subjectName": "Фигурки и статуэтки",
+    "vendorCode": "dm7dm11-50",
+    "nmId": 555135716,
+    "barcode": "2046492485985",
+    "volume": 14.86,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 11
+      },
+      {
+        "warehouseName": "В пути возвраты на склад WB",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 20
+      },
+      {
+        "warehouseName": "Склад WB РФ СФО",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "Склад WB РФ ПФО",
+        "quantity": 19
       }
     ]
   },
@@ -5322,36 +5330,6 @@
     ]
   },
   {
-    "brand": "SKL TECH",
-    "subjectName": "Фигурки и статуэтки",
-    "vendorCode": "dm7dm5-50",
-    "nmId": 555213580,
-    "barcode": "2046493209078",
-    "volume": 15.81,
-    "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 4
-      },
-      {
-        "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 1
-      },
-      {
-        "warehouseName": "Всего находится на складах",
-        "quantity": 14
-      },
-      {
-        "warehouseName": "Склад WB РФ ПФО",
-        "quantity": 13
-      },
-      {
-        "warehouseName": "СЦ Симферополь (Молодежненское)",
-        "quantity": 1
-      }
-    ]
-  },
-  {
     "brand": "Petitfee",
     "subjectName": "Патчи",
     "vendorCode": "PETITFEE Black Pearl & Gold Hydrogel Eye Patch/Gold Hydrogel Eye Patch",
@@ -5408,6 +5386,36 @@
       {
         "warehouseName": "СПБ Шушары",
         "quantity": 7
+      }
+    ]
+  },
+  {
+    "brand": "SKL TECH",
+    "subjectName": "Фигурки и статуэтки",
+    "vendorCode": "dm7dm5-50",
+    "nmId": 555213580,
+    "barcode": "2046493209078",
+    "volume": 15.81,
+    "warehouses": [
+      {
+        "warehouseName": "В пути до получателей",
+        "quantity": 2
+      },
+      {
+        "warehouseName": "В пути возвраты на склад WB",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "Всего находится на складах",
+        "quantity": 15
+      },
+      {
+        "warehouseName": "Склад WB РФ ПФО",
+        "quantity": 14
+      },
+      {
+        "warehouseName": "СЦ Симферополь (Молодежненское)",
+        "quantity": 1
       }
     ]
   },
