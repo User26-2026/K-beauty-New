@@ -10,9 +10,9 @@ description: Обслуживание серверного сбора данны
 | Что | Workflow | Скрипт | Расписание | Куда пишет |
 |---|---|---|---|---|
 | WB: продажи, заказы, остатки, фин.отчёт, поставки, реклама | `.github/workflows/wb_api_fetch.yml` | `tools/wb_api/fetch_data.py` | ежедневно 05:37 UTC (08:37 МСК) | `data/wb_api/*.json` |
-| Ozon: комиссии, тарифы, логистика | `.github/workflows/ozon_api_fetch.yml` | `tools/ozon_api/fetch_tariffs.py` | пн 05:41 UTC | `data/ozon_api/`, `outputs/ozon/` |
+| Ozon: комиссии, тарифы, логистика | `.github/workflows/ozon_api_fetch.yml` | `tools/ozon_api/fetch_tariffs.py` | пн 05:41 UTC | магазин 1: `data/ozon_api/`, `outputs/ozon/`; Ozon2: `data/ozon_api/ozon2/`, `outputs/ozon/ozon2/` |
 
-Workflow коммитит результат в ветку, на которой запущен (по расписанию — ветка по умолчанию репозитория). Ключи — только GitHub Secrets: `WB_TOKEN`, `OZON_CLIENT_ID`, `OZON_API_KEY`. Токен в чат не просить и в репозиторий не коммитить.
+Workflow коммитит результат в ветку, на которой запущен (по расписанию — ветка по умолчанию репозитория). Ключи — только GitHub Secrets: `WB_TOKEN`, `OZON_CLIENT_ID`, `OZON_API_KEY`, для второго магазина Ozon — `OZON2_CLIENT_ID`, `OZON2_API_KEY` (без них шаг Ozon2 пропускается без ошибки). Папки вывода скрипта Ozon — `--out-data` / `--out-xls` (или `OZON_OUT_DATA` / `OZON_OUT_XLS`), по умолчанию — магазин 1. Токен в чат не просить и в репозиторий не коммитить.
 
 ## Диагностика
 
@@ -25,7 +25,7 @@ Workflow коммитит результат в ветку, на которой 
 - **404** — WB отключил версию метода. Актуальные: фин.отчёт `statistics-api /api/v5/supplier/reportDetailByPeriod`; остатки — `seller-analytics-api /api/v1/warehouse_remains` (задание → status → download); поставки — `supplies-api POST /api/v1/supplies`. Сверять с dev.wildberries.ru.
 - **401/403** — у токена нет категории (Статистика, Аналитика, Поставки, Продвижение) или токен истёк — пользователь перевыпускает токен и обновляет секрет.
 - **429** — лимит; не уменьшать паузы в скрипте (fullstats — 1 запрос/мин, reportDetail — 1 запрос/мин).
-- Ozon «ключи не заданы» — нет секрета `OZON_CLIENT_ID` или `OZON_API_KEY`.
+- Ozon «ключи не заданы» — нет секрета `OZON_CLIENT_ID` или `OZON_API_KEY`. Ozon2 «секреты не заданы — пропускаю» — нет `OZON2_CLIENT_ID` / `OZON2_API_KEY`.
 
 ## Правила правок
 

@@ -1,13 +1,32 @@
 ---
 name: ozon-marketplace
-description: Работа с магазином на Ozon (кабинет KOREADOM) — карточки товаров по шаблону Ozon, юнит-экономика и P&L, комиссии/тарифы/логистика из Seller API, воронка, блокеры каталога. Используй для любых задач по Ozon.
+description: Работа с магазинами на Ozon (Ozon = KOREADOM, Ozon2 — второй магазин) — карточки товаров по шаблону Ozon, юнит-экономика и P&L, комиссии/тарифы/логистика из Seller API, воронка, блокеры каталога. Используй для любых задач по Ozon.
 ---
 
 # Ozon
 
+## Магазины
+
+На Ozon два магазина. Перед анализом уточни, о каком речь; если не сказано — первый (Ozon).
+
+| | Ozon (магазин 1) | Ozon2 (магазин 2) |
+|---|---|---|
+| Название | KOREADOM | второй магазин (название уточнит владелец) |
+| Кабинет в листе «Команды» | `OZON` | `OZON2` |
+| Листы Журнала (сервер) | «Ozon Поставки», «Ozon План продаж», «Ozon Юнитка», «Ozon Очередь ответов», «Ozon Реклама», «Ozon Ставки на одобрение», «Ozon Карточки» | те же с префиксом «Ozon2»: «Ozon2 Поставки», «Ozon2 План продаж», «Ozon2 Юнитка», «Ozon2 Очередь ответов», «Ozon2 Реклама», «Ozon2 Ставки на одобрение», «Ozon2 Карточки» |
+| Отправленные ответы | лист «Отзывы», тип «Ozon: …» | лист «Отзывы», тип «Ozon2: …» |
+| Лог сервера | задачи «Ozon …» | задачи «Ozon2 …» (например «Ozon2 Реклама») |
+| Параметры | строки «Ozon …», режим «Ozon: Режим» | строки «Ozon2 …» перекрывают «Ozon …»; режим «Ozon2: Режим» (пусто = ТЕСТ) |
+| Таблица менеджера | «Таблица менеджера Ozon (ID)» | «Таблица менеджера Ozon2 (ID)» |
+| Сводка дня (лист «Сводки», F) | `OZON` | `OZON2` |
+| Тарифы (репозиторий) | `data/ozon_api/*.json`, `outputs/ozon/ozon_tariffs_<дата>.tsv` | `data/ozon_api/ozon2/*.json`, `outputs/ozon/ozon2/ozon_tariffs_<дата>.tsv` |
+| Ключи сбора (GitHub Secrets) | `OZON_CLIENT_ID`, `OZON_API_KEY` | `OZON2_CLIENT_ID`, `OZON2_API_KEY` |
+
+Данные двух магазинов не смешивать: юнитку, рекламу, поставки и ответы считать по своему магазину. Общий итог по Ozon — только явной суммой «Ozon + Ozon2».
+
 ## Данные и инструменты
 
-- Тарифы/комиссии/логистика по нашим SKU: `data/ozon_api/*.json`, таблица `outputs/ozon/ozon_tariffs_<дата>.tsv` — собирает GitHub Actions `Ozon API — комиссии, тарифы, логистика` (пн 08:41 МСК), скрипт `tools/ozon_api/fetch_tariffs.py`. Ключи `OZON_CLIENT_ID`, `OZON_API_KEY` — только в GitHub Secrets.
+- Тарифы/комиссии/логистика по нашим SKU: `data/ozon_api/*.json`, таблица `outputs/ozon/ozon_tariffs_<дата>.tsv` — собирает GitHub Actions `Ozon API — комиссии, тарифы, логистика` (пн 08:41 МСК), скрипт `tools/ozon_api/fetch_tariffs.py`. Ключи `OZON_CLIENT_ID`, `OZON_API_KEY` — только в GitHub Secrets. Тот же workflow собирает второй магазин (Ozon2) в `data/ozon_api/ozon2/` и `outputs/ozon/ozon2/` по секретам `OZON2_CLIENT_ID`, `OZON2_API_KEY`; если их нет — шаг пропускается.
 - `tools/ozon/sales_pnl.py <отчёт_продаж.xls>` — P&L по SKU (маржа, ДРР, ROI).
 - `tools/ozon/funnel.py <аналитика_по_товарам.xlsx>` — воронка и узкое место.
 - `tools/ozon/catalog_health.py <каталог.csv>` — почему «не продаётся».
