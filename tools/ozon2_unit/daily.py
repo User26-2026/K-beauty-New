@@ -2,7 +2,7 @@
 
 Подкоманды (вход — JSON-файлы, сохранённые из Google Sheets get_values):
   sales   <results.json> <ID> <YYYY-MM-DD>  → TSV строк для листа «Продажи по дням» (дата serial, SKU, шт, ...)
-  prices  <results.json> <ID>               → JSON {product_id: {"price":..,"min_analog":..}}
+  prices  <results.json> <ID>               → JSON {product_id: {"price":..,"min_analog":..,"site": цена на сайте с Ozon-картой}}
   compare <unit.json> <history.json> <DD.MM.YYYY> → JSON {"comments": [[текст, дата]...], "history": [[...]...]}
 results.json — значения листа «Результаты команд» (A ID, B часть, C текст), unit.json — 'Юнитка'!A4:AI,
 history.json — 'История'!A2:M.
@@ -40,11 +40,31 @@ def cmd_sales(path, cid, day):
     for sku, a in sorted(agg.items()):
         print("\t".join(map(str, [serial(day), sku] + [round(x, 2) for x in a])))
 
+def site_price(x):
+    """Цена на сайте с Ozon-картой. API её не отдаёт (marketing_price отключён 12.11.2025),
+    восстанавливаем из индексов цен: индекс = f(наша цена на сайте, мин. цена аналога).
+    индекс <= 1: цена = мин × индекс; индекс > 1: цена = мин / (2 − индекс).
+    Сверка 17.12.2026: тонер 6399669263 — расчёт 1463 ₽, на сайте 1465 ₽.
+    Индекс >= 1.9 (карточки-заглушки по 5–20 тыс ₽) и отсутствие индекса → None."""
+    price = float((x.get("price") or {}).get("price") or 0)
+    pi = x.get("price_indexes") or {}
+    est = []
+    for k in ("ozon_index_data", "external_index_data"):
+        o = pi.get(k) or {}
+        mp, iv = float(o.get("min_price") or 0), float(o.get("price_index_value") or 0)
+        if mp > 0 and 0 < iv < 1.9:
+            est.append(mp * iv if iv <= 1 else mp / (2 - iv))
+    if not est:
+        return None
+    v = sum(est) / len(est)
+    return round(v) if not price or v <= price else None
+
 def cmd_prices(path, cid):
     out = {}
     for x in parts(path, cid):
         oi = (x.get("price_indexes") or {}).get("ozon_index_data") or {}
-        out[x["product_id"]] = {"price": (x.get("price") or {}).get("price"), "min_analog": oi.get("min_price") or None}
+        out[x["product_id"]] = {"price": (x.get("price") or {}).get("price"), "min_analog": oi.get("min_price") or None,
+                                "site": site_price(x)}
     print(json.dumps(out, ensure_ascii=False))
 
 def num(s):
