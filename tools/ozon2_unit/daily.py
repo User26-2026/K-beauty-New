@@ -5,6 +5,9 @@
   prices  <results.json> <ID>               → JSON {product_id: {"price":..,"min_analog":..,"site": цена на сайте с Ozon-картой}}
   drr     <results.json> <PERF-ID> <AN-ID>  → JSON {sku: [расход ₽, сумма заказов ₽, шт]} за вчера
   compare <unit.json> <history.json> <DD.MM.YYYY> → JSON {"comments": [[текст, дата]...], "history": [[...]...]}
+  ads     <results.json> <PERF-IDs через запятую> <AN-IDs через запятую> <bids.json> → JSON строк для листа
+          «Реклама по дням» (дата serial, SKU, товар, кампании, ставка, показы, клики, CTR, расход, CPC,
+          заказы шт, сумма заказов, ДРР, CPO); bids.json — значения 'Ozon2 Реклама'!A2:L Журнала
 results.json — значения листа «Результаты команд» (A ID, B часть, C текст), unit.json — 'Юнитка'!A4:AI,
 history.json — 'История'!A2:M.
 """
@@ -151,6 +154,62 @@ def cmd_drr(path, perf_id, an_id):
         out[sku][2] += int(units or 0)
     print(json.dumps({k: [round(v[0], 2), v[1], v[2]] for k, v in out.items()}, ensure_ascii=False))
 
+def num_ru(x):
+    try:
+        return float(str(x or "0").replace("\u00a0", "").replace(" ", "").replace(",", "."))
+    except ValueError:
+        return 0.0
+
+def cmd_ads(path, perf_ids, an_ids, bids_path):
+    """Реклама Ozon2 по товарам и дням (просьба владельца 18.12.2026): ставка, расход, заказы, ДРР.
+    Расход/показы/клики — statistics/daily/json (кампания → SKU по первому слову названия; несколько
+    кампаний на SKU складываются). Заказы — все заказы товара за день из /v1/analytics/data
+    (dimension sku+day, по нашей цене), не заказы из рекламной статистики. ДРР = расход ÷ сумма заказов.
+    Ставка — из листа «Ozon2 Реклама» Журнала (снимки сервера, столбец K «Ставка было»): последний
+    снимок не позже этого дня; дней до первого снимка — пусто."""
+    day = collections.defaultdict(lambda: {"camp": set(), "title": "", "views": 0, "clicks": 0, "spent": 0.0})
+    for pid in perf_ids.split(","):
+        for r in parts(path, pid).get("rows", []):
+            t = (r.get("title") or "").strip()
+            sku = t.split()[0] if t else ""
+            if not sku.isdigit():
+                continue
+            d = day[(r["date"], sku)]
+            d["camp"].add(str(r["id"])); d["title"] = d["title"] or t[len(sku):].strip()
+            d["views"] += int(num_ru(r.get("views"))); d["clicks"] += int(num_ru(r.get("clicks")))
+            d["spent"] += num_ru(r.get("moneySpent"))
+    orders = collections.defaultdict(lambda: [0.0, 0])
+    for aid in an_ids.split(","):
+        for x in (parts(path, aid).get("result") or {}).get("data", []):
+            dims = x["dimensions"]
+            rev, units = (x.get("metrics") or [0, 0])[:2]
+            o = orders[(dims[1]["id"], str(dims[0]["id"]))]
+            o[0] += float(rev or 0); o[1] += int(units or 0)
+    snaps = collections.defaultdict(list)  # кампания → [(дата, ставка)]
+    for r in json.load(open(bids_path)).get("values", []):
+        if len(r) > 10 and r[1] and r[10]:
+            dt = datetime.datetime.strptime(r[0].strip(), "%d.%m.%Y %H:%M")
+            snaps[str(r[1])].append((dt, num_ru(r[10])))
+    def bid(camp, d):
+        end = datetime.datetime.fromisoformat(d) + datetime.timedelta(days=1)
+        s = [b for t, b in sorted(snaps.get(camp, [])) if t < end]
+        return s[-1] if s else None
+    rows = []
+    for (d, sku), v in sorted(day.items(), key=lambda kv: (kv[0][1], kv[0][0])):
+        if not v["views"] and not v["spent"]:
+            continue
+        rev, units = orders.get((d, sku), [0.0, 0])
+        bs = [bid(c, d) for c in sorted(v["camp"])]
+        bs = [b for b in bs if b is not None]
+        sp = round(v["spent"], 2)
+        rows.append([serial(d), int(sku), v["title"], ", ".join(sorted(v["camp"])),
+                     (bs[0] if len(set(bs)) == 1 else " / ".join(f"{b:g}" for b in bs)) if bs else "",
+                     v["views"], v["clicks"], round(v["clicks"] / v["views"], 4) if v["views"] else 0, sp,
+                     round(sp / v["clicks"], 2) if v["clicks"] else "", units, rev,
+                     (round(sp / rev, 4) if rev else ("нет заказов" if sp else 0)),
+                     round(sp / units, 2) if units else ""])
+    print(json.dumps(rows, ensure_ascii=False))
+
 if __name__ == "__main__":
     c, *a = sys.argv[1:]
-    {"sales": cmd_sales, "prices": cmd_prices, "compare": cmd_compare, "drr": cmd_drr}[c](*a)
+    {"sales": cmd_sales, "prices": cmd_prices, "compare": cmd_compare, "drr": cmd_drr, "ads": cmd_ads}[c](*a)
