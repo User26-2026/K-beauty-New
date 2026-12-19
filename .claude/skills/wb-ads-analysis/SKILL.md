@@ -10,9 +10,15 @@ description: Анализ и ведение рекламы на Wildberries по
 ## Данные
 
 - `data/wb_api/adv_upd.json` — списания по кампаниям (дата, `campName` начинается с артикула WB, `updSum`).
-- `data/wb_api/adv_campaigns.json`, `adv_details.json` — кампании, типы, статусы, ставки.
-- `data/wb_api/adv_fullstats.json` — показы, клики, CTR, CPC, заказы по кампаниям (если собрано).
-- `data/wb_api/adv_words.json` — фразы/кластеры по кампаниям (если собрано).
+- `data/wb_api/adv_campaigns.json` — кампании по типам/статусам; `adv_details.json` — ответ
+  `/api/advert/v3/adverts`: ставки, тип оплаты (cpm/cpc), даты запуска, артикулы `nms`.
+- `data/wb_api/adv_fullstats.json` — `/adv/v3/fullstats` за 31 день: показы, клики, CTR, CPC, расход, заказы по кампаниям.
+- `data/wb_api/adv_words.json` — поисковые кластеры за 14 дней (`/adv/v0/normquery/stats`):
+  список `{advert_id, nm_id, from, to, stats:[{norm_query, views, clicks, atbs, orders, ctr, cpc,
+  avg_pos, spend}]}`. Только с даты последнего запуска кампании; у кампаний «полки» кластеров нет;
+  мелкие кластеры WB не отдаёт (сумма ≈60% расхода поиска).
+- Пустой ответ API файл не затирает: если в `fetch_meta.json` → `sub_errors` есть «пустой ответ»
+  по файлу, данные в нём несвежие — смотри дату в `from/to` или коммит.
 - `data/wb_api/orders.json` — заказы (для ДРР по SKU: `priceWithDisc`, без `isCancel`).
 - `data/raketa/raketa_ads_by_sku.tsv` — исторический факт по SKU (ДРР, CPO, CTR, CR).
 - Маржа/шт до рекламы: `Маржа_на_ед + Реклама_на_ед` из `data/raketa/raketa_unit_econ_by_sku.tsv` или расчёт скилом `wb-unit-economics`.

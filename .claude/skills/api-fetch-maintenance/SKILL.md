@@ -22,9 +22,9 @@ Workflow коммитит результат в ветку, на которой 
 
 ## Частые причины
 
-- **404** — WB отключил версию метода. Актуальные: фин.отчёт `statistics-api /api/v5/supplier/reportDetailByPeriod`; остатки — `seller-analytics-api /api/v1/warehouse_remains` (задание → status → download); поставки — `supplies-api POST /api/v1/supplies`. Сверять с dev.wildberries.ru.
-- **401/403** — у токена нет категории (Статистика, Аналитика, Поставки, Продвижение) или токен истёк — пользователь перевыпускает токен и обновляет секрет.
-- **429** — лимит; не уменьшать паузы в скрипте (fullstats — 1 запрос/мин, reportDetail — 1 запрос/мин).
+- **404** — WB отключил версию метода. Актуальные (сверено 16.12.2026): фин.отчёт `finance-api POST /api/finance/v1/sales-reports/detailed` (токен «Финансы», поля camelCase, пагинация `rrdId`); реклама — `GET /api/advert/v3/adverts?advertIds=` (≤50), `GET /adv/v3/fullstats` (≤50 id, ≤31 дня), кластеры `POST /adv/v0/normquery/stats` (≤100 пар advert_id+nm_id); остатки — `seller-analytics-api /api/v1/warehouse_remains` (задание → status → download); поставки — `supplies-api POST /api/v1/supplies`. Сверять с dev.wildberries.ru.
+- **401/403** — у токена нет категории (Статистика, Аналитика, Поставки, Продвижение, Финансы) или токен истёк — пользователь перевыпускает токен и обновляет секрет.
+- **429** — лимит; не уменьшать паузы в скрипте (fullstats — 3 запроса/мин, финотчёт — 1 запрос/мин, normquery — 10/мин). Спека WB качается без авторизации: `https://dev.wildberries.ru/api/swagger/yaml/ru/08-promotion.yaml` (также 12-reports, 13-finances, 07-orders-fbw).
 - Ozon «ключи не заданы» — нет секрета `OZON_CLIENT_ID` или `OZON_API_KEY`. Ozon2 «секреты не заданы — пропускаю» — нет `OZON2_CLIENT_ID` / `OZON2_API_KEY`.
 
 ## Правила правок
