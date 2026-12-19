@@ -9,7 +9,7 @@
           «Реклама по дням» (дата serial, SKU, товар, кампании, ставка, показы, клики, CTR, расход, CPC,
           заказы шт, сумма заказов, ДРР, CPO); bids.json — значения 'Ozon2 Реклама'!A2:L Журнала
 results.json — значения листа «Результаты команд» (A ID, B часть, C текст), unit.json — 'Юнитка'!A4:AI,
-history.json — 'История'!A2:M.
+history.json — 'История'!A2:M. unit.json — 'Юнитка'!A4:AL (с 19.12).
 """
 import collections, datetime, json, sys
 
@@ -83,9 +83,11 @@ def num(s):
         return None
     return v / 100 if pct else v
 
-# колонки 'Юнитка' (0 = A)
-A, B, C, D, E, F, G, H, I, J, K, L, M = range(13)
-AD = 29
+# колонки 'Юнитка' (0 = A). С 19.12.2026 после E вставлены F:H (цены К1–К3 с СПП), остальное сдвинуто на 3:
+# СПП I, ДРР J, маржа K, ROI M, мин. аналог O, топ-3 P, наши заказы 28 дн AG.
+A, B, C, D, E = range(5)
+F, G, H, J, L, M = 8, 9, 10, 12, 14, 15
+AD = 32
 
 def cmd_compare(unit_path, hist_path, today):
     unit = json.load(open(unit_path)).get("values", [])
