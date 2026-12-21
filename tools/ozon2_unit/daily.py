@@ -5,11 +5,12 @@
   prices  <results.json> <ID>               → JSON {product_id: {"price":..,"min_analog":..,"site": цена на сайте с Ozon-картой}}
   drr     <results.json> <PERF-ID> <AN-ID>  → JSON {sku: [расход ₽, сумма заказов ₽, шт]} за вчера
   compare <unit.json> <history.json> <DD.MM.YYYY> → JSON {"comments": [[текст, дата]...], "history": [[...]...]}
+  orders  <results.json> <AN-ID>          → JSON {sku: заказов шт} за период запроса (наши заказы за 7 дн)
   ads     <results.json> <PERF-IDs через запятую> <AN-IDs через запятую> <bids.json> → JSON строк для листа
           «Реклама по дням» (дата serial, SKU, товар, кампании, ставка, показы, клики, CTR, расход, CPC,
           заказы шт, сумма заказов, ДРР, CPO); bids.json — значения 'Ozon2 Реклама'!A2:L Журнала
 results.json — значения листа «Результаты команд» (A ID, B часть, C текст), unit.json — 'Юнитка'!A4:AI,
-history.json — 'История'!A2:M. unit.json — 'Юнитка'!A4:AL (с 19.12).
+history.json — 'История'!A2:M. unit.json — 'Юнитка'!A4:AN (с 21.12).
 """
 import collections, datetime, json, sys
 
@@ -83,7 +84,8 @@ def num(s):
         return None
     return v / 100 if pct else v
 
-# колонки 'Юнитка' (0 = A). С 19.12.2026 после E вставлены F:H (цены К1–К3 с СПП), остальное сдвинуто на 3:
+# колонки 'Юнитка' (0 = A). С 21.12.2026 после AG вставлены AH «Наши заказы вчера», AI «7 дн» — индексы ниже не меняются.
+# С 19.12.2026 после E вставлены F:H (цены К1–К3 с СПП), остальное сдвинуто на 3:
 # СПП I, ДРР J, маржа K, ROI M, мин. аналог O, топ-3 P, наши заказы 28 дн AG.
 A, B, C, D, E = range(5)
 F, G, H, J, L, M = 8, 9, 10, 12, 14, 15
@@ -143,7 +145,7 @@ def cmd_drr(path, perf_id, an_id):
     всех заказов товара за день (по нашей цене, как в аналитике Ozon). Нет рекламы → ДРР 0.
     perf_id — GET api-performance /api/client/statistics/daily/json (dateFrom=dateTo=вчера), название
     кампании начинается с SKU; an_id — /v1/analytics/data (dimension sku, metrics revenue, ordered_units).
-    Выход: {sku: [расход ₽, сумма заказов ₽, заказов шт]} — в 'Юнитка'!BP:BR."""
+    Выход: {sku: [расход ₽, сумма заказов ₽, заказов шт]} — в 'Юнитка'!BU:BW (с 21.12)."""
     out = collections.defaultdict(lambda: [0.0, 0.0, 0])
     for r in parts(path, perf_id).get("rows", []):
         sku = (r.get("title") or "").split()[0] if r.get("title") else ""
@@ -155,6 +157,14 @@ def cmd_drr(path, perf_id, an_id):
         out[sku][1] += float(rev or 0)
         out[sku][2] += int(units or 0)
     print(json.dumps({k: [round(v[0], 2), v[1], v[2]] for k, v in out.items()}, ensure_ascii=False))
+
+def cmd_orders(path, an_id):
+    """Наши заказы, шт, по SKU за период запроса /v1/analytics/data (dimension sku, metrics ordered_units)
+    → 'Юнитка'!AI «Наши заказы 7 дн, шт» (просьба владельца 21.12.2026)."""
+    out = collections.defaultdict(int)
+    for x in (parts(path, an_id).get("result") or {}).get("data", []):
+        out[str(x["dimensions"][0]["id"])] += int((x.get("metrics") or [0])[0] or 0)
+    print(json.dumps(out, ensure_ascii=False))
 
 def num_ru(x):
     try:
@@ -214,4 +224,4 @@ def cmd_ads(path, perf_ids, an_ids, bids_path):
 
 if __name__ == "__main__":
     c, *a = sys.argv[1:]
-    {"sales": cmd_sales, "prices": cmd_prices, "compare": cmd_compare, "drr": cmd_drr, "ads": cmd_ads}[c](*a)
+    {"sales": cmd_sales, "prices": cmd_prices, "compare": cmd_compare, "drr": cmd_drr, "ads": cmd_ads, "orders": cmd_orders}[c](*a)
