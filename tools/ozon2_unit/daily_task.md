@@ -2,7 +2,7 @@
 
 Журнал сервера: таблица 16ZhIG3RdXFerfMw9Gu7Zpd1MAMcJyHaCJIK9SO2nq4w (коннектор Google Sheets). Команды серверу — лист «Команды» (A ID, B создано, C кабинет, D команда, E параметры JSON, F пусто, G статус «НОВАЯ»). Сервер забирает их раз в 2 минуты; полный ответ — лист «Результаты команд» (A ID, B часть, C текст; склеить части по порядку B).
 
-Скрипт разбора: git -C <каталог репозитория K-beauty-New> fetch origin claude/project-thread-r49eol && git -C <каталог репозитория K-beauty-New> show FETCH_HEAD:tools/ozon2_unit/daily.py > /tmp/daily.py (запускать python3 -I /tmp/daily.py ...). Ответы get_values, которые не влезают, коннектор сохраняет в файл — его и передавай скрипту.
+Скрипт разбора: git -C <каталог репозитория K-beauty-New> fetch origin claude/project-thread-qdkuxs && git -C <каталог репозитория K-beauty-New> show FETCH_HEAD:tools/ozon2_unit/daily.py > /tmp/daily.py (запускать python3 -I /tmp/daily.py ...). Ответы get_values, которые не влезают, коннектор сохраняет в файл — его и передавай скрипту.
 
 Задача стартует в 07:47 МСК — всё должно быть записано в таблицу до 09:00 МСК (просьба владельца 21.12). Серверная «Ozon2 Реклама» в это время ещё не шла: ставки берутся из её вчерашних снимков — это нормально.
 
