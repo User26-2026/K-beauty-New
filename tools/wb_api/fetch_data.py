@@ -1,14 +1,19 @@
 """Сбор данных из WB API (только чтение) → data/wb_api/.
 
 Из GitHub Actions резолвятся:
-  - statistics-api.wildberries.ru      (продажи, заказы, фин.отчёт v5)
+  - statistics-api.wildberries.ru      (продажи, заказы)
+  - finance-api.wildberries.ru         (детализация отчёта реализации)
   - seller-analytics-api.wildberries.ru (остатки по складам — отчёт warehouse_remains)
   - supplies-api.wildberries.ru        (поставки FBW — замена старых incomes)
   - advert-api.wildberries.ru          (рекламные кампании, ставки, статистика)
 suppliers-api.wildberries.ru не резолвится из облачных runners GitHub.
 
-Токену WB нужны категории: Статистика, Аналитика, Поставки, Продвижение
-(только чтение). Без «Аналитики» не будет остатков, без «Поставок» — поставок.
+Токену WB нужны категории: Статистика, Аналитика, Поставки, Продвижение,
+Финансы (только чтение). Без «Аналитики» не будет остатков, без «Поставок» —
+поставок, без «Финансов» — финотчёта.
+
+Пустой ответ API (None, [], {}) никогда не затирает прошлый файл: файл
+остаётся как был, а в fetch_meta.json пишется ошибка «пустой ответ».
 """
 import os, json, time, datetime, requests
 from pathlib import Path
@@ -16,6 +21,7 @@ from pathlib import Path
 WB_TOKEN = os.getenv('WB_TOKEN', '')
 
 BASE_STAT  = 'https://statistics-api.wildberries.ru'
+BASE_FINANCE = 'https://finance-api.wildberries.ru'
 BASE_ANALYTICS = 'https://seller-analytics-api.wildberries.ru'
 BASE_SUPPLIES  = 'https://supplies-api.wildberries.ru'
 BASE_ADV   = 'https://advert-api.wildberries.ru'
@@ -82,9 +88,25 @@ def post(base, path, payload, params=None, retries=3):
             time.sleep(2 ** attempt)
 
 
+def is_empty(data):
+    return data is None or (isinstance(data, (list, dict)) and not data)
+
+
 def save(name, data):
+    """Сохраняет ответ в data/wb_api/<name>.json.
+
+    Пустой ответ не пишем: прошлый файл остаётся, ошибка уходит в
+    fetch_meta.json (sub_errors), чтобы сводка видела, что данные несвежие.
+    """
     path = OUT / f'{name}.json'
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=2))
+    if is_empty(data):
+        msg = 'пустой ответ API — оставлен прошлый файл'
+        SUB_ERRORS.append((name, msg))
+        print(f'  skip {path.name} — {msg}')
+        return
+    tmp = path.with_suffix('.json.tmp')
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2))
+    tmp.replace(path)
     size = len(data) if isinstance(data, list) else path.stat().st_size
     print(f'  ok {path.name} — {size}')
 
@@ -148,24 +170,28 @@ def fetch_orders():
 
 
 def fetch_report_detail():
-    """Детализированный финансовый отчёт (реализация) за 30 дней.
+    """Детализация отчётов реализации за 30 дней (Finance API).
 
-    v1 отключён (404), актуальная версия — v5. Пагинация: rrdid = rrd_id
-    последней строки предыдущей страницы, пока WB не вернёт пустой ответ (204).
-    Лимит метода — 1 запрос в минуту.
+    GET /api/v5/supplier/reportDetailByPeriod отключён (404). Замена —
+    POST finance-api /api/finance/v1/sales-reports/detailed, токен категории
+    «Финансы». Поля ответа в camelCase (rrdId, nmId, retailAmount…).
+    Пагинация: rrdId последней строки, пока WB не ответит 204.
+    Лимит — 1 запрос в минуту.
     """
     date_from, date_to = days_ago(30), datetime.date.today().isoformat()
-    out, rrdid = [], 0
+    out, rrd_id = [], 0
     for page in range(20):
-        part = get(BASE_STAT, '/api/v5/supplier/reportDetailByPeriod', params={
+        part = post(BASE_FINANCE, '/api/finance/v1/sales-reports/detailed', {
             'dateFrom': date_from, 'dateTo': date_to,
-            'rrdid': rrdid, 'limit': 100000, 'period': 'daily',
+            'rrdId': rrd_id, 'limit': 100000, 'period': 'daily',
         })
         if not part:
             break
+        if isinstance(part, dict):  # на случай обёртки {"data": [...]}
+            part = part.get('data') or part.get('items') or []
         out.extend(part)
-        rrdid = part[-1].get('rrd_id') or 0
-        if len(part) < 100000 or not rrdid:
+        rrd_id = (part[-1].get('rrdId') if part else 0) or 0
+        if len(part) < 100000 or not rrd_id:
             break
         time.sleep(61)
     save('report_detail', out)
@@ -221,100 +247,95 @@ def fetch_adv_campaigns():
 
 
 def fetch_adv_details(ids):
-    """Детали кампаний по id (ставки, бюджеты, предметы/номенклатуры).
-    POST /adv/v1/promotion/adverts — тело это массив id (макс 50 за запрос).
+    """Детали кампаний: ставки, тип оплаты, даты, артикулы (nms).
+
+    /adv/v1/promotion/adverts удалён (404). Замена —
+    GET /api/advert/v3/adverts?advertIds=1,2,… (до 50 id за запрос,
+    5 запросов/сек). Параметр называется именно advertIds: с другим именем
+    WB вернёт 50 произвольных кампаний.
+    Возвращает список кампаний — нужен для пар кампания+артикул в кластерах.
     """
     if not ids:
         print('  пропуск adv_details — нет id кампаний')
-        return
+        return []
     out = []
     for i in range(0, len(ids), 50):
         chunk = ids[i:i + 50]
-        part = post(BASE_ADV, '/adv/v1/promotion/adverts', chunk)
-        if isinstance(part, list):
-            out.extend(part)
-        time.sleep(1)  # лимит advert-api
+        part = get(BASE_ADV, '/api/advert/v3/adverts',
+                   params={'advertIds': ','.join(str(c) for c in chunk)})
+        out.extend((part or {}).get('adverts') or [])
+        time.sleep(0.3)
     save('adv_details', out)
+    return out
 
 
 def fetch_adv_fullstats(ids):
-    """Статистика по кампаниям за 30 дней (показы, клики, CTR, CPC, ДРР, расход).
-    GET /adv/v3/fullstats (v2 POST → 404, v3 POST → 405, значит только GET).
-    Перебираем варианты имён параметров дат: пустой ответ при первой паре
-    означает, что WB не распознал параметры — пробуем следующую пару.
+    """Статистика по кампаниям за 31 день (показы, клики, CTR, CPC, расход, заказы).
+
+    GET /adv/v3/fullstats?ids=…&beginDate=…&endDate=…
+    Максимум 50 id за запрос (100 давали 400), период ≤ 31 дня,
+    лимит 3 запроса/мин — пауза 21 сек между пачками.
     """
     if not ids:
         print('  пропуск adv_fullstats — нет активных id кампаний')
         return
-    date_from = days_ago(30)
-    date_to = datetime.date.today().isoformat()
-    # Разные поколения v3 ждут разные имена окна дат — пробуем по очереди.
-    param_variants = [
-        {'beginDate': date_from, 'endDate': date_to},  # формат v3 по докам WB
-        {'from': date_from, 'to': date_to},
-        {'dateFrom': date_from, 'dateTo': date_to},
-        {},  # только ids — некоторые версии отдают агрегат за всё время
-    ]
+    params_dates = {'beginDate': days_ago(30),
+                    'endDate': datetime.date.today().isoformat()}
     out = []
-    for i in range(0, len(ids), 100):
-        chunk = ids[i:i + 100]
-        base = {'ids': ','.join(str(c) for c in chunk)}
-        part = None
-        last_err = None
-        for extra in param_variants:
-            try:
-                part = get(BASE_ADV, '/adv/v3/fullstats', params={**base, **extra})
-            except Exception as e:  # 400 на чужие имена параметров — пробуем дальше
-                last_err, part = e, None
-                time.sleep(20)
-                continue
-            if part:  # непустой ответ — параметры подошли
-                print(f'    fullstats params ok: {list(extra) or "ids-only"}')
-                break
-        if not part and last_err:
-            SUB_ERRORS.append(('adv_fullstats', str(last_err)))
+    for i in range(0, len(ids), 50):
+        chunk = ids[i:i + 50]
+        try:
+            part = get(BASE_ADV, '/adv/v3/fullstats', params={
+                'ids': ','.join(str(c) for c in chunk), **params_dates})
+        except Exception as e:  # одна плохая пачка не должна ронять остальные
+            SUB_ERRORS.append(('adv_fullstats', f'пачка {i // 50 + 1}: {e}'))
+            part = None
         if isinstance(part, list):
             out.extend(part)
         elif part:
             out.append(part)
-        if i + 100 < len(ids):
-            time.sleep(60)  # жёсткий лимит 1 запрос/мин
+        if i + 50 < len(ids):
+            time.sleep(21)
     save('adv_fullstats', out)
 
 
-def fetch_adv_words(camps):
-    """Статистика по ключевым фразам активных кампаний.
-    Поиск (type 6): GET /adv/v1/stat/words?id=<advertId>.
-    Авто/АРК (type 8, 9): GET /adv/v2/auto/stat-words?id=<advertId>.
-    Сохраняем по каждой кампании сырой ответ — там фразы/кластеры с показами,
-    кликами, CTR, расходом, заказами для решения «отключить / ± ставка».
+def fetch_adv_words(adverts, days=14):
+    """Статистика поисковых кластеров по парам кампания + артикул.
+
+    Старые /adv/v1/stat/words и /adv/v2/auto/stat-words удалены.
+    Замена — POST /adv/v0/normquery/stats {from, to, items:[{advert_id, nm_id}]},
+    до 100 пар за запрос, 10 запросов/мин. Ответ: stats[] → по каждой паре
+    список кластеров (norm_query, views, clicks, atbs, orders, ctr, cpc,
+    avg_pos, spend). Данные есть только с даты последнего запуска кампании,
+    у кампаний «полки» кластерной статистики нет.
     """
-    if not camps:
-        print('  пропуск adv_words — нет активных кампаний')
+    pairs = []
+    for adv in adverts or []:
+        if adv.get('status') not in (9, 11):
+            continue
+        for nm in adv.get('nms') or []:
+            if nm.get('nmId'):
+                pairs.append({'advert_id': adv['advertId'], 'nm_id': nm['nmId']})
+    if not pairs:
+        print('  пропуск adv_words — нет пар кампания+артикул')
         return
-    # Маршрутизация по типу неоднозначна (тип 9 «Аукцион» != тип 8 «авто»),
-    # поэтому по каждой кампании пробуем оба эндпоинта и берём тот, что ответил.
-    endpoints = ['/adv/v1/stat/words', '/adv/v2/auto/stat-words']
+    date_from = days_ago(days)
+    date_to = datetime.date.today().isoformat()
     out = []
-    ep_404 = {ep: 0 for ep in endpoints}
-    for c in camps:
-        cid, ctype = c['id'], c.get('type')
-        # сначала пробуем эндпоинт, более подходящий типу, потом второй
-        order = endpoints if ctype in (6, 9) else endpoints[::-1]
-        for ep in order:
-            try:
-                data = get(BASE_ADV, ep, params={'id': cid})
-                if data:
-                    out.append({'advertId': cid, 'type': ctype,
-                                'endpoint': ep, 'words': data})
-                    break
-            except Exception as e:
-                if '404' in str(e):
-                    ep_404[ep] += 1
-                else:
-                    print(f'    words err id={cid} type={ctype} {ep}: {e}')
-        time.sleep(0.6)  # бережём лимиты stat-эндпоинтов
-    print(f'    words: собрано {len(out)} кампаний, 404 по эндпоинтам {ep_404}')
+    for i in range(0, len(pairs), 100):
+        chunk = pairs[i:i + 100]
+        try:
+            part = post(BASE_ADV, '/adv/v0/normquery/stats',
+                        {'from': date_from, 'to': date_to, 'items': chunk})
+        except Exception as e:
+            SUB_ERRORS.append(('adv_words', f'пачка {i // 100 + 1}: {e}'))
+            part = None
+        for row in (part or {}).get('stats') or []:
+            if row.get('stats'):
+                out.append({**row, 'from': date_from, 'to': date_to})
+        if i + 100 < len(pairs):
+            time.sleep(7)
+    print(f'    кластеры: пар {len(pairs)}, со статистикой {len(out)}')
     save('adv_words', out)
 
 
@@ -340,11 +361,16 @@ def fetch_advertising():
     ids = [c['id'] for c in camps]
     print(f'  активных кампаний: {len(ids)}')
     sub_errors = []
+    details = {'adverts': []}
+
+    def _details():
+        details['adverts'] = fetch_adv_details(ids)
+
     sub_tasks = [
-        ('adv_details',   lambda: fetch_adv_details(ids)),
+        ('adv_details',   _details),
         ('adv_balance',   fetch_adv_balance),
         ('adv_upd',       fetch_adv_upd),
-        ('adv_words',     lambda: fetch_adv_words(camps)),     # ключи по кампаниям
+        ('adv_words',     lambda: fetch_adv_words(details['adverts'])),  # кластеры
         ('adv_fullstats', lambda: fetch_adv_fullstats(ids)),  # последним — паузы по лимиту
     ]
     for label, fn in sub_tasks:
