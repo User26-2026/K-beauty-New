@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T12:33:11.384900Z",
+  "fetched_at": "2026-12-25T23:53:37.127432Z",
   "errors": [
     [
       "sales",
@@ -15,7 +15,7 @@
     ],
     [
       "report_detail",
-      "401 Client Error: Unauthorized for url: https://statistics-api.wildberries.ru/api/v5/supplier/reportDetailByPeriod?dateFrom=2026-11-25&dateTo=2026-12-25&rrdid=0&limit=100000&period=daily"
+      "401 Client Error: Unauthorized for url: https://finance-api.wildberries.ru/api/finance/v1/sales-reports/detailed"
     ],
     [
       "incomes",
