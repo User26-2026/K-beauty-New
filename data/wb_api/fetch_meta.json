@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-28T14:46:24.333747Z",
+  "fetched_at": "2026-12-29T13:54:16.897856Z",
   "errors": [
     [
       "sales",
-      "401 Client Error: Unauthorized for url: https://statistics-api.wildberries.ru/api/v1/supplier/sales?dateFrom=2026-10-29&flag=0"
+      "401 Client Error: Unauthorized for url: https://statistics-api.wildberries.ru/api/v1/supplier/sales?dateFrom=2026-10-30&flag=0"
     ],
     [
       "stocks",
-      "401 Client Error: Unauthorized for url: https://statistics-api.wildberries.ru/api/v1/supplier/stocks?dateFrom=2026-12-25"
+      "401 Client Error: Unauthorized for url: https://statistics-api.wildberries.ru/api/v1/supplier/stocks?dateFrom=2026-12-26"
     ],
     [
       "orders",
-      "401 Client Error: Unauthorized for url: https://statistics-api.wildberries.ru/api/v1/supplier/orders?dateFrom=2026-10-29&flag=0"
+      "401 Client Error: Unauthorized for url: https://statistics-api.wildberries.ru/api/v1/supplier/orders?dateFrom=2026-10-30&flag=0"
     ],
     [
       "report_detail",
