@@ -99,6 +99,19 @@ def is_empty(data):
     return data is None or (isinstance(data, (list, dict)) and not data)
 
 
+BIG_FILE = 20 * 2**20   # больше — пишем компактно
+MAX_FILE = 95 * 2**20   # лимит GitHub на файл — 100 МБ
+
+
+def _compact(data):
+    """Убрать пустые значения (None, '', 0 не трогаем) в списке словарей."""
+    if isinstance(data, list):
+        return [_compact(x) for x in data]
+    if isinstance(data, dict):
+        return {k: _compact(v) for k, v in data.items() if v is not None and v != ''}
+    return data
+
+
 def save(name, data):
     """Сохраняет ответ в data/wb_api/<name>.json.
 
@@ -112,7 +125,16 @@ def save(name, data):
         print(f'  skip {path.name} — {msg}')
         return
     tmp = path.with_suffix('.json.tmp')
-    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2))
+    text = json.dumps(data, ensure_ascii=False, indent=2)
+    if len(text.encode()) > BIG_FILE:
+        # большие ответы (финотчёт) — компактно и без пустых полей, иначе GitHub не примет файл > 100 МБ
+        text = json.dumps(_compact(data), ensure_ascii=False, separators=(',', ':'))
+    if len(text.encode()) > MAX_FILE:
+        msg = f'файл {len(text.encode()) // 2**20} МБ больше лимита GitHub — не сохранён'
+        SUB_ERRORS.append((name, msg))
+        print(f'  skip {path.name} — {msg}')
+        return
+    tmp.write_text(text)
     tmp.replace(path)
     size = len(data) if isinstance(data, list) else path.stat().st_size
     print(f'  ok {path.name} — {size}')
