@@ -1,0 +1,26 @@
+{
+  "fetched_at": "2026-12-30T06:27:55.096998Z",
+  "errors": [],
+  "tasks_ok": [
+    "sales",
+    "stocks",
+    "orders",
+    "report_detail",
+    "incomes",
+    "advertising"
+  ],
+  "sub_errors": [
+    [
+      "incomes",
+      "пустой ответ API — оставлен прошлый файл"
+    ],
+    [
+      "adv_upd",
+      "пустой ответ API — оставлен прошлый файл"
+    ],
+    [
+      "adv_words",
+      "пустой ответ API — оставлен прошлый файл"
+    ]
+  ]
+}
