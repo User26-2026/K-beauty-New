@@ -1,26 +1,36 @@
 {
-  "fetched_at": "2026-12-30T06:59:52.468580Z",
-  "errors": [],
-  "tasks_ok": [
-    "sales",
-    "stocks",
-    "orders",
-    "report_detail",
-    "incomes",
-    "advertising"
-  ],
-  "sub_errors": [
+  "fetched_at": "2026-12-30T07:38:47.487938Z",
+  "errors": [
+    [
+      "sales",
+      "HTTPSConnectionPool(host='statistics-api.wildberries.ru', port=443): Max retries exceeded with url: /api/v1/supplier/sales?dateFrom=2026-10-31&flag=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='statistics-api.wildberries.ru', port=443) at 0x7f2002abb6d0>, 'Connection to statistics-api.wildberries.ru timed out. (connect timeout=60)'))"
+    ],
+    [
+      "stocks",
+      "HTTPSConnectionPool(host='statistics-api.wildberries.ru', port=443): Max retries exceeded with url: /api/v1/supplier/stocks?dateFrom=2026-12-27 (Caused by ConnectTimeoutError(<HTTPSConnection(host='statistics-api.wildberries.ru', port=443) at 0x7f2002abba10>, 'Connection to statistics-api.wildberries.ru timed out. (connect timeout=60)'))"
+    ],
+    [
+      "orders",
+      "HTTPSConnectionPool(host='statistics-api.wildberries.ru', port=443): Max retries exceeded with url: /api/v1/supplier/orders?dateFrom=2026-10-31&flag=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='statistics-api.wildberries.ru', port=443) at 0x7f2002ad6dd0>, 'Connection to statistics-api.wildberries.ru timed out. (connect timeout=60)'))"
+    ],
+    [
+      "report_detail",
+      "HTTPSConnectionPool(host='finance-api.wildberries.ru', port=443): Max retries exceeded with url: /api/finance/v1/sales-reports/detailed (Caused by ConnectTimeoutError(<HTTPSConnection(host='finance-api.wildberries.ru', port=443) at 0x7f2002aaf750>, 'Connection to finance-api.wildberries.ru timed out. (connect timeout=60)'))"
+    ],
     [
       "incomes",
-      "пустой ответ API — оставлен прошлый файл"
+      "HTTPSConnectionPool(host='supplies-api.wildberries.ru', port=443): Max retries exceeded with url: /api/v1/supplies?limit=1000&offset=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='supplies-api.wildberries.ru', port=443) at 0x7f2002ad7bd0>, 'Connection to supplies-api.wildberries.ru timed out. (connect timeout=60)'))"
     ],
     [
-      "adv_upd",
-      "пустой ответ API — оставлен прошлый файл"
-    ],
+      "advertising",
+      "HTTPSConnectionPool(host='advert-api.wildberries.ru', port=443): Max retries exceeded with url: /adv/v1/promotion/count (Caused by ConnectTimeoutError(<HTTPSConnection(host='advert-api.wildberries.ru', port=443) at 0x7f2002ac5590>, 'Connection to advert-api.wildberries.ru timed out. (connect timeout=60)'))"
+    ]
+  ],
+  "tasks_ok": [],
+  "sub_errors": [
     [
-      "adv_words",
-      "пустой ответ API — оставлен прошлый файл"
+      "stocks_analytics",
+      "HTTPSConnectionPool(host='seller-analytics-api.wildberries.ru', port=443): Max retries exceeded with url: /api/v1/warehouse_remains?groupByNm=true&groupByBarcode=true&groupBySa=true&groupByBrand=true&groupBySubject=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='seller-analytics-api.wildberries.ru', port=443) at 0x7f2002ac7610>, 'Connection to seller-analytics-api.wildberries.ru timed out. (connect timeout=60)'))"
     ]
   ]
 }
