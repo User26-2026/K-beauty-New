@@ -93,7 +93,7 @@
 
 ## Сбор данных и токены
 
-- WB: GitHub Actions `wb_api_fetch.yml`, ежедневно 08:37 МСК, скрипт
+- WB: GitHub Actions `wb_api_fetch.yml`, ежедневно 00:37 и 04:07 МСК, скрипт
   `tools/wb_api/fetch_data.py`. Две параллельные job: WB Коротич (`WB_TOKEN` → `data/wb_api/`)
   и WB Крона (`WB2_TOKEN` → `data/wb_api/wb2/`, `fetch_data.py --out data/wb_api/wb2`;
   если секрета нет — пропуск). Ozon: `ozon_api_fetch.yml`, пн 08:41 МСК —

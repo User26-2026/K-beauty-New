@@ -23,7 +23,7 @@ description: Обслуживание серверного сбора данны
 
 | Что | Workflow | Скрипт | Расписание | Куда пишет |
 |---|---|---|---|---|
-| WB: продажи, заказы, остатки, фин.отчёт, поставки, реклама | `.github/workflows/wb_api_fetch.yml` | `tools/wb_api/fetch_data.py` | ежедневно 05:37 UTC (08:37 МСК), две параллельные job | WB Коротич: `data/wb_api/*.json`; WB Крона (WB2): `data/wb_api/wb2/*.json` |
+| WB: продажи, заказы, остатки, фин.отчёт, поставки, реклама | `.github/workflows/wb_api_fetch.yml` | `tools/wb_api/fetch_data.py` | ежедневно 21:37 и 01:07 UTC (00:37 и 04:07 МСК), две параллельные job | WB Коротич: `data/wb_api/*.json`; WB Крона (WB2): `data/wb_api/wb2/*.json` |
 | Ozon: комиссии, тарифы, логистика | `.github/workflows/ozon_api_fetch.yml` | `tools/ozon_api/fetch_tariffs.py` | пн 05:41 UTC | магазин 1: `data/ozon_api/`, `outputs/ozon/`; Ozon2: `data/ozon_api/ozon2/`, `outputs/ozon/ozon2/` |
 
 Workflow коммитит результат в ветку, на которой запущен (по расписанию — ветка по умолчанию репозитория). Ключи — только GitHub Secrets: `WB_TOKEN`, `WB2_TOKEN` (второй магазин ВБ; без него job WB2 пропускается), `OZON_CLIENT_ID`, `OZON_API_KEY`, для второго магазина Ozon — `OZON2_CLIENT_ID`, `OZON2_API_KEY` (без них шаг Ozon2 пропускается без ошибки). Папки вывода скрипта Ozon — `--out-data` / `--out-xls` (или `OZON_OUT_DATA` / `OZON_OUT_XLS`), по умолчанию — магазин 1. Токен в чат не просить и в репозиторий не коммитить.

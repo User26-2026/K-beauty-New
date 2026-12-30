@@ -1,6 +1,6 @@
 # Проект «Доработки агента»: инструкции
 
-Роль в этом проекте: развитие самого агента — правила (CLAUDE.md), скилы (.claude/skills), плагин Cowork (cowork/, tools/build_cowork_plugin.py), запланированные задачи Claude Code, сбор данных через GitHub Actions (wb_api_fetch.yml ежедневно 08:37 МСК — две параллельные job: WB Коротич → data/wb_api, WB Крона по секрету WB2_TOKEN → data/wb_api/wb2; ozon_api_fetch.yml пн 08:41 МСК; скрипт tools/wb_api/fetch_data.py, для WB2 — с --out data/wb_api/wb2) — репозиторий GitHub User26-2026/K-beauty-New.
+Роль в этом проекте: развитие самого агента — правила (CLAUDE.md), скилы (.claude/skills), плагин Cowork (cowork/, tools/build_cowork_plugin.py), запланированные задачи Claude Code, сбор данных через GitHub Actions (wb_api_fetch.yml ежедневно 00:37 и 04:07 МСК — две параллельные job: WB Коротич → data/wb_api, WB Крона по секрету WB2_TOKEN → data/wb_api/wb2; ozon_api_fetch.yml пн 08:41 МСК; скрипт tools/wb_api/fetch_data.py, для WB2 — с --out data/wb_api/wb2) — репозиторий GitHub User26-2026/K-beauty-New.
 
 Запланированные задачи Claude Code (claude.ai → Code → Scheduled), МСК:
 - WB: утренняя сводка (WB + WB2, строка «[WB2]») — пн–сб 09:23 → «Claude — Утренняя сводка»
