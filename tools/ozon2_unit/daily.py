@@ -40,8 +40,9 @@ def cmd_sales(path, cid, day):
             q = pr.get("quantity") or 1
             sa = m(c.get("sale_amount")); sg = 1 if sa >= 0 else -1
             a = agg[pr["sku"]]
-            a[0] += sg * q; a[1] += sg * m(c.get("seller_price")) * q; a[2] += sg * m(c.get("sale_price")) * q
-            a[3] += sa; a[4] += sg * m(c.get("bonus")); a[5] += sg * abs(m(c.get("commission")))
+            # в возвратах цены и баллы уже со знаком «минус» → берём модуль и ставим знак sg (исправлено 30.12.2026)
+            a[0] += sg * q; a[1] += sg * abs(m(c.get("seller_price"))) * q; a[2] += sg * abs(m(c.get("sale_price"))) * q
+            a[3] += sa; a[4] += sg * abs(m(c.get("bonus"))); a[5] += sg * abs(m(c.get("commission")))
             a[6] += -m((pr.get("delivery") or {}).get("total_accrued"))
     for sku, a in sorted(agg.items()):
         print("\t".join(map(str, [serial(day), sku] + [round(x, 2) for x in a])))
