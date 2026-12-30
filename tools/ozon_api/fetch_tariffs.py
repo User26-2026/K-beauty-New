@@ -7,13 +7,22 @@
 
 Ключи берём из окружения (в GitHub Actions — из secrets):
   OZON_CLIENT_ID, OZON_API_KEY
+Для второго магазина (Ozon2) workflow кладёт в эти же переменные значения
+секретов OZON2_CLIENT_ID / OZON2_API_KEY и задаёт другие папки вывода.
+
+Папки вывода (по умолчанию — первый магазин, как было всегда):
+  --out-data / OZON_OUT_DATA   (по умолчанию data/ozon_api)
+  --out-xls  / OZON_OUT_XLS    (по умолчанию outputs/ozon)
+  --shop     / OZON_SHOP_LABEL (подпись магазина в логе, по умолчанию «Ozon»)
+Относительные пути считаются от корня репозитория.
+Второй магазин: data/ozon_api/ozon2/ и outputs/ozon/ozon2/.
 
 Результат:
-  data/ozon_api/*.json           — сырые ответы API
-  outputs/ozon/ozon_tariffs_<дата>.tsv   — таблица для Google Sheets
-  outputs/ozon/ozon_tariffs_<дата>.xlsx  — та же таблица книгой Excel
+  <out-data>/*.json                       — сырые ответы API
+  <out-xls>/ozon_tariffs_<дата>.tsv       — таблица для Google Sheets
+  <out-xls>/ozon_tariffs_<дата>.xlsx      — та же таблица книгой Excel
 """
-import os, json, time, datetime, requests
+import os, json, time, datetime, argparse, requests
 from pathlib import Path
 
 CLIENT_ID = os.getenv('OZON_CLIENT_ID', '')
@@ -22,10 +31,16 @@ API_KEY   = os.getenv('OZON_API_KEY', '')
 BASE = 'https://api-seller.ozon.ru'
 
 ROOT = Path(__file__).parent.parent.parent
-OUT_DATA = ROOT / 'data' / 'ozon_api'
-OUT_XLS  = ROOT / 'outputs' / 'ozon'
-OUT_DATA.mkdir(parents=True, exist_ok=True)
-OUT_XLS.mkdir(parents=True, exist_ok=True)
+
+
+def _resolve(path_str):
+    p = Path(path_str)
+    return p if p.is_absolute() else ROOT / p
+
+
+OUT_DATA = _resolve(os.getenv('OZON_OUT_DATA') or 'data/ozon_api')
+OUT_XLS  = _resolve(os.getenv('OZON_OUT_XLS') or 'outputs/ozon')
+SHOP_LABEL = os.getenv('OZON_SHOP_LABEL') or 'Ozon'
 
 TODAY = datetime.date.today().isoformat()
 
@@ -211,8 +226,28 @@ def write_xlsx(rows):
 
 # --- main ---------------------------------------------------------------
 
+def parse_args():
+    ap = argparse.ArgumentParser(description='Тарифы Ozon (только чтение)')
+    ap.add_argument('--out-data', help='папка сырых JSON (по умолчанию data/ozon_api)')
+    ap.add_argument('--out-xls', help='папка таблиц (по умолчанию outputs/ozon)')
+    ap.add_argument('--shop', help='подпись магазина в логе (Ozon / Ozon2)')
+    return ap.parse_args()
+
+
 if __name__ == '__main__':
-    print(f'Ozon API fetch — {TODAY}')
+    args = parse_args()
+    if args.out_data:
+        OUT_DATA = _resolve(args.out_data)
+    if args.out_xls:
+        OUT_XLS = _resolve(args.out_xls)
+    if args.shop:
+        SHOP_LABEL = args.shop
+    OUT_DATA.mkdir(parents=True, exist_ok=True)
+    OUT_XLS.mkdir(parents=True, exist_ok=True)
+
+    print(f'Ozon API fetch [{SHOP_LABEL}] — {TODAY}')
+    print(f'  вывод: {OUT_DATA.relative_to(ROOT) if OUT_DATA.is_relative_to(ROOT) else OUT_DATA}'
+          f' | {OUT_XLS.relative_to(ROOT) if OUT_XLS.is_relative_to(ROOT) else OUT_XLS}')
     if not (CLIENT_ID and API_KEY):
         raise SystemExit('OZON_CLIENT_ID / OZON_API_KEY не заданы — выход')
 

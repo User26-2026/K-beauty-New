@@ -24,17 +24,33 @@ jobs:
       - name: Install dependencies
         run: pip install requests openpyxl
 
-      - name: Fetch Ozon tariffs (read-only)
+      # Магазин 1 (Ozon, KOREADOM) — пути вывода прежние: data/ozon_api/, outputs/ozon/
+      - name: Fetch Ozon tariffs — магазин 1 (read-only)
         env:
           OZON_CLIENT_ID: ${{ secrets.OZON_CLIENT_ID }}
           OZON_API_KEY: ${{ secrets.OZON_API_KEY }}
-        run: python tools/ozon_api/fetch_tariffs.py
+        run: python tools/ozon_api/fetch_tariffs.py --shop Ozon
+
+      # Магазин 2 (Ozon2) — свои секреты, вывод в data/ozon_api/ozon2/ и outputs/ozon/ozon2/.
+      # Если секреты OZON2_* не заданы — шаг пропускается без ошибки.
+      - name: Fetch Ozon tariffs — магазин 2, Ozon2 (read-only)
+        if: always()  # второй магазин собираем, даже если первый упал
+        env:
+          OZON_CLIENT_ID: ${{ secrets.OZON2_CLIENT_ID }}
+          OZON_API_KEY: ${{ secrets.OZON2_API_KEY }}
+        run: |
+          if [ -z "$OZON_CLIENT_ID" ] || [ -z "$OZON_API_KEY" ]; then
+            echo "Секреты OZON2_CLIENT_ID / OZON2_API_KEY не заданы — второй магазин пропускаю"
+            exit 0
+          fi
+          python tools/ozon_api/fetch_tariffs.py --shop Ozon2 \
+            --out-data data/ozon_api/ozon2 --out-xls outputs/ozon/ozon2
 
       - name: Commit & push data
         if: always()  # коммитим то, что скачалось, даже при частичных ошибках
         run: |
           git config user.name  "ozon-api-bot"
           git config user.email "ozon-api-bot@noreply"
-          git add data/ozon_api/ outputs/ozon/
-          git diff --cached --quiet || git commit -m "data: Ozon tariffs snapshot $(date -u +%Y-%m-%d)"
+          git add data/ozon_api/ outputs/ozon/  # включая подпапки ozon2/
+          git diff --cached --quiet || git commit -m "data: Ozon tariffs snapshot (Ozon + Ozon2) $(date -u +%Y-%m-%d)"
           git push

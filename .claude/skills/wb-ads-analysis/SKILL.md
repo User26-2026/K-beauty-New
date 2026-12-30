@@ -5,14 +5,34 @@ description: Анализ и ведение рекламы на Wildberries по
 
 # Реклама WB
 
+## Магазины ВБ: WB Коротич (WB) и WB Крона (WB2)
+
+- Магазин 1 — «WB Коротич» (код и кабинет `WB`): данные `data/wb_api/`, листы Журнала без префикса, маржа — Ракета.
+- Магазин 2 — «WB Крона» (код и кабинет `WB2`): данные `data/wb_api/wb2/` (те же файлы, что у магазина 1),
+  листы «WB2 …» в «Журнале агента ВБ» (`16ZhIG3RdXFerfMw9Gu7Zpd1MAMcJyHaCJIK9SO2nq4w`).
+- Ракеты по WB2 нет: маржа/шт — лист «WB2 Юнитка» + общая «Себестоимость» (склад общий с WB Коротич).
+- Данные магазинов не смешивать: отдельные расчёты, строки и выводы WB2 помечать «[WB2]».
+  Если данных/листов WB2 нет (`data/wb_api/wb2/fetch_meta.json` отсутствует) — WB2 пропустить и написать об этом.
+- Реклама WB2: `data/wb_api/wb2/adv_*.json`, `data/wb_api/wb2/orders.json`; быстрая сводка —
+  `python3 tools/wb_api/daily_brief.py --data data/wb_api/wb2 --out outputs/briefs/wb2`.
+- Ставки на одобрение WB2 сервер пишет в «WB2 Ставки на одобрение», журнал рекламы — «WB2 Журнал»,
+  в «Лог сервера» задача «WB2 Реклама». Пороги и регламент — те же, что у WB1.
+- Потолок CPO для WB2 — маржа/шт из «WB2 Юнитка» (не из `data/raketa/`).
+
 Полный регламент: `regulations/01_reklama_vedenie_kampaniy.md`, день менеджера — `regulations/02_menedzher_ezhednevka_i_kompetentsii.md`. Читай их при спорных случаях.
 
 ## Данные
 
 - `data/wb_api/adv_upd.json` — списания по кампаниям (дата, `campName` начинается с артикула WB, `updSum`).
-- `data/wb_api/adv_campaigns.json`, `adv_details.json` — кампании, типы, статусы, ставки.
-- `data/wb_api/adv_fullstats.json` — показы, клики, CTR, CPC, заказы по кампаниям (если собрано).
-- `data/wb_api/adv_words.json` — фразы/кластеры по кампаниям (если собрано).
+- `data/wb_api/adv_campaigns.json` — кампании по типам/статусам; `adv_details.json` — ответ
+  `/api/advert/v3/adverts`: ставки, тип оплаты (cpm/cpc), даты запуска, артикулы `nms`.
+- `data/wb_api/adv_fullstats.json` — `/adv/v3/fullstats` за 31 день: показы, клики, CTR, CPC, расход, заказы по кампаниям.
+- `data/wb_api/adv_words.json` — поисковые кластеры за 14 дней (`/adv/v0/normquery/stats`):
+  список `{advert_id, nm_id, from, to, stats:[{norm_query, views, clicks, atbs, orders, ctr, cpc,
+  avg_pos, spend}]}`. Только с даты последнего запуска кампании; у кампаний «полки» кластеров нет;
+  мелкие кластеры WB не отдаёт (сумма ≈60% расхода поиска).
+- Пустой ответ API файл не затирает: если в `fetch_meta.json` → `sub_errors` есть «пустой ответ»
+  по файлу, данные в нём несвежие — смотри дату в `from/to` или коммит.
 - `data/wb_api/orders.json` — заказы (для ДРР по SKU: `priceWithDisc`, без `isCancel`).
 - `data/raketa/raketa_ads_by_sku.tsv` — исторический факт по SKU (ДРР, CPO, CTR, CR).
 - Маржа/шт до рекламы: `Маржа_на_ед + Реклама_на_ед` из `data/raketa/raketa_unit_econ_by_sku.tsv` или расчёт скилом `wb-unit-economics`.
