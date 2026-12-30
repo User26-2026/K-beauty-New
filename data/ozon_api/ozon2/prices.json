@@ -167,20 +167,20 @@
       "external_index_data": {
         "min_price": 1361,
         "min_price_currency": "RUB",
-        "price_index_value": 0.83,
+        "price_index_value": 0.8,
         "price_index_color": "SUPER",
         "min_price_in_seller": 1361,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 785,
+        "min_price": 786,
         "min_price_currency": "RUB",
-        "price_index_value": 1.31,
+        "price_index_value": 1.28,
         "price_index_color": "RED",
-        "min_price_in_seller": 785,
+        "min_price_in_seller": 786,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "RED",
+      "color_index": "YELLOW",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -366,17 +366,17 @@
       "external_index_data": {
         "min_price": 1589,
         "min_price_currency": "RUB",
-        "price_index_value": 1.08,
+        "price_index_value": 1.07,
         "price_index_color": "RED",
         "min_price_in_seller": 1589,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1186.21,
+        "min_price": 1196.85,
         "min_price_currency": "RUB",
-        "price_index_value": 1.31,
+        "price_index_value": 1.3,
         "price_index_color": "RED",
-        "min_price_in_seller": 1186.21,
+        "min_price_in_seller": 1196.85,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -392,7 +392,7 @@
     }
   },
   {
-    "acquiring": 24.5,
+    "acquiring": 23,
     "offer_id": "Celimax The Real Noni Refresh Clay Mask, 120 мл",
     "product_id": 6950085538,
     "volume_weight": 0.1,
@@ -418,7 +418,7 @@
       "actions": [
         {
           "title": "Эластичный бустинг. Без ограничения срока действия",
-          "value": 2450,
+          "value": 2300,
           "date_from": "2025-03-19T21:00:44Z",
           "date_to": "2027-12-31T20:59:59Z"
         },
@@ -445,6 +445,24 @@
           "value": 500,
           "date_from": "2026-11-16T07:00:00Z",
           "date_to": "2027-02-28T20:59:00Z"
+        },
+        {
+          "title": "Новогодний максимальный бустинг",
+          "value": 2300,
+          "date_from": "2026-12-02T21:00:00Z",
+          "date_to": "2027-01-12T20:59:59Z"
+        },
+        {
+          "title": "Новогодний максимальный бустинг: усиление",
+          "value": 2300,
+          "date_from": "2026-12-06T21:00:00Z",
+          "date_to": "2027-01-12T20:59:59Z"
+        },
+        {
+          "title": "Новогодний супербустинг",
+          "value": 2300,
+          "date_from": "2026-12-09T21:00:00Z",
+          "date_to": "2027-01-12T20:59:59Z"
         },
         {
           "title": "Новогодний спецпроект // 3 период // -20% на Jardin// 16.12 - 31.12_22662",
@@ -542,10 +560,10 @@
     "price": {
       "auto_action_enabled": false,
       "currency_code": "RUB",
-      "marketing_seller_price": 2450,
-      "min_price": 2450,
+      "marketing_seller_price": 2300,
+      "min_price": 2300,
       "old_price": 15000,
-      "price": 2450,
+      "price": 2300,
       "retail_price": 0,
       "vat": 0.07,
       "auto_add_to_ozon_actions_list_enabled": false,
@@ -557,22 +575,22 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1218,
+        "min_price": 1238,
         "min_price_currency": "RUB",
-        "price_index_value": 1.01,
-        "price_index_color": "GREEN",
-        "min_price_in_seller": 1218,
+        "price_index_value": 0.88,
+        "price_index_color": "SUPER",
+        "min_price_in_seller": 1238,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1003,
+        "min_price": 1192,
         "min_price_currency": "RUB",
-        "price_index_value": 1.18,
-        "price_index_color": "RED",
-        "min_price_in_seller": 1003,
+        "price_index_value": 0.92,
+        "price_index_color": "SUPER",
+        "min_price_in_seller": 1192,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "YELLOW",
+      "color_index": "SUPER",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -585,7 +603,7 @@
     }
   },
   {
-    "acquiring": 34,
+    "acquiring": 32,
     "offer_id": "Celimax The Real Noni Energy Repair Cream  50 мл",
     "product_id": 6950817388,
     "volume_weight": 0.1,
@@ -611,7 +629,7 @@
       "actions": [
         {
           "title": "Эластичный бустинг. Без ограничения срока действия",
-          "value": 3400,
+          "value": 3200,
           "date_from": "2025-03-19T21:00:44Z",
           "date_to": "2027-12-31T20:59:59Z"
         },
@@ -735,10 +753,10 @@
     "price": {
       "auto_action_enabled": false,
       "currency_code": "RUB",
-      "marketing_seller_price": 3400,
+      "marketing_seller_price": 3200,
       "min_price": 0,
       "old_price": 15000,
-      "price": 3400,
+      "price": 3200,
       "retail_price": 0,
       "vat": 0.07,
       "auto_add_to_ozon_actions_list_enabled": false,
@@ -752,20 +770,20 @@
       "external_index_data": {
         "min_price": 1379,
         "min_price_currency": "RUB",
-        "price_index_value": 1.22,
+        "price_index_value": 1.11,
         "price_index_color": "RED",
         "min_price_in_seller": 1379,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1398,
+        "min_price": 1474,
         "min_price_currency": "RUB",
-        "price_index_value": 1.21,
-        "price_index_color": "RED",
-        "min_price_in_seller": 1398,
+        "price_index_value": 1.05,
+        "price_index_color": "YELLOW",
+        "min_price_in_seller": 1474,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "RED",
+      "color_index": "YELLOW",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -778,7 +796,7 @@
     }
   },
   {
-    "acquiring": 37,
+    "acquiring": 35,
     "offer_id": "Medicube PDRN Pink Hyaluronic Moisturizing Cream",
     "product_id": 6950817389,
     "volume_weight": 0.1,
@@ -804,7 +822,7 @@
       "actions": [
         {
           "title": "Эластичный бустинг. Без ограничения срока действия",
-          "value": 3700,
+          "value": 3500,
           "date_from": "2025-03-19T21:00:44Z",
           "date_to": "2027-12-31T20:59:59Z"
         },
@@ -835,12 +853,6 @@
         {
           "title": "Новогодний спецпроект // 3 период // -20% на Jardin// 16.12 - 31.12_22662",
           "value": 20,
-          "date_from": "2026-12-16T07:00:00Z",
-          "date_to": "2026-12-31T20:59:59Z"
-        },
-        {
-          "title": "Новогодний спецпроект // 3 период // -25% на Ariel Tide Fairy // 16.12 - 31.12_22663",
-          "value": 25,
           "date_from": "2026-12-16T07:00:00Z",
           "date_to": "2026-12-31T20:59:59Z"
         },
@@ -899,6 +911,24 @@
           "date_to": "2026-12-31T20:59:59Z"
         },
         {
+          "title": "РК. Рассрочка 0-0-6 до 20.01.2028 (Брокер 24)",
+          "value": 6,
+          "date_from": "2027-01-11T08:00:00Z",
+          "date_to": "2028-01-20T20:59:00Z"
+        },
+        {
+          "title": "РК. Рассрочка 0-0-12 до 20.01.2028 (Брокер24)",
+          "value": 12,
+          "date_from": "2027-01-11T08:00:00Z",
+          "date_to": "2028-01-20T20:59:00Z"
+        },
+        {
+          "title": "РК. Рассрочка 0-0-4 до 11.01.2028 (БНПЛ.кз)",
+          "value": 4,
+          "date_from": "2027-01-11T11:00:00Z",
+          "date_to": "2028-01-20T20:59:00Z"
+        },
+        {
           "title": "Накопительные цели Ozon fresh // Январь 2027",
           "value": 500,
           "date_from": "2027-01-01T07:00:00Z",
@@ -928,10 +958,10 @@
     "price": {
       "auto_action_enabled": false,
       "currency_code": "RUB",
-      "marketing_seller_price": 3700,
-      "min_price": 3700,
+      "marketing_seller_price": 3500,
+      "min_price": 3500,
       "old_price": 25000,
-      "price": 3700,
+      "price": 3500,
       "retail_price": 0,
       "vat": 0.07,
       "auto_add_to_ozon_actions_list_enabled": false,
@@ -943,19 +973,19 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 826,
+        "min_price": 757,
         "min_price_currency": "RUB",
-        "price_index_value": 1.54,
+        "price_index_value": 1.58,
         "price_index_color": "RED",
-        "min_price_in_seller": 826,
+        "min_price_in_seller": 757,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 610.85,
+        "min_price": 782.79,
         "min_price_currency": "RUB",
-        "price_index_value": 1.66,
+        "price_index_value": 1.57,
         "price_index_color": "RED",
-        "min_price_in_seller": 610.85,
+        "min_price_in_seller": 782.79,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -1136,19 +1166,19 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 672,
+        "min_price": 1055,
         "min_price_currency": "RUB",
-        "price_index_value": 1.56,
+        "price_index_value": 1.27,
         "price_index_color": "RED",
-        "min_price_in_seller": 672,
+        "min_price_in_seller": 1055,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 903.35,
+        "min_price": 909.05,
         "min_price_currency": "RUB",
-        "price_index_value": 1.41,
+        "price_index_value": 1.37,
         "price_index_color": "RED",
-        "min_price_in_seller": 903.35,
+        "min_price_in_seller": 909.05,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -1331,20 +1361,20 @@
       "external_index_data": {
         "min_price": 1156,
         "min_price_currency": "RUB",
-        "price_index_value": 1.09,
-        "price_index_color": "RED",
+        "price_index_value": 1,
+        "price_index_color": "GREEN",
         "min_price_in_seller": 1156,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 642.96,
+        "min_price": 1206,
         "min_price_currency": "RUB",
-        "price_index_value": 1.49,
-        "price_index_color": "RED",
-        "min_price_in_seller": 642.96,
+        "price_index_value": 0.96,
+        "price_index_color": "GREEN",
+        "min_price_in_seller": 1206,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "RED",
+      "color_index": "GREEN",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -1518,17 +1548,17 @@
       "external_index_data": {
         "min_price": 1297,
         "min_price_currency": "RUB",
-        "price_index_value": 1.38,
+        "price_index_value": 1.34,
         "price_index_color": "RED",
         "min_price_in_seller": 1297,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1016,
+        "min_price": 1238,
         "min_price_currency": "RUB",
-        "price_index_value": 1.51,
+        "price_index_value": 1.37,
         "price_index_color": "RED",
-        "min_price_in_seller": 1016,
+        "min_price_in_seller": 1238,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -1709,19 +1739,19 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1284,
+        "min_price": 1270,
         "min_price_currency": "RUB",
-        "price_index_value": 0.84,
+        "price_index_value": 0.8,
         "price_index_color": "SUPER",
-        "min_price_in_seller": 1284,
+        "min_price_in_seller": 1270,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1189,
+        "min_price": 1292,
         "min_price_currency": "RUB",
-        "price_index_value": 0.91,
+        "price_index_value": 0.79,
         "price_index_color": "SUPER",
-        "min_price_in_seller": 1189,
+        "min_price_in_seller": 1292,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "SUPER",
@@ -1737,7 +1767,7 @@
     }
   },
   {
-    "acquiring": 23.5,
+    "acquiring": 21.5,
     "offer_id": "Celimax Derma Nature Glutathione Longlasting Tone-",
     "product_id": 6950817409,
     "volume_weight": 0.1,
@@ -1763,7 +1793,7 @@
       "actions": [
         {
           "title": "Эластичный бустинг. Без ограничения срока действия",
-          "value": 2350,
+          "value": 2150,
           "date_from": "2025-03-19T21:00:44Z",
           "date_to": "2027-12-31T20:59:59Z"
         },
@@ -1887,10 +1917,10 @@
     "price": {
       "auto_action_enabled": false,
       "currency_code": "RUB",
-      "marketing_seller_price": 2350,
+      "marketing_seller_price": 2150,
       "min_price": 0,
       "old_price": 15000,
-      "price": 2350,
+      "price": 2150,
       "retail_price": 0,
       "vat": 0.07,
       "auto_add_to_ozon_actions_list_enabled": false,
@@ -1902,19 +1932,19 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 543,
+        "min_price": 825,
         "min_price_currency": "RUB",
-        "price_index_value": 1.55,
+        "price_index_value": 1.19,
         "price_index_color": "RED",
-        "min_price_in_seller": 543,
+        "min_price_in_seller": 825,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 873,
+        "min_price": 868,
         "min_price_currency": "RUB",
-        "price_index_value": 1.27,
+        "price_index_value": 1.15,
         "price_index_color": "RED",
-        "min_price_in_seller": 873,
+        "min_price_in_seller": 868,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -1991,12 +2021,6 @@
           "date_to": "2026-12-31T20:59:59Z"
         },
         {
-          "title": "Новогодний спецпроект // 3 период // -25% на Ariel Tide Fairy // 16.12 - 31.12_22663",
-          "value": 25,
-          "date_from": "2026-12-16T07:00:00Z",
-          "date_to": "2026-12-31T20:59:59Z"
-        },
-        {
           "title": "Новогодний спецпроект // 3 период // -20% на Лаб Индастриз// 16.12 - 31.12_22665",
           "value": 20,
           "date_from": "2026-12-16T07:00:00Z",
@@ -2049,6 +2073,24 @@
           "value": 20,
           "date_from": "2026-12-16T07:00:00Z",
           "date_to": "2026-12-31T20:59:59Z"
+        },
+        {
+          "title": "РК. Рассрочка 0-0-6 до 20.01.2028 (Брокер 24)",
+          "value": 6,
+          "date_from": "2027-01-11T08:00:00Z",
+          "date_to": "2028-01-20T20:59:00Z"
+        },
+        {
+          "title": "РК. Рассрочка 0-0-12 до 20.01.2028 (Брокер24)",
+          "value": 12,
+          "date_from": "2027-01-11T08:00:00Z",
+          "date_to": "2028-01-20T20:59:00Z"
+        },
+        {
+          "title": "РК. Рассрочка 0-0-4 до 11.01.2028 (БНПЛ.кз)",
+          "value": 4,
+          "date_from": "2027-01-11T11:00:00Z",
+          "date_to": "2028-01-20T20:59:00Z"
         },
         {
           "title": "Накопительные цели Ozon fresh // Январь 2027",
@@ -2095,22 +2137,22 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 436,
+        "min_price": 796,
         "min_price_currency": "RUB",
-        "price_index_value": 1.6,
+        "price_index_value": 1.22,
         "price_index_color": "RED",
-        "min_price_in_seller": 436,
+        "min_price_in_seller": 796,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 420.73,
+        "min_price": 1166,
         "min_price_currency": "RUB",
-        "price_index_value": 1.61,
-        "price_index_color": "RED",
-        "min_price_in_seller": 420.73,
+        "price_index_value": 0.87,
+        "price_index_color": "SUPER",
+        "min_price_in_seller": 1166,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "RED",
+      "color_index": "YELLOW",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -2123,7 +2165,7 @@
     }
   },
   {
-    "acquiring": 54,
+    "acquiring": 42,
     "offer_id": "Medicube TXA Niacinamide Capsule Cream 55 г",
     "product_id": 6950817416,
     "volume_weight": 0.1,
@@ -2149,7 +2191,7 @@
       "actions": [
         {
           "title": "Эластичный бустинг. Без ограничения срока действия",
-          "value": 5400,
+          "value": 4200,
           "date_from": "2025-03-19T21:00:44Z",
           "date_to": "2027-12-31T20:59:59Z"
         },
@@ -2273,10 +2315,10 @@
     "price": {
       "auto_action_enabled": false,
       "currency_code": "RUB",
-      "marketing_seller_price": 5400,
+      "marketing_seller_price": 4200,
       "min_price": 0,
       "old_price": 25000,
-      "price": 5400,
+      "price": 4200,
       "retail_price": 0,
       "vat": 0.07,
       "auto_add_to_ozon_actions_list_enabled": false,
@@ -2290,17 +2332,17 @@
       "external_index_data": {
         "min_price": 2145,
         "min_price_currency": "RUB",
-        "price_index_value": 1.19,
-        "price_index_color": "RED",
+        "price_index_value": 0.89,
+        "price_index_color": "SUPER",
         "min_price_in_seller": 2145,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 360,
+        "min_price": 449,
         "min_price_currency": "RUB",
-        "price_index_value": 1.86,
+        "price_index_value": 1.76,
         "price_index_color": "RED",
-        "min_price_in_seller": 360,
+        "min_price_in_seller": 449,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -2347,24 +2389,6 @@
           "date_to": "2027-12-31T20:59:59Z"
         },
         {
-          "title": "РК. Рассрочка 0-0-4",
-          "value": 4,
-          "date_from": "2026-09-03T11:00:00Z",
-          "date_to": "2027-01-20T20:59:00Z"
-        },
-        {
-          "title": "РК. Рассрочка 0-0-12 до 31.12.2026",
-          "value": 12,
-          "date_from": "2026-09-10T08:00:00Z",
-          "date_to": "2027-01-20T20:59:00Z"
-        },
-        {
-          "title": "РК. Рассрочка 0-0-6 до 20.01.2027",
-          "value": 6,
-          "date_from": "2026-09-10T21:00:00Z",
-          "date_to": "2027-01-20T20:59:00Z"
-        },
-        {
           "title": "Розыгрыш на Ozon fresh, сотрудники, -500 ₽ на Ozon fresh",
           "value": 500,
           "date_from": "2026-11-16T07:00:00Z",
@@ -2377,8 +2401,38 @@
           "date_to": "2026-12-31T20:59:59Z"
         },
         {
+          "title": "Новогодний спецпроект // 3 период // -25% на Ariel Tide Fairy // 16.12 - 31.12_22663",
+          "value": 25,
+          "date_from": "2026-12-16T07:00:00Z",
+          "date_to": "2026-12-31T20:59:59Z"
+        },
+        {
+          "title": "Новогодний спецпроект // 3 период // -20% на Лаб Индастриз// 16.12 - 31.12_22665",
+          "value": 20,
+          "date_from": "2026-12-16T07:00:00Z",
+          "date_to": "2026-12-31T20:59:59Z"
+        },
+        {
+          "title": "Новогодний спецпроект // 3 период // -20% на Круз // 16.12 - 31.12_22679",
+          "value": 20,
+          "date_from": "2026-12-16T07:00:00Z",
+          "date_to": "2026-12-31T20:59:59Z"
+        },
+        {
           "title": "Новогодний спецпроект // 3 период // -20% на Даниссимо // 16.12 - 31.12_22681",
           "value": 20,
+          "date_from": "2026-12-16T07:00:00Z",
+          "date_to": "2026-12-31T20:59:59Z"
+        },
+        {
+          "title": "Новогодний спецпроект // 3 период // -20% на Essen // 16.12 - 31.12_22682",
+          "value": 20,
+          "date_from": "2026-12-16T07:00:00Z",
+          "date_to": "2026-12-31T20:59:59Z"
+        },
+        {
+          "title": "Новогодний спецпроект // 3 период // -20% на Персил // 16.12 - 31.12_22683",
+          "value": 15,
           "date_from": "2026-12-16T07:00:00Z",
           "date_to": "2026-12-31T20:59:59Z"
         },
@@ -2399,6 +2453,12 @@
           "value": 20,
           "date_from": "2026-12-16T07:00:00Z",
           "date_to": "2026-12-31T20:59:00Z"
+        },
+        {
+          "title": "Новогодний спецпроект // 3 период // -20% на P&G // 16.12 - 31.12_22694",
+          "value": 20,
+          "date_from": "2026-12-16T07:00:00Z",
+          "date_to": "2026-12-31T20:59:59Z"
         },
         {
           "title": "Накопительные цели Ozon fresh // Январь 2027",
@@ -2447,17 +2507,17 @@
       "external_index_data": {
         "min_price": 979,
         "min_price_currency": "RUB",
-        "price_index_value": 1.2,
+        "price_index_value": 1.22,
         "price_index_color": "RED",
         "min_price_in_seller": 979,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 914,
+        "min_price": 676,
         "min_price_currency": "RUB",
-        "price_index_value": 1.26,
+        "price_index_value": 1.46,
         "price_index_color": "RED",
-        "min_price_in_seller": 914,
+        "min_price_in_seller": 676,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -2473,7 +2533,7 @@
     }
   },
   {
-    "acquiring": 29,
+    "acquiring": 27,
     "offer_id": "Celimax Ji Woo Gae One Step Mild Cleansing Pad, 60",
     "product_id": 6950817418,
     "volume_weight": 0.5,
@@ -2499,7 +2559,7 @@
       "actions": [
         {
           "title": "Эластичный бустинг. Без ограничения срока действия",
-          "value": 2900,
+          "value": 2700,
           "date_from": "2025-03-19T21:00:44Z",
           "date_to": "2027-12-31T20:59:59Z"
         },
@@ -2623,10 +2683,10 @@
     "price": {
       "auto_action_enabled": false,
       "currency_code": "RUB",
-      "marketing_seller_price": 2900,
-      "min_price": 2900,
+      "marketing_seller_price": 2700,
+      "min_price": 2700,
       "old_price": 10000,
-      "price": 2900,
+      "price": 2700,
       "retail_price": 0,
       "vat": 0.07,
       "auto_add_to_ozon_actions_list_enabled": false,
@@ -2638,22 +2698,22 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1296,
+        "min_price": 1236,
         "min_price_currency": "RUB",
-        "price_index_value": 1.17,
+        "price_index_value": 1.1,
         "price_index_color": "RED",
-        "min_price_in_seller": 1296,
+        "min_price_in_seller": 1236,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1530,
+        "min_price": 1228,
         "min_price_currency": "RUB",
-        "price_index_value": 1.02,
-        "price_index_color": "YELLOW",
-        "min_price_in_seller": 1530,
+        "price_index_value": 1.11,
+        "price_index_color": "RED",
+        "min_price_in_seller": 1228,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "YELLOW",
+      "color_index": "RED",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -2833,20 +2893,20 @@
       "external_index_data": {
         "min_price": 1109,
         "min_price_currency": "RUB",
-        "price_index_value": 0.88,
+        "price_index_value": 0.85,
         "price_index_color": "SUPER",
         "min_price_in_seller": 1109,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 942,
+        "min_price": 1107,
         "min_price_currency": "RUB",
-        "price_index_value": 1.04,
-        "price_index_color": "YELLOW",
-        "min_price_in_seller": 942,
+        "price_index_value": 0.86,
+        "price_index_color": "SUPER",
+        "min_price_in_seller": 1107,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "GREEN",
+      "color_index": "SUPER",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -2859,7 +2919,7 @@
     }
   },
   {
-    "acquiring": 41,
+    "acquiring": 36.5,
     "offer_id": "Medicube PDRN Pink Exosome Shot Serum 2000, 30 мл",
     "product_id": 6950817421,
     "volume_weight": 0.1,
@@ -2885,7 +2945,7 @@
       "actions": [
         {
           "title": "Эластичный бустинг. Без ограничения срока действия",
-          "value": 4100,
+          "value": 3650,
           "date_from": "2025-03-19T21:00:44Z",
           "date_to": "2027-12-31T20:59:59Z"
         },
@@ -3009,10 +3069,10 @@
     "price": {
       "auto_action_enabled": false,
       "currency_code": "RUB",
-      "marketing_seller_price": 4100,
+      "marketing_seller_price": 3650,
       "min_price": 0,
       "old_price": 15000,
-      "price": 4100,
+      "price": 3650,
       "retail_price": 0,
       "vat": 0.07,
       "auto_add_to_ozon_actions_list_enabled": false,
@@ -3024,20 +3084,20 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1335,
+        "min_price": 1272,
         "min_price_currency": "RUB",
-        "price_index_value": 1.32,
+        "price_index_value": 1.27,
         "price_index_color": "RED",
-        "min_price_in_seller": 1335,
+        "min_price_in_seller": 1272,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 4957,
-        "min_price_currency": "RUB",
-        "price_index_value": 0.4,
-        "price_index_color": "SUPER",
-        "min_price_in_seller": 4957,
-        "min_price_in_seller_currency": "RUB"
+        "min_price": 0,
+        "min_price_currency": "",
+        "price_index_value": 0,
+        "price_index_color": "WITHOUT_INDEX",
+        "min_price_in_seller": 0,
+        "min_price_in_seller_currency": ""
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
@@ -3217,19 +3277,19 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1278,
+        "min_price": 1546,
         "min_price_currency": "RUB",
-        "price_index_value": 1.22,
+        "price_index_value": 1.07,
         "price_index_color": "RED",
-        "min_price_in_seller": 1278,
+        "min_price_in_seller": 1546,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 848.59,
+        "min_price": 646.66,
         "min_price_currency": "RUB",
-        "price_index_value": 1.48,
+        "price_index_value": 1.61,
         "price_index_color": "RED",
-        "min_price_in_seller": 848.59,
+        "min_price_in_seller": 646.66,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -3418,11 +3478,11 @@
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1535.78,
+        "min_price": 1545.48,
         "min_price_currency": "RUB",
         "price_index_value": 1.14,
         "price_index_color": "RED",
-        "min_price_in_seller": 1535.78,
+        "min_price_in_seller": 1545.48,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -3611,17 +3671,17 @@
       "external_index_data": {
         "min_price": 1147,
         "min_price_currency": "RUB",
-        "price_index_value": 1.16,
+        "price_index_value": 1.11,
         "price_index_color": "RED",
         "min_price_in_seller": 1147,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1094,
+        "min_price": 629.11,
         "min_price_currency": "RUB",
-        "price_index_value": 1.2,
+        "price_index_value": 1.51,
         "price_index_color": "RED",
-        "min_price_in_seller": 1094,
+        "min_price_in_seller": 629.11,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -3637,7 +3697,7 @@
     }
   },
   {
-    "acquiring": 43,
+    "acquiring": 37.5,
     "offer_id": "Round Lab Camellia Deep Collagen Firming Cream 50",
     "product_id": 6950817428,
     "volume_weight": 0.1,
@@ -3663,7 +3723,7 @@
       "actions": [
         {
           "title": "Эластичный бустинг. Без ограничения срока действия",
-          "value": 4300,
+          "value": 3750,
           "date_from": "2025-03-19T21:00:44Z",
           "date_to": "2027-12-31T20:59:59Z"
         },
@@ -3787,10 +3847,10 @@
     "price": {
       "auto_action_enabled": false,
       "currency_code": "RUB",
-      "marketing_seller_price": 4300,
-      "min_price": 4300,
+      "marketing_seller_price": 3750,
+      "min_price": 3750,
       "old_price": 15000,
-      "price": 4300,
+      "price": 3750,
       "retail_price": 0,
       "vat": 0.07,
       "auto_add_to_ozon_actions_list_enabled": false,
@@ -3804,17 +3864,17 @@
       "external_index_data": {
         "min_price": 1240,
         "min_price_currency": "RUB",
-        "price_index_value": 1.4,
+        "price_index_value": 1.31,
         "price_index_color": "RED",
         "min_price_in_seller": 1240,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1387.93,
+        "min_price": 1475.42,
         "min_price_currency": "RUB",
-        "price_index_value": 1.33,
+        "price_index_value": 1.18,
         "price_index_color": "RED",
-        "min_price_in_seller": 1387.93,
+        "min_price_in_seller": 1475.42,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -3995,19 +4055,19 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 895,
+        "min_price": 905,
         "min_price_currency": "RUB",
-        "price_index_value": 1.15,
+        "price_index_value": 1.08,
         "price_index_color": "RED",
-        "min_price_in_seller": 895,
+        "min_price_in_seller": 905,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 831,
+        "min_price": 670.32,
         "min_price_currency": "RUB",
-        "price_index_value": 1.21,
+        "price_index_value": 1.32,
         "price_index_color": "RED",
-        "min_price_in_seller": 831,
+        "min_price_in_seller": 670.32,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -4194,19 +4254,19 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1997,
+        "min_price": 1784,
         "min_price_currency": "RUB",
-        "price_index_value": 0.87,
+        "price_index_value": 0.91,
         "price_index_color": "SUPER",
-        "min_price_in_seller": 1997,
+        "min_price_in_seller": 1784,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1505,
+        "min_price": 1496,
         "min_price_currency": "RUB",
-        "price_index_value": 1.13,
+        "price_index_value": 1.08,
         "price_index_color": "RED",
-        "min_price_in_seller": 1505,
+        "min_price_in_seller": 1496,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "YELLOW",
@@ -4222,7 +4282,7 @@
     }
   },
   {
-    "acquiring": 37,
+    "acquiring": 34,
     "offer_id": "Round Lab Pine Calming Cica Cream Plus  60 мл",
     "product_id": 6950817436,
     "volume_weight": 0.1,
@@ -4248,7 +4308,7 @@
       "actions": [
         {
           "title": "Эластичный бустинг. Без ограничения срока действия",
-          "value": 3700,
+          "value": 3400,
           "date_from": "2025-03-19T21:00:44Z",
           "date_to": "2027-12-31T20:59:59Z"
         },
@@ -4275,6 +4335,24 @@
           "value": 500,
           "date_from": "2026-11-16T07:00:00Z",
           "date_to": "2027-02-28T20:59:00Z"
+        },
+        {
+          "title": "Новогодний максимальный бустинг",
+          "value": 3400,
+          "date_from": "2026-12-02T21:00:00Z",
+          "date_to": "2027-01-12T20:59:59Z"
+        },
+        {
+          "title": "Новогодний максимальный бустинг: усиление",
+          "value": 3400,
+          "date_from": "2026-12-06T21:00:00Z",
+          "date_to": "2027-01-12T20:59:59Z"
+        },
+        {
+          "title": "Новогодний супербустинг",
+          "value": 3400,
+          "date_from": "2026-12-09T21:00:00Z",
+          "date_to": "2027-01-12T20:59:59Z"
         },
         {
           "title": "Новогодний спецпроект // 3 период // -20% на Jardin// 16.12 - 31.12_22662",
@@ -4372,10 +4450,10 @@
     "price": {
       "auto_action_enabled": false,
       "currency_code": "RUB",
-      "marketing_seller_price": 3700,
+      "marketing_seller_price": 3400,
       "min_price": 0,
       "old_price": 25000,
-      "price": 3700,
+      "price": 3400,
       "retail_price": 0,
       "vat": 0.07,
       "auto_add_to_ozon_actions_list_enabled": false,
@@ -4389,20 +4467,20 @@
       "external_index_data": {
         "min_price": 1896,
         "min_price_currency": "RUB",
-        "price_index_value": 0.95,
+        "price_index_value": 0.87,
         "price_index_color": "SUPER",
         "min_price_in_seller": 1896,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1669,
+        "min_price": 1658,
         "min_price_currency": "RUB",
-        "price_index_value": 1.07,
-        "price_index_color": "RED",
-        "min_price_in_seller": 1669,
+        "price_index_value": 0.99,
+        "price_index_color": "GREEN",
+        "min_price_in_seller": 1658,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "YELLOW",
+      "color_index": "GREEN",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -4592,17 +4670,17 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1009,
+        "min_price": 1022,
         "min_price_currency": "RUB",
-        "price_index_value": 0.85,
+        "price_index_value": 0.79,
         "price_index_color": "SUPER",
-        "min_price_in_seller": 1009,
+        "min_price_in_seller": 1022,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
         "min_price": 1100,
         "min_price_currency": "RUB",
-        "price_index_value": 0.78,
+        "price_index_value": 0.74,
         "price_index_color": "SUPER",
         "min_price_in_seller": 1100,
         "min_price_in_seller_currency": "RUB"
@@ -4785,17 +4863,17 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1328,
+        "min_price": 1368,
         "min_price_currency": "RUB",
-        "price_index_value": 0.89,
+        "price_index_value": 0.81,
         "price_index_color": "SUPER",
-        "min_price_in_seller": 1328,
+        "min_price_in_seller": 1368,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
         "min_price": 1360,
         "min_price_currency": "RUB",
-        "price_index_value": 0.87,
+        "price_index_value": 0.82,
         "price_index_color": "SUPER",
         "min_price_in_seller": 1360,
         "min_price_in_seller_currency": "RUB"
@@ -4844,118 +4922,10 @@
           "date_to": "2027-12-31T20:59:59Z"
         },
         {
-          "title": "РК. Рассрочка 0-0-4",
-          "value": 4,
-          "date_from": "2026-09-03T11:00:00Z",
-          "date_to": "2027-01-20T20:59:00Z"
-        },
-        {
-          "title": "РК. Рассрочка 0-0-12 до 31.12.2026",
-          "value": 12,
-          "date_from": "2026-09-10T08:00:00Z",
-          "date_to": "2027-01-20T20:59:00Z"
-        },
-        {
-          "title": "РК. Рассрочка 0-0-6 до 20.01.2027",
-          "value": 6,
-          "date_from": "2026-09-10T21:00:00Z",
-          "date_to": "2027-01-20T20:59:00Z"
-        },
-        {
-          "title": "Розыгрыш на Ozon fresh, сотрудники, -500 ₽ на Ozon fresh",
-          "value": 500,
-          "date_from": "2026-11-16T07:00:00Z",
-          "date_to": "2027-02-28T20:59:00Z"
-        },
-        {
-          "title": "Новогодний спецпроект // 3 период // -20% на Jardin// 16.12 - 31.12_22662",
-          "value": 20,
-          "date_from": "2026-12-16T07:00:00Z",
-          "date_to": "2026-12-31T20:59:59Z"
-        },
-        {
-          "title": "Новогодний спецпроект // 3 период // -25% на Ariel Tide Fairy // 16.12 - 31.12_22663",
-          "value": 25,
-          "date_from": "2026-12-16T07:00:00Z",
-          "date_to": "2026-12-31T20:59:59Z"
-        },
-        {
-          "title": "Новогодний спецпроект // 3 период // -20% на Лаб Индастриз// 16.12 - 31.12_22665",
-          "value": 20,
-          "date_from": "2026-12-16T07:00:00Z",
-          "date_to": "2026-12-31T20:59:59Z"
-        },
-        {
-          "title": "Новогодний спецпроект // 3 период // -20% на Круз // 16.12 - 31.12_22679",
-          "value": 20,
-          "date_from": "2026-12-16T07:00:00Z",
-          "date_to": "2026-12-31T20:59:59Z"
-        },
-        {
-          "title": "Новогодний спецпроект // 3 период // -20% на Даниссимо // 16.12 - 31.12_22681",
-          "value": 20,
-          "date_from": "2026-12-16T07:00:00Z",
-          "date_to": "2026-12-31T20:59:59Z"
-        },
-        {
-          "title": "Новогодний спецпроект // 3 период // -20% на Essen // 16.12 - 31.12_22682",
-          "value": 20,
-          "date_from": "2026-12-16T07:00:00Z",
-          "date_to": "2026-12-31T20:59:59Z"
-        },
-        {
-          "title": "Новогодний спецпроект // 3 период // -20% на Персил // 16.12 - 31.12_22683",
-          "value": 15,
-          "date_from": "2026-12-16T07:00:00Z",
-          "date_to": "2026-12-31T20:59:59Z"
-        },
-        {
-          "title": "Новогодний спецпроект // 3 период // -15% на Увелку // 16.12 - 31.12_22684",
-          "value": 20,
-          "date_from": "2026-12-16T07:00:00Z",
-          "date_to": "2026-12-31T20:59:59Z"
-        },
-        {
-          "title": "Новогодний спецпроект // 3 период // -20% на PepsiCo // 16.12 - 31.12",
-          "value": 20,
-          "date_from": "2026-12-16T07:00:00Z",
-          "date_to": "2026-12-31T20:59:00Z"
-        },
-        {
-          "title": "Новогодний спецпроект // 3 период // -20% на Сады Придонья // 16.12 - 31.12",
-          "value": 20,
-          "date_from": "2026-12-16T07:00:00Z",
-          "date_to": "2026-12-31T20:59:00Z"
-        },
-        {
           "title": "Новогодний спецпроект // 3 период // -20% на P&G // 16.12 - 31.12_22694",
           "value": 20,
           "date_from": "2026-12-16T07:00:00Z",
           "date_to": "2026-12-31T20:59:59Z"
-        },
-        {
-          "title": "Накопительные цели Ozon fresh // Январь 2027",
-          "value": 500,
-          "date_from": "2027-01-01T07:00:00Z",
-          "date_to": "2027-01-31T20:59:00Z"
-        },
-        {
-          "title": "Накопительные цели Ozon fresh // Январь 2027 2",
-          "value": 500,
-          "date_from": "2027-01-04T07:00:00Z",
-          "date_to": "2027-01-31T20:59:00Z"
-        },
-        {
-          "title": "Накопительные цели Ozon fresh // Январь 2027 3",
-          "value": 800,
-          "date_from": "2027-01-04T07:00:00Z",
-          "date_to": "2027-01-31T20:59:00Z"
-        },
-        {
-          "title": "Накопительные цели Ozon fresh // Январь 2027 4",
-          "value": 1000,
-          "date_from": "2027-01-04T07:00:00Z",
-          "date_to": "2027-01-31T20:59:00Z"
         }
       ],
       "ozon_actions_exist": false
@@ -4978,22 +4948,22 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 511,
+        "min_price": 977,
         "min_price_currency": "RUB",
-        "price_index_value": 1.51,
-        "price_index_color": "RED",
-        "min_price_in_seller": 511,
+        "price_index_value": 1,
+        "price_index_color": "GREEN",
+        "min_price_in_seller": 977,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 830,
+        "min_price": 1019.78,
         "min_price_currency": "RUB",
-        "price_index_value": 1.2,
-        "price_index_color": "RED",
-        "min_price_in_seller": 830,
+        "price_index_value": 0.95,
+        "price_index_color": "SUPER",
+        "min_price_in_seller": 1019.78,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "RED",
+      "color_index": "GREEN",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -5171,19 +5141,19 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1305,
+        "min_price": 1205,
         "min_price_currency": "RUB",
-        "price_index_value": 1.17,
+        "price_index_value": 1.19,
         "price_index_color": "RED",
-        "min_price_in_seller": 1305,
+        "min_price_in_seller": 1205,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1312,
+        "min_price": 1309,
         "min_price_currency": "RUB",
-        "price_index_value": 1.16,
+        "price_index_value": 1.12,
         "price_index_color": "RED",
-        "min_price_in_seller": 1312,
+        "min_price_in_seller": 1309,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -5366,20 +5336,20 @@
       "external_index_data": {
         "min_price": 1339,
         "min_price_currency": "RUB",
-        "price_index_value": 1.34,
+        "price_index_value": 1.3,
         "price_index_color": "RED",
         "min_price_in_seller": 1339,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1248,
+        "min_price": 2082,
         "min_price_currency": "RUB",
-        "price_index_value": 1.38,
-        "price_index_color": "RED",
-        "min_price_in_seller": 1248,
+        "price_index_value": 0.91,
+        "price_index_color": "SUPER",
+        "min_price_in_seller": 2082,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "RED",
+      "color_index": "YELLOW",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -5557,22 +5527,22 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1103,
+        "min_price": 962,
         "min_price_currency": "RUB",
-        "price_index_value": 0.95,
-        "price_index_color": "SUPER",
-        "min_price_in_seller": 1103,
+        "price_index_value": 1,
+        "price_index_color": "GREEN",
+        "min_price_in_seller": 962,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1240,
+        "min_price": 1094,
         "min_price_currency": "RUB",
-        "price_index_value": 0.85,
+        "price_index_value": 0.88,
         "price_index_color": "SUPER",
-        "min_price_in_seller": 1240,
+        "min_price_in_seller": 1094,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "SUPER",
+      "color_index": "GREEN",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -5646,12 +5616,6 @@
           "date_to": "2026-12-31T20:59:59Z"
         },
         {
-          "title": "Новогодний спецпроект // 3 период // -25% на Ariel Tide Fairy // 16.12 - 31.12_22663",
-          "value": 25,
-          "date_from": "2026-12-16T07:00:00Z",
-          "date_to": "2026-12-31T20:59:59Z"
-        },
-        {
           "title": "Новогодний спецпроект // 3 период // -20% на Лаб Индастриз// 16.12 - 31.12_22665",
           "value": 20,
           "date_from": "2026-12-16T07:00:00Z",
@@ -5706,6 +5670,24 @@
           "date_to": "2026-12-31T20:59:59Z"
         },
         {
+          "title": "РК. Рассрочка 0-0-6 до 20.01.2028 (Брокер 24)",
+          "value": 6,
+          "date_from": "2027-01-11T08:00:00Z",
+          "date_to": "2028-01-20T20:59:00Z"
+        },
+        {
+          "title": "РК. Рассрочка 0-0-12 до 20.01.2028 (Брокер24)",
+          "value": 12,
+          "date_from": "2027-01-11T08:00:00Z",
+          "date_to": "2028-01-20T20:59:00Z"
+        },
+        {
+          "title": "РК. Рассрочка 0-0-4 до 11.01.2028 (БНПЛ.кз)",
+          "value": 4,
+          "date_from": "2027-01-11T11:00:00Z",
+          "date_to": "2028-01-20T20:59:00Z"
+        },
+        {
           "title": "Накопительные цели Ozon fresh // Январь 2027",
           "value": 500,
           "date_from": "2027-01-01T07:00:00Z",
@@ -5758,11 +5740,11 @@
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1273,
+        "min_price": 672,
         "min_price_currency": "RUB",
-        "price_index_value": 0.88,
-        "price_index_color": "SUPER",
-        "min_price_in_seller": 1273,
+        "price_index_value": 1.4,
+        "price_index_color": "RED",
+        "min_price_in_seller": 672,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -5943,22 +5925,22 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 893,
+        "min_price": 916,
         "min_price_currency": "RUB",
-        "price_index_value": 1.02,
-        "price_index_color": "YELLOW",
-        "min_price_in_seller": 893,
+        "price_index_value": 1,
+        "price_index_color": "GREEN",
+        "min_price_in_seller": 916,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 858,
+        "min_price": 938,
         "min_price_currency": "RUB",
-        "price_index_value": 1.06,
-        "price_index_color": "RED",
-        "min_price_in_seller": 858,
+        "price_index_value": 0.98,
+        "price_index_color": "GREEN",
+        "min_price_in_seller": 938,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "YELLOW",
+      "color_index": "GREEN",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -6136,19 +6118,19 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1293,
+        "min_price": 1279,
         "min_price_currency": "RUB",
-        "price_index_value": 1.27,
+        "price_index_value": 1.22,
         "price_index_color": "RED",
-        "min_price_in_seller": 1293,
+        "min_price_in_seller": 1279,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1574,
+        "min_price": 1500,
         "min_price_currency": "RUB",
-        "price_index_value": 1.11,
+        "price_index_value": 1.09,
         "price_index_color": "RED",
-        "min_price_in_seller": 1574,
+        "min_price_in_seller": 1500,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -6331,17 +6313,17 @@
       "external_index_data": {
         "min_price": 846,
         "min_price_currency": "RUB",
-        "price_index_value": 1.42,
+        "price_index_value": 1.38,
         "price_index_color": "RED",
         "min_price_in_seller": 846,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 750.14,
+        "min_price": 1232,
         "min_price_currency": "RUB",
-        "price_index_value": 1.49,
+        "price_index_value": 1.1,
         "price_index_color": "RED",
-        "min_price_in_seller": 750.14,
+        "min_price_in_seller": 1232,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -6524,17 +6506,17 @@
       "external_index_data": {
         "min_price": 791,
         "min_price_currency": "RUB",
-        "price_index_value": 1.59,
+        "price_index_value": 1.57,
         "price_index_color": "RED",
         "min_price_in_seller": 791,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1786,
+        "min_price": 714,
         "min_price_currency": "RUB",
-        "price_index_value": 1.08,
+        "price_index_value": 1.61,
         "price_index_color": "RED",
-        "min_price_in_seller": 1786,
+        "min_price_in_seller": 714,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -6735,20 +6717,20 @@
       "external_index_data": {
         "min_price": 630,
         "min_price_currency": "RUB",
-        "price_index_value": 1.02,
-        "price_index_color": "YELLOW",
+        "price_index_value": 1.01,
+        "price_index_color": "GREEN",
         "min_price_in_seller": 630,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
         "min_price": 650,
         "min_price_currency": "RUB",
-        "price_index_value": 0.99,
+        "price_index_value": 0.98,
         "price_index_color": "GREEN",
         "min_price_in_seller": 650,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "YELLOW",
+      "color_index": "GREEN",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -6926,22 +6908,22 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1401,
+        "min_price": 1429,
         "min_price_currency": "RUB",
-        "price_index_value": 1.05,
-        "price_index_color": "YELLOW",
-        "min_price_in_seller": 1401,
+        "price_index_value": 0.97,
+        "price_index_color": "GREEN",
+        "min_price_in_seller": 1429,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1196,
+        "min_price": 1521,
         "min_price_currency": "RUB",
-        "price_index_value": 1.19,
-        "price_index_color": "RED",
-        "min_price_in_seller": 1196,
+        "price_index_value": 0.91,
+        "price_index_color": "SUPER",
+        "min_price_in_seller": 1521,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "YELLOW",
+      "color_index": "GREEN",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -6960,15 +6942,15 @@
     "volume_weight": 0.1,
     "commissions": {
       "fbo_deliv_to_customer_amount": 25,
-      "fbo_direct_flow_trans_max_amount": 245,
-      "fbo_direct_flow_trans_min_amount": 39,
-      "fbo_return_flow_amount": 97,
+      "fbo_direct_flow_trans_max_amount": 282,
+      "fbo_direct_flow_trans_min_amount": 40,
+      "fbo_return_flow_amount": 99,
       "fbs_deliv_to_customer_amount": 25,
-      "fbs_direct_flow_trans_min_amount": 39,
-      "fbs_direct_flow_trans_max_amount": 245,
+      "fbs_direct_flow_trans_min_amount": 40,
+      "fbs_direct_flow_trans_max_amount": 282,
       "fbs_first_mile_max_amount": 10,
       "fbs_first_mile_min_amount": 0,
-      "fbs_return_flow_amount": 245,
+      "fbs_return_flow_amount": 282,
       "sales_percent_fbo": 52,
       "sales_percent_fbs": 52,
       "sales_percent_rfbs": 52,
@@ -7119,22 +7101,22 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1295,
+        "min_price": 1041,
         "min_price_currency": "RUB",
-        "price_index_value": 0.91,
-        "price_index_color": "SUPER",
-        "min_price_in_seller": 1295,
+        "price_index_value": 1.07,
+        "price_index_color": "RED",
+        "min_price_in_seller": 1041,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1228,
+        "min_price": 1246,
         "min_price_currency": "RUB",
-        "price_index_value": 0.96,
-        "price_index_color": "GREEN",
-        "min_price_in_seller": 1228,
+        "price_index_value": 0.9,
+        "price_index_color": "SUPER",
+        "min_price_in_seller": 1246,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "GREEN",
+      "color_index": "YELLOW",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -7147,7 +7129,7 @@
     }
   },
   {
-    "acquiring": 45,
+    "acquiring": 41,
     "offer_id": "Medicube PDRN Pink Collagen Capsule Cream 55 мг",
     "product_id": 6950817550,
     "volume_weight": 0.2,
@@ -7173,7 +7155,7 @@
       "actions": [
         {
           "title": "Эластичный бустинг. Без ограничения срока действия",
-          "value": 4500,
+          "value": 4100,
           "date_from": "2025-03-19T21:00:44Z",
           "date_to": "2027-12-31T20:59:59Z"
         },
@@ -7297,10 +7279,10 @@
     "price": {
       "auto_action_enabled": false,
       "currency_code": "RUB",
-      "marketing_seller_price": 4500,
-      "min_price": 4500,
+      "marketing_seller_price": 4100,
+      "min_price": 4100,
       "old_price": 25000,
-      "price": 4500,
+      "price": 4100,
       "retail_price": 0,
       "vat": 0.07,
       "auto_add_to_ozon_actions_list_enabled": false,
@@ -7312,19 +7294,19 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 723,
+        "min_price": 757,
         "min_price_currency": "RUB",
-        "price_index_value": 1.67,
+        "price_index_value": 1.62,
         "price_index_color": "RED",
-        "min_price_in_seller": 723,
+        "min_price_in_seller": 757,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1121,
+        "min_price": 2156,
         "min_price_currency": "RUB",
-        "price_index_value": 1.49,
-        "price_index_color": "RED",
-        "min_price_in_seller": 1121,
+        "price_index_value": 0.92,
+        "price_index_color": "SUPER",
+        "min_price_in_seller": 2156,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -7387,6 +7369,24 @@
           "value": 6,
           "date_from": "2026-09-10T21:00:00Z",
           "date_to": "2027-01-20T20:59:00Z"
+        },
+        {
+          "title": "РК. Рассрочка 0-0-6 до 20.01.2028 (Брокер 24)",
+          "value": 6,
+          "date_from": "2027-01-11T08:00:00Z",
+          "date_to": "2028-01-20T20:59:00Z"
+        },
+        {
+          "title": "РК. Рассрочка 0-0-12 до 20.01.2028 (Брокер24)",
+          "value": 12,
+          "date_from": "2027-01-11T08:00:00Z",
+          "date_to": "2028-01-20T20:59:00Z"
+        },
+        {
+          "title": "РК. Рассрочка 0-0-4 до 11.01.2028 (БНПЛ.кз)",
+          "value": 4,
+          "date_from": "2027-01-11T11:00:00Z",
+          "date_to": "2028-01-20T20:59:00Z"
         }
       ],
       "ozon_actions_exist": false
@@ -7409,35 +7409,35 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 708,
+        "min_price": 676,
         "min_price_currency": "RUB",
-        "price_index_value": 1.46,
+        "price_index_value": 1.48,
         "price_index_color": "RED",
-        "min_price_in_seller": 708,
+        "min_price_in_seller": 676,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1029,
+        "min_price": 1033,
         "min_price_currency": "RUB",
-        "price_index_value": 1.21,
+        "price_index_value": 1.2,
         "price_index_color": "RED",
-        "min_price_in_seller": 1029,
+        "min_price_in_seller": 1033,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 708,
+        "min_price": 676,
         "min_price_currency": "RUB",
-        "price_index_value": 1.46,
+        "price_index_value": 1.48,
         "price_index_color": "RED",
-        "min_price_in_seller": 708,
+        "min_price_in_seller": 676,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
     }
   },
   {
-    "acquiring": 36.5,
+    "acquiring": 34,
     "offer_id": "SKIN 1004 Madagascar Centella Ampoule 55 ml",
     "product_id": 6950884465,
     "volume_weight": 0.2,
@@ -7463,7 +7463,7 @@
       "actions": [
         {
           "title": "Эластичный бустинг. Без ограничения срока действия",
-          "value": 3650,
+          "value": 3400,
           "date_from": "2025-03-19T21:00:44Z",
           "date_to": "2027-12-31T20:59:59Z"
         },
@@ -7587,10 +7587,10 @@
     "price": {
       "auto_action_enabled": false,
       "currency_code": "RUB",
-      "marketing_seller_price": 3650,
-      "min_price": 3650,
+      "marketing_seller_price": 3400,
+      "min_price": 3400,
       "old_price": 25000,
-      "price": 3650,
+      "price": 3400,
       "retail_price": 0,
       "vat": 0.07,
       "auto_add_to_ozon_actions_list_enabled": false,
@@ -7604,20 +7604,20 @@
       "external_index_data": {
         "min_price": 1225,
         "min_price_currency": "RUB",
-        "price_index_value": 1.3,
+        "price_index_value": 1.24,
         "price_index_color": "RED",
         "min_price_in_seller": 1225,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1190.14,
+        "min_price": 1638,
         "min_price_currency": "RUB",
-        "price_index_value": 1.32,
-        "price_index_color": "RED",
-        "min_price_in_seller": 1190.14,
+        "price_index_value": 0.99,
+        "price_index_color": "GREEN",
+        "min_price_in_seller": 1638,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "RED",
+      "color_index": "YELLOW",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -7795,19 +7795,19 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 850,
+        "min_price": 829,
         "min_price_currency": "RUB",
         "price_index_value": 1.61,
         "price_index_color": "RED",
-        "min_price_in_seller": 850,
+        "min_price_in_seller": 829,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1989,
+        "min_price": 415.51,
         "min_price_currency": "RUB",
-        "price_index_value": 1.08,
+        "price_index_value": 1.81,
         "price_index_color": "RED",
-        "min_price_in_seller": 1989,
+        "min_price_in_seller": 415.51,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -7990,26 +7990,26 @@
       "external_index_data": {
         "min_price": 637,
         "min_price_currency": "RUB",
-        "price_index_value": 1.31,
+        "price_index_value": 1.3,
         "price_index_color": "RED",
         "min_price_in_seller": 637,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 397.9,
+        "min_price": 401.47,
         "min_price_currency": "RUB",
-        "price_index_value": 1.57,
+        "price_index_value": 1.56,
         "price_index_color": "RED",
-        "min_price_in_seller": 397.9,
+        "min_price_in_seller": 401.47,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 901,
+        "min_price": 906,
         "min_price_currency": "RUB",
-        "price_index_value": 1.02,
-        "price_index_color": "YELLOW",
-        "min_price_in_seller": 901,
+        "price_index_value": 1.01,
+        "price_index_color": "GREEN",
+        "min_price_in_seller": 906,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -8181,22 +8181,22 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1745,
+        "min_price": 1713,
         "min_price_currency": "RUB",
-        "price_index_value": 1.06,
-        "price_index_color": "RED",
-        "min_price_in_seller": 1745,
+        "price_index_value": 0.99,
+        "price_index_color": "GREEN",
+        "min_price_in_seller": 1713,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1589,
+        "min_price": 1584,
         "min_price_currency": "RUB",
-        "price_index_value": 1.15,
+        "price_index_value": 1.07,
         "price_index_color": "RED",
-        "min_price_in_seller": 1589,
+        "min_price_in_seller": 1584,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "RED",
+      "color_index": "YELLOW",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -8270,12 +8270,6 @@
           "date_to": "2026-12-31T20:59:59Z"
         },
         {
-          "title": "Новогодний спецпроект // 3 период // -25% на Ariel Tide Fairy // 16.12 - 31.12_22663",
-          "value": 25,
-          "date_from": "2026-12-16T07:00:00Z",
-          "date_to": "2026-12-31T20:59:59Z"
-        },
-        {
           "title": "Новогодний спецпроект // 3 период // -20% на Лаб Индастриз// 16.12 - 31.12_22665",
           "value": 20,
           "date_from": "2026-12-16T07:00:00Z",
@@ -8330,6 +8324,24 @@
           "date_to": "2026-12-31T20:59:59Z"
         },
         {
+          "title": "РК. Рассрочка 0-0-6 до 20.01.2028 (Брокер 24)",
+          "value": 6,
+          "date_from": "2027-01-11T08:00:00Z",
+          "date_to": "2028-01-20T20:59:00Z"
+        },
+        {
+          "title": "РК. Рассрочка 0-0-12 до 20.01.2028 (Брокер24)",
+          "value": 12,
+          "date_from": "2027-01-11T08:00:00Z",
+          "date_to": "2028-01-20T20:59:00Z"
+        },
+        {
+          "title": "РК. Рассрочка 0-0-4 до 11.01.2028 (БНПЛ.кз)",
+          "value": 4,
+          "date_from": "2027-01-11T11:00:00Z",
+          "date_to": "2028-01-20T20:59:00Z"
+        },
+        {
           "title": "Накопительные цели Ozon fresh // Январь 2027",
           "value": 500,
           "date_from": "2027-01-01T07:00:00Z",
@@ -8374,19 +8386,19 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 926,
+        "min_price": 839,
         "min_price_currency": "RUB",
-        "price_index_value": 1.04,
-        "price_index_color": "YELLOW",
-        "min_price_in_seller": 926,
+        "price_index_value": 1.09,
+        "price_index_color": "RED",
+        "min_price_in_seller": 839,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 999,
+        "min_price": 1100,
         "min_price_currency": "RUB",
-        "price_index_value": 0.97,
-        "price_index_color": "GREEN",
-        "min_price_in_seller": 999,
+        "price_index_value": 0.84,
+        "price_index_color": "SUPER",
+        "min_price_in_seller": 1100,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "YELLOW",
@@ -8575,11 +8587,11 @@
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 360.45,
+        "min_price": 363.32,
         "min_price_currency": "RUB",
         "price_index_value": 1.8,
         "price_index_color": "RED",
-        "min_price_in_seller": 360.45,
+        "min_price_in_seller": 363.32,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -8672,14 +8684,14 @@
         "min_price_in_seller_currency": ""
       },
       "ozon_index_data": {
-        "min_price": 1963,
+        "min_price": 1988,
         "min_price_currency": "RUB",
-        "price_index_value": 1.02,
-        "price_index_color": "YELLOW",
-        "min_price_in_seller": 1963,
+        "price_index_value": 1,
+        "price_index_color": "GREEN",
+        "min_price_in_seller": 1988,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "YELLOW",
+      "color_index": "GREEN",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -8761,28 +8773,28 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1319,
+        "min_price": 1261,
         "min_price_currency": "RUB",
-        "price_index_value": 1.34,
+        "price_index_value": 1.31,
         "price_index_color": "RED",
-        "min_price_in_seller": 1319,
+        "min_price_in_seller": 1261,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1002,
+        "min_price": 1010,
         "min_price_currency": "RUB",
-        "price_index_value": 1.5,
+        "price_index_value": 1.45,
         "price_index_color": "RED",
-        "min_price_in_seller": 1002,
+        "min_price_in_seller": 1010,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 1319,
+        "min_price": 1261,
         "min_price_currency": "RUB",
-        "price_index_value": 1.34,
+        "price_index_value": 1.31,
         "price_index_color": "RED",
-        "min_price_in_seller": 1319,
+        "min_price_in_seller": 1261,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -8858,28 +8870,28 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1741,
+        "min_price": 1335,
         "min_price_currency": "RUB",
-        "price_index_value": 1.33,
+        "price_index_value": 1.43,
         "price_index_color": "RED",
-        "min_price_in_seller": 1741,
+        "min_price_in_seller": 1335,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1312,
+        "min_price": 1318,
         "min_price_currency": "RUB",
-        "price_index_value": 1.49,
+        "price_index_value": 1.44,
         "price_index_color": "RED",
-        "min_price_in_seller": 1312,
+        "min_price_in_seller": 1318,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 1741,
+        "min_price": 1335,
         "min_price_currency": "RUB",
-        "price_index_value": 1.33,
+        "price_index_value": 1.43,
         "price_index_color": "RED",
-        "min_price_in_seller": 1741,
+        "min_price_in_seller": 1335,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -8955,28 +8967,28 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1741,
+        "min_price": 1335,
         "min_price_currency": "RUB",
-        "price_index_value": 1.33,
+        "price_index_value": 1.48,
         "price_index_color": "RED",
-        "min_price_in_seller": 1741,
+        "min_price_in_seller": 1335,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 2054,
+        "min_price": 2038,
         "min_price_currency": "RUB",
-        "price_index_value": 1.21,
+        "price_index_value": 1.2,
         "price_index_color": "RED",
-        "min_price_in_seller": 2054,
+        "min_price_in_seller": 2038,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 1741,
+        "min_price": 1335,
         "min_price_currency": "RUB",
-        "price_index_value": 1.33,
+        "price_index_value": 1.48,
         "price_index_color": "RED",
-        "min_price_in_seller": 1741,
+        "min_price_in_seller": 1335,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -9060,11 +9072,11 @@
         "min_price_in_seller_currency": ""
       },
       "ozon_index_data": {
-        "min_price": 676,
+        "min_price": 688,
         "min_price_currency": "RUB",
-        "price_index_value": 1.48,
+        "price_index_value": 1.47,
         "price_index_color": "RED",
-        "min_price_in_seller": 676,
+        "min_price_in_seller": 688,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -9228,28 +9240,28 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 787,
+        "min_price": 752,
         "min_price_currency": "RUB",
-        "price_index_value": 1.4,
+        "price_index_value": 1.42,
         "price_index_color": "RED",
-        "min_price_in_seller": 787,
+        "min_price_in_seller": 752,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 682,
+        "min_price": 691,
         "min_price_currency": "RUB",
-        "price_index_value": 1.48,
+        "price_index_value": 1.47,
         "price_index_color": "RED",
-        "min_price_in_seller": 682,
+        "min_price_in_seller": 691,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 787,
+        "min_price": 752,
         "min_price_currency": "RUB",
-        "price_index_value": 1.4,
+        "price_index_value": 1.42,
         "price_index_color": "RED",
-        "min_price_in_seller": 787,
+        "min_price_in_seller": 752,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -9333,11 +9345,11 @@
         "min_price_in_seller_currency": ""
       },
       "ozon_index_data": {
-        "min_price": 4186,
+        "min_price": 4166,
         "min_price_currency": "RUB",
         "price_index_value": 0.78,
         "price_index_color": "SUPER",
-        "min_price_in_seller": 4186,
+        "min_price_in_seller": 4166,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "SUPER",
@@ -9422,28 +9434,28 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 988,
+        "min_price": 943,
         "min_price_currency": "RUB",
-        "price_index_value": 1.25,
+        "price_index_value": 1.27,
         "price_index_color": "RED",
-        "min_price_in_seller": 988,
+        "min_price_in_seller": 943,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1093,
+        "min_price": 1102,
         "min_price_currency": "RUB",
-        "price_index_value": 1.17,
+        "price_index_value": 1.15,
         "price_index_color": "RED",
-        "min_price_in_seller": 1093,
+        "min_price_in_seller": 1102,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 988,
+        "min_price": 943,
         "min_price_currency": "RUB",
-        "price_index_value": 1.25,
+        "price_index_value": 1.27,
         "price_index_color": "RED",
-        "min_price_in_seller": 988,
+        "min_price_in_seller": 943,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -9519,28 +9531,28 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 605,
+        "min_price": 578,
         "min_price_currency": "RUB",
-        "price_index_value": 1.54,
+        "price_index_value": 1.55,
         "price_index_color": "RED",
-        "min_price_in_seller": 605,
+        "min_price_in_seller": 578,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 675,
+        "min_price": 687,
         "min_price_currency": "RUB",
-        "price_index_value": 1.48,
+        "price_index_value": 1.47,
         "price_index_color": "RED",
-        "min_price_in_seller": 675,
+        "min_price_in_seller": 687,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 605,
+        "min_price": 578,
         "min_price_currency": "RUB",
-        "price_index_value": 1.54,
+        "price_index_value": 1.55,
         "price_index_color": "RED",
-        "min_price_in_seller": 605,
+        "min_price_in_seller": 578,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -9616,29 +9628,29 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 0,
-        "min_price_currency": "",
-        "price_index_value": 0,
-        "price_index_color": "WITHOUT_INDEX",
-        "min_price_in_seller": 0,
-        "min_price_in_seller_currency": ""
+        "min_price": 578,
+        "min_price_currency": "RUB",
+        "price_index_value": 1.55,
+        "price_index_color": "RED",
+        "min_price_in_seller": 578,
+        "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 681,
+        "min_price": 689,
         "min_price_currency": "RUB",
-        "price_index_value": 1.48,
+        "price_index_value": 1.47,
         "price_index_color": "RED",
-        "min_price_in_seller": 681,
+        "min_price_in_seller": 689,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 0,
-        "min_price_currency": "",
-        "price_index_value": 0,
-        "price_index_color": "WITHOUT_INDEX",
-        "min_price_in_seller": 0,
-        "min_price_in_seller_currency": ""
+        "min_price": 578,
+        "min_price_currency": "RUB",
+        "price_index_value": 1.55,
+        "price_index_color": "RED",
+        "min_price_in_seller": 578,
+        "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
     }
@@ -9792,11 +9804,11 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 787,
+        "min_price": 578,
         "min_price_currency": "RUB",
-        "price_index_value": 1.4,
+        "price_index_value": 1.7,
         "price_index_color": "RED",
-        "min_price_in_seller": 787,
+        "min_price_in_seller": 578,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
@@ -9809,11 +9821,11 @@
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 787,
+        "min_price": 578,
         "min_price_currency": "RUB",
-        "price_index_value": 1.4,
+        "price_index_value": 1.7,
         "price_index_color": "RED",
-        "min_price_in_seller": 787,
+        "min_price_in_seller": 578,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -9889,28 +9901,28 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 605,
+        "min_price": 578,
         "min_price_currency": "RUB",
-        "price_index_value": 1.54,
+        "price_index_value": 1.55,
         "price_index_color": "RED",
-        "min_price_in_seller": 605,
+        "min_price_in_seller": 578,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 676,
+        "min_price": 688,
         "min_price_currency": "RUB",
-        "price_index_value": 1.48,
+        "price_index_value": 1.47,
         "price_index_color": "RED",
-        "min_price_in_seller": 676,
+        "min_price_in_seller": 688,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 605,
+        "min_price": 578,
         "min_price_currency": "RUB",
-        "price_index_value": 1.54,
+        "price_index_value": 1.55,
         "price_index_color": "RED",
-        "min_price_in_seller": 605,
+        "min_price_in_seller": 578,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -9986,28 +9998,28 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 787,
+        "min_price": 752,
         "min_price_currency": "RUB",
-        "price_index_value": 1.4,
+        "price_index_value": 1.42,
         "price_index_color": "RED",
-        "min_price_in_seller": 787,
+        "min_price_in_seller": 752,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 676,
+        "min_price": 688,
         "min_price_currency": "RUB",
-        "price_index_value": 1.48,
+        "price_index_value": 1.47,
         "price_index_color": "RED",
-        "min_price_in_seller": 676,
+        "min_price_in_seller": 688,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 787,
+        "min_price": 752,
         "min_price_currency": "RUB",
-        "price_index_value": 1.4,
+        "price_index_value": 1.42,
         "price_index_color": "RED",
-        "min_price_in_seller": 787,
+        "min_price_in_seller": 752,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -10181,17 +10193,17 @@
       "external_index_data": {
         "min_price": 1272,
         "min_price_currency": "RUB",
-        "price_index_value": 1.24,
+        "price_index_value": 1.18,
         "price_index_color": "RED",
         "min_price_in_seller": 1272,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 416.81,
+        "min_price": 1087.94,
         "min_price_currency": "RUB",
-        "price_index_value": 1.75,
+        "price_index_value": 1.3,
         "price_index_color": "RED",
-        "min_price_in_seller": 416.81,
+        "min_price_in_seller": 1087.94,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -10374,17 +10386,17 @@
       "external_index_data": {
         "min_price": 1010,
         "min_price_currency": "RUB",
-        "price_index_value": 1.32,
+        "price_index_value": 1.28,
         "price_index_color": "RED",
         "min_price_in_seller": 1010,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 423.05,
+        "min_price": 747,
         "min_price_currency": "RUB",
-        "price_index_value": 1.72,
+        "price_index_value": 1.47,
         "price_index_color": "RED",
-        "min_price_in_seller": 423.05,
+        "min_price_in_seller": 747,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -10583,28 +10595,28 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 534,
+        "min_price": 1021,
         "min_price_currency": "RUB",
-        "price_index_value": 1.51,
-        "price_index_color": "RED",
-        "min_price_in_seller": 534,
+        "price_index_value": 1,
+        "price_index_color": "GREEN",
+        "min_price_in_seller": 1021,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1054.59,
+        "min_price": 789,
         "min_price_currency": "RUB",
-        "price_index_value": 1.03,
-        "price_index_color": "YELLOW",
-        "min_price_in_seller": 1054.59,
+        "price_index_value": 1.23,
+        "price_index_color": "RED",
+        "min_price_in_seller": 789,
         "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "RED",
+      "color_index": "GREEN",
       "self_marketplaces_index_data": {
-        "min_price": 1014,
+        "min_price": 1021,
         "min_price_currency": "RUB",
-        "price_index_value": 1.07,
-        "price_index_color": "RED",
-        "min_price_in_seller": 1014,
+        "price_index_value": 1,
+        "price_index_color": "GREEN",
+        "min_price_in_seller": 1021,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -10778,17 +10790,17 @@
       "external_index_data": {
         "min_price": 1174,
         "min_price_currency": "RUB",
-        "price_index_value": 1.1,
-        "price_index_color": "RED",
+        "price_index_value": 1.05,
+        "price_index_color": "YELLOW",
         "min_price_in_seller": 1174,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 254.69,
+        "min_price": 314.01,
         "min_price_currency": "RUB",
-        "price_index_value": 1.81,
+        "price_index_value": 1.75,
         "price_index_color": "RED",
-        "min_price_in_seller": 254.69,
+        "min_price_in_seller": 314.01,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -10986,11 +10998,11 @@
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 452,
+        "min_price": 454,
         "min_price_currency": "RUB",
-        "price_index_value": 1.04,
+        "price_index_value": 1.03,
         "price_index_color": "YELLOW",
-        "min_price_in_seller": 452,
+        "min_price_in_seller": 454,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -11170,17 +11182,17 @@
       "external_index_data": {
         "min_price": 1216,
         "min_price_currency": "RUB",
-        "price_index_value": 1.05,
-        "price_index_color": "YELLOW",
+        "price_index_value": 0.98,
+        "price_index_color": "GREEN",
         "min_price_in_seller": 1216,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1039,
+        "min_price": 936,
         "min_price_currency": "RUB",
-        "price_index_value": 1.19,
+        "price_index_value": 1.22,
         "price_index_color": "RED",
-        "min_price_in_seller": 1039,
+        "min_price_in_seller": 936,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "YELLOW",
@@ -11361,28 +11373,28 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 902,
+        "min_price": 907,
         "min_price_currency": "RUB",
-        "price_index_value": 1.25,
+        "price_index_value": 1.26,
         "price_index_color": "RED",
-        "min_price_in_seller": 902,
+        "min_price_in_seller": 907,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 540.23,
+        "min_price": 810,
         "min_price_currency": "RUB",
-        "price_index_value": 1.55,
+        "price_index_value": 1.34,
         "price_index_color": "RED",
-        "min_price_in_seller": 540.23,
+        "min_price_in_seller": 810,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 902,
+        "min_price": 907,
         "min_price_currency": "RUB",
-        "price_index_value": 1.25,
+        "price_index_value": 1.26,
         "price_index_color": "RED",
-        "min_price_in_seller": 902,
+        "min_price_in_seller": 907,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -11554,28 +11566,28 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1422,
+        "min_price": 1390,
         "min_price_currency": "RUB",
-        "price_index_value": 1.18,
+        "price_index_value": 1.14,
         "price_index_color": "RED",
-        "min_price_in_seller": 1422,
+        "min_price_in_seller": 1390,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1368,
+        "min_price": 1381,
         "min_price_currency": "RUB",
-        "price_index_value": 1.22,
+        "price_index_value": 1.15,
         "price_index_color": "RED",
-        "min_price_in_seller": 1368,
+        "min_price_in_seller": 1381,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 1836,
+        "min_price": 1846,
         "min_price_currency": "RUB",
-        "price_index_value": 0.95,
+        "price_index_value": 0.88,
         "price_index_color": "SUPER",
-        "min_price_in_seller": 1836,
+        "min_price_in_seller": 1846,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -11757,6 +11769,12 @@
           "date_to": "2027-01-20T20:59:00Z"
         },
         {
+          "title": "РК. Рассрочка 0-0-12 до 31.12.2026",
+          "value": 12,
+          "date_from": "2026-09-10T08:00:00Z",
+          "date_to": "2027-01-20T20:59:00Z"
+        },
+        {
           "title": "РК. Рассрочка 0-0-6 до 20.01.2027",
           "value": 6,
           "date_from": "2026-09-10T21:00:00Z",
@@ -11845,18 +11863,6 @@
           "value": 500,
           "date_from": "2027-01-04T07:00:00Z",
           "date_to": "2027-01-31T20:59:00Z"
-        },
-        {
-          "title": "Накопительные цели Ozon fresh // Январь 2027 3",
-          "value": 800,
-          "date_from": "2027-01-04T07:00:00Z",
-          "date_to": "2027-01-31T20:59:00Z"
-        },
-        {
-          "title": "Накопительные цели Ozon fresh // Январь 2027 4",
-          "value": 1000,
-          "date_from": "2027-01-04T07:00:00Z",
-          "date_to": "2027-01-31T20:59:00Z"
         }
       ],
       "ozon_actions_exist": false
@@ -11879,29 +11885,29 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 938,
+        "min_price": 917,
         "min_price_currency": "RUB",
-        "price_index_value": 1.27,
+        "price_index_value": 1.28,
         "price_index_color": "RED",
-        "min_price_in_seller": 938,
+        "min_price_in_seller": 917,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 1071.53,
+        "min_price": 1081,
         "min_price_currency": "RUB",
-        "price_index_value": 1.17,
+        "price_index_value": 1.16,
         "price_index_color": "RED",
-        "min_price_in_seller": 1071.53,
+        "min_price_in_seller": 1081,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 1141,
-        "min_price_currency": "RUB",
-        "price_index_value": 1.12,
-        "price_index_color": "RED",
-        "min_price_in_seller": 1141,
-        "min_price_in_seller_currency": "RUB"
+        "min_price": 0,
+        "min_price_currency": "",
+        "price_index_value": 0,
+        "price_index_color": "WITHOUT_INDEX",
+        "min_price_in_seller": 0,
+        "min_price_in_seller_currency": ""
       },
       "competitor_index_data": null
     }
@@ -11951,11 +11957,11 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 850,
+        "min_price": 829,
         "min_price_currency": "RUB",
         "price_index_value": 0.1,
         "price_index_color": "SUPER",
-        "min_price_in_seller": 850,
+        "min_price_in_seller": 829,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
@@ -12095,19 +12101,19 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1997,
+        "min_price": 1784,
         "min_price_currency": "RUB",
         "price_index_value": 0.1,
         "price_index_color": "SUPER",
-        "min_price_in_seller": 1997,
+        "min_price_in_seller": 1784,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 4153,
+        "min_price": 4154,
         "min_price_currency": "RUB",
         "price_index_value": 0.1,
         "price_index_color": "SUPER",
-        "min_price_in_seller": 4153,
+        "min_price_in_seller": 4154,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "SUPER",
@@ -12239,20 +12245,20 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 10352,
-        "min_price_currency": "RUB",
-        "price_index_value": 0.1,
-        "price_index_color": "SUPER",
-        "min_price_in_seller": 10352,
-        "min_price_in_seller_currency": "RUB"
-      },
-      "ozon_index_data": {
         "min_price": 0,
         "min_price_currency": "",
         "price_index_value": 0,
         "price_index_color": "WITHOUT_INDEX",
         "min_price_in_seller": 0,
         "min_price_in_seller_currency": ""
+      },
+      "ozon_index_data": {
+        "min_price": 1267,
+        "min_price_currency": "RUB",
+        "price_index_value": 0.1,
+        "price_index_color": "SUPER",
+        "min_price_in_seller": 1267,
+        "min_price_in_seller_currency": "RUB"
       },
       "color_index": "SUPER",
       "self_marketplaces_index_data": {
@@ -12319,12 +12325,12 @@
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 0,
-        "min_price_currency": "",
-        "price_index_value": 0,
-        "price_index_color": "WITHOUT_INDEX",
-        "min_price_in_seller": 0,
-        "min_price_in_seller_currency": ""
+        "min_price": 1830,
+        "min_price_currency": "RUB",
+        "price_index_value": 0.1,
+        "price_index_color": "SUPER",
+        "min_price_in_seller": 1830,
+        "min_price_in_seller_currency": "RUB"
       },
       "color_index": "SUPER",
       "self_marketplaces_index_data": {
@@ -12607,11 +12613,11 @@
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 2149,
+        "min_price": 2145,
         "min_price_currency": "RUB",
         "price_index_value": 0.1,
         "price_index_color": "SUPER",
-        "min_price_in_seller": 2149,
+        "min_price_in_seller": 2145,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "SUPER",
@@ -12671,11 +12677,11 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 1756,
+        "min_price": 1766,
         "min_price_currency": "RUB",
         "price_index_value": 0.1,
         "price_index_color": "SUPER",
-        "min_price_in_seller": 1756,
+        "min_price_in_seller": 1766,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
@@ -12764,7 +12770,7 @@
       "external_index_data": {
         "min_price": 1437,
         "min_price_currency": "RUB",
-        "price_index_value": 0.86,
+        "price_index_value": 0.78,
         "price_index_color": "SUPER",
         "min_price_in_seller": 1437,
         "min_price_in_seller_currency": "RUB"
@@ -12964,11 +12970,11 @@
         "min_price_in_seller_currency": ""
       },
       "ozon_index_data": {
-        "min_price": 1844,
+        "min_price": 1724,
         "min_price_currency": "RUB",
-        "price_index_value": 1.27,
+        "price_index_value": 1.23,
         "price_index_color": "RED",
-        "min_price_in_seller": 1844,
+        "min_price_in_seller": 1724,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -13055,8 +13061,8 @@
       "external_index_data": {
         "min_price": 2487,
         "min_price_currency": "RUB",
-        "price_index_value": 1.06,
-        "price_index_color": "RED",
+        "price_index_value": 0.94,
+        "price_index_color": "SUPER",
         "min_price_in_seller": 2487,
         "min_price_in_seller_currency": "RUB"
       },
@@ -13068,7 +13074,7 @@
         "min_price_in_seller": 0,
         "min_price_in_seller_currency": ""
       },
-      "color_index": "RED",
+      "color_index": "SUPER",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
@@ -13106,6 +13112,18 @@
       "current_period_to": null,
       "actions": [
         {
+          "title": "РК. Рассрочка 0-0-4",
+          "value": 4,
+          "date_from": "2026-09-03T11:00:00Z",
+          "date_to": "2027-01-20T20:59:00Z"
+        },
+        {
+          "title": "РК. Рассрочка 0-0-12 до 31.12.2026",
+          "value": 12,
+          "date_from": "2026-09-10T08:00:00Z",
+          "date_to": "2027-01-20T20:59:00Z"
+        },
+        {
           "title": "РК. Рассрочка 0-0-6 до 20.01.2027",
           "value": 6,
           "date_from": "2026-09-10T21:00:00Z",
@@ -13116,12 +13134,6 @@
           "value": 500,
           "date_from": "2026-11-16T07:00:00Z",
           "date_to": "2027-02-28T20:59:00Z"
-        },
-        {
-          "title": "Рассрочка РБ - 100% клиентов. Включен глобал до 200 евро",
-          "value": 12,
-          "date_from": "2026-03-04T13:30:00Z",
-          "date_to": "2027-01-25T20:59:00Z"
         },
         {
           "title": "Новогодний спецпроект // 3 период // -20% на Jardin// 16.12 - 31.12_22662",
@@ -13234,19 +13246,19 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 465,
+        "min_price": 442,
         "min_price_currency": "RUB",
-        "price_index_value": 1.82,
+        "price_index_value": 1.83,
         "price_index_color": "RED",
-        "min_price_in_seller": 465,
+        "min_price_in_seller": 442,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 413,
+        "min_price": 436,
         "min_price_currency": "RUB",
-        "price_index_value": 1.84,
+        "price_index_value": 1.83,
         "price_index_color": "RED",
-        "min_price_in_seller": 413,
+        "min_price_in_seller": 436,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -13286,6 +13298,18 @@
       "current_period_from": null,
       "current_period_to": null,
       "actions": [
+        {
+          "title": "РК. Рассрочка 0-0-4",
+          "value": 4,
+          "date_from": "2026-09-03T11:00:00Z",
+          "date_to": "2027-01-20T20:59:00Z"
+        },
+        {
+          "title": "РК. Рассрочка 0-0-12 до 31.12.2026",
+          "value": 12,
+          "date_from": "2026-09-10T08:00:00Z",
+          "date_to": "2027-01-20T20:59:00Z"
+        },
         {
           "title": "РК. Рассрочка 0-0-6 до 20.01.2027",
           "value": 6,
@@ -13423,20 +13447,20 @@
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 506,
+        "min_price": 504,
         "min_price_currency": "RUB",
         "price_index_value": 1.94,
         "price_index_color": "RED",
-        "min_price_in_seller": 506,
+        "min_price_in_seller": 504,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 788,
+        "min_price": 794,
         "min_price_currency": "RUB",
         "price_index_value": 1.9,
         "price_index_color": "RED",
-        "min_price_in_seller": 788,
+        "min_price_in_seller": 794,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -13504,11 +13528,11 @@
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 925,
+        "min_price": 931,
         "min_price_currency": "RUB",
         "price_index_value": 1.94,
         "price_index_color": "RED",
-        "min_price_in_seller": 925,
+        "min_price_in_seller": 931,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -13539,6 +13563,12 @@
       "current_period_from": null,
       "current_period_to": null,
       "actions": [
+        {
+          "title": "РК. Рассрочка 0-0-12 до 31.12.2026",
+          "value": 12,
+          "date_from": "2026-09-10T08:00:00Z",
+          "date_to": "2027-01-20T20:59:00Z"
+        },
         {
           "title": "РК. Рассрочка 0-0-6 до 20.01.2027",
           "value": 6,
@@ -13670,26 +13700,26 @@
       "external_index_data": {
         "min_price": 576,
         "min_price_currency": "RUB",
-        "price_index_value": 1.93,
+        "price_index_value": 1.92,
         "price_index_color": "RED",
         "min_price_in_seller": 576,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 626,
+        "min_price": 599,
         "min_price_currency": "RUB",
         "price_index_value": 1.92,
         "price_index_color": "RED",
-        "min_price_in_seller": 626,
+        "min_price_in_seller": 599,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 682,
+        "min_price": 686,
         "min_price_currency": "RUB",
         "price_index_value": 1.91,
         "price_index_color": "RED",
-        "min_price_in_seller": 682,
+        "min_price_in_seller": 686,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -13720,6 +13750,12 @@
       "current_period_from": null,
       "current_period_to": null,
       "actions": [
+        {
+          "title": "РК. Рассрочка 0-0-12 до 31.12.2026",
+          "value": 12,
+          "date_from": "2026-09-10T08:00:00Z",
+          "date_to": "2027-01-20T20:59:00Z"
+        },
         {
           "title": "РК. Рассрочка 0-0-6 до 20.01.2027",
           "value": 6,
@@ -13849,28 +13885,28 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 532,
+        "min_price": 546,
         "min_price_currency": "RUB",
         "price_index_value": 1.93,
         "price_index_color": "RED",
-        "min_price_in_seller": 532,
+        "min_price_in_seller": 546,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 303.73,
+        "min_price": 305.02,
         "min_price_currency": "RUB",
         "price_index_value": 1.96,
         "price_index_color": "RED",
-        "min_price_in_seller": 303.73,
+        "min_price_in_seller": 305.02,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 587,
+        "min_price": 592,
         "min_price_currency": "RUB",
-        "price_index_value": 1.93,
+        "price_index_value": 1.92,
         "price_index_color": "RED",
-        "min_price_in_seller": 587,
+        "min_price_in_seller": 592,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -13929,11 +13965,11 @@
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 547,
+        "min_price": 590,
         "min_price_currency": "RUB",
         "price_index_value": 1.96,
         "price_index_color": "RED",
-        "min_price_in_seller": 547,
+        "min_price_in_seller": 590,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
@@ -13973,6 +14009,12 @@
       "current_period_from": null,
       "current_period_to": null,
       "actions": [
+        {
+          "title": "РК. Рассрочка 0-0-12 до 31.12.2026",
+          "value": 12,
+          "date_from": "2026-09-10T08:00:00Z",
+          "date_to": "2027-01-20T20:59:00Z"
+        },
         {
           "title": "РК. Рассрочка 0-0-6 до 20.01.2027",
           "value": 6,
@@ -14104,7 +14146,7 @@
       "external_index_data": {
         "min_price": 1080,
         "min_price_currency": "RUB",
-        "price_index_value": 1.87,
+        "price_index_value": 1.86,
         "price_index_color": "RED",
         "min_price_in_seller": 1080,
         "min_price_in_seller_currency": "RUB"
@@ -14119,11 +14161,11 @@
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 1215,
+        "min_price": 1222,
         "min_price_currency": "RUB",
-        "price_index_value": 1.85,
+        "price_index_value": 1.84,
         "price_index_color": "RED",
-        "min_price_in_seller": 1215,
+        "min_price_in_seller": 1222,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -14154,6 +14196,12 @@
       "current_period_from": null,
       "current_period_to": null,
       "actions": [
+        {
+          "title": "РК. Рассрочка 0-0-12 до 31.12.2026",
+          "value": 12,
+          "date_from": "2026-09-10T08:00:00Z",
+          "date_to": "2027-01-20T20:59:00Z"
+        },
         {
           "title": "РК. Рассрочка 0-0-6 до 20.01.2027",
           "value": 6,
@@ -14283,28 +14331,28 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 519,
+        "min_price": 546,
         "min_price_currency": "RUB",
         "price_index_value": 1.93,
         "price_index_color": "RED",
-        "min_price_in_seller": 519,
+        "min_price_in_seller": 546,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 500,
+        "min_price": 572,
         "min_price_currency": "RUB",
-        "price_index_value": 1.94,
+        "price_index_value": 1.92,
         "price_index_color": "RED",
-        "min_price_in_seller": 500,
+        "min_price_in_seller": 572,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 1031,
+        "min_price": 1037,
         "min_price_currency": "RUB",
-        "price_index_value": 1.87,
+        "price_index_value": 1.86,
         "price_index_color": "RED",
-        "min_price_in_seller": 1031,
+        "min_price_in_seller": 1037,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -14335,6 +14383,12 @@
       "current_period_from": null,
       "current_period_to": null,
       "actions": [
+        {
+          "title": "РК. Рассрочка 0-0-12 до 31.12.2026",
+          "value": 12,
+          "date_from": "2026-09-10T08:00:00Z",
+          "date_to": "2027-01-20T20:59:00Z"
+        },
         {
           "title": "РК. Рассрочка 0-0-6 до 20.01.2027",
           "value": 6,
@@ -14472,20 +14526,20 @@
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 547,
+        "min_price": 560,
         "min_price_currency": "RUB",
-        "price_index_value": 1.93,
+        "price_index_value": 1.92,
         "price_index_color": "RED",
-        "min_price_in_seller": 547,
+        "min_price_in_seller": 560,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 925,
+        "min_price": 931,
         "min_price_currency": "RUB",
-        "price_index_value": 1.88,
+        "price_index_value": 1.87,
         "price_index_color": "RED",
-        "min_price_in_seller": 925,
+        "min_price_in_seller": 931,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -14752,11 +14806,11 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 13519,
+        "min_price": 12999,
         "min_price_currency": "RUB",
         "price_index_value": 0.1,
         "price_index_color": "SUPER",
-        "min_price_in_seller": 13519,
+        "min_price_in_seller": 12999,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
@@ -14804,6 +14858,12 @@
       "current_period_from": null,
       "current_period_to": null,
       "actions": [
+        {
+          "title": "РК. Рассрочка 0-0-12 до 31.12.2026",
+          "value": 12,
+          "date_from": "2026-09-10T08:00:00Z",
+          "date_to": "2027-01-20T20:59:00Z"
+        },
         {
           "title": "РК. Рассрочка 0-0-6 до 20.01.2027",
           "value": 6,
@@ -14933,28 +14993,28 @@
     },
     "price_indexes": {
       "external_index_data": {
-        "min_price": 902,
+        "min_price": 907,
         "min_price_currency": "RUB",
         "price_index_value": 1.91,
         "price_index_color": "RED",
-        "min_price_in_seller": 902,
+        "min_price_in_seller": 907,
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 842.53,
-        "min_price_currency": "RUB",
-        "price_index_value": 1.92,
-        "price_index_color": "RED",
-        "min_price_in_seller": 842.53,
-        "min_price_in_seller_currency": "RUB"
+        "min_price": 0,
+        "min_price_currency": "",
+        "price_index_value": 0,
+        "price_index_color": "WITHOUT_INDEX",
+        "min_price_in_seller": 0,
+        "min_price_in_seller_currency": ""
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 902,
+        "min_price": 907,
         "min_price_currency": "RUB",
         "price_index_value": 1.91,
         "price_index_color": "RED",
-        "min_price_in_seller": 902,
+        "min_price_in_seller": 907,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -15013,20 +15073,20 @@
         "min_price_in_seller_currency": "RUB"
       },
       "ozon_index_data": {
-        "min_price": 535.77,
+        "min_price": 477.05,
         "min_price_currency": "RUB",
-        "price_index_value": 1.89,
+        "price_index_value": 1.9,
         "price_index_color": "RED",
-        "min_price_in_seller": 535.77,
+        "min_price_in_seller": 477.05,
         "min_price_in_seller_currency": "RUB"
       },
       "color_index": "RED",
       "self_marketplaces_index_data": {
-        "min_price": 1618,
+        "min_price": 1629,
         "min_price_currency": "RUB",
         "price_index_value": 1.66,
         "price_index_color": "RED",
-        "min_price_in_seller": 1618,
+        "min_price_in_seller": 1629,
         "min_price_in_seller_currency": "RUB"
       },
       "competitor_index_data": null
@@ -15085,14 +15145,14 @@
         "min_price_in_seller_currency": ""
       },
       "ozon_index_data": {
-        "min_price": 0,
-        "min_price_currency": "",
-        "price_index_value": 0,
-        "price_index_color": "WITHOUT_INDEX",
-        "min_price_in_seller": 0,
-        "min_price_in_seller_currency": ""
+        "min_price": 1725.49,
+        "min_price_currency": "RUB",
+        "price_index_value": 0.1,
+        "price_index_color": "SUPER",
+        "min_price_in_seller": 1725.49,
+        "min_price_in_seller_currency": "RUB"
       },
-      "color_index": "WITHOUT_INDEX",
+      "color_index": "SUPER",
       "self_marketplaces_index_data": {
         "min_price": 0,
         "min_price_currency": "",
