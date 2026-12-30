@@ -1,36 +1,18 @@
 {
-  "fetched_at": "2026-12-30T06:27:46.394554Z",
-  "errors": [
-    [
-      "sales",
-      "401 Client Error: Unauthorized for url: https://statistics-api.wildberries.ru/api/v1/supplier/sales?dateFrom=2026-10-31&flag=0"
-    ],
-    [
-      "stocks",
-      "401 Client Error: Unauthorized for url: https://statistics-api.wildberries.ru/api/v1/supplier/stocks?dateFrom=2026-12-27"
-    ],
-    [
-      "orders",
-      "401 Client Error: Unauthorized for url: https://statistics-api.wildberries.ru/api/v1/supplier/orders?dateFrom=2026-10-31&flag=0"
-    ],
-    [
-      "report_detail",
-      "401 Client Error: Unauthorized for url: https://finance-api.wildberries.ru/api/finance/v1/sales-reports/detailed"
-    ],
-    [
-      "incomes",
-      "401 Client Error: Unauthorized for url: https://supplies-api.wildberries.ru/api/v1/supplies?limit=1000&offset=0"
-    ],
-    [
-      "advertising",
-      "401 Client Error: Unauthorized for url: https://advert-api.wildberries.ru/adv/v1/promotion/count"
-    ]
+  "fetched_at": "2026-12-30T07:24:36.618506Z",
+  "errors": [],
+  "tasks_ok": [
+    "sales",
+    "stocks",
+    "orders",
+    "report_detail",
+    "incomes",
+    "advertising"
   ],
-  "tasks_ok": [],
   "sub_errors": [
     [
-      "stocks_analytics",
-      "401 Client Error: Unauthorized for url: https://seller-analytics-api.wildberries.ru/api/v1/warehouse_remains?groupByNm=true&groupByBarcode=true&groupBySa=true&groupByBrand=true&groupBySubject=true"
+      "adv_balance",
+      "408 Client Error: Request Timeout for url: https://advert-api.wildberries.ru/adv/v1/balance"
     ]
   ]
 }
