@@ -107,7 +107,7 @@ def main():
     ap.add_argument('--date', help='день сводки (по умолчанию — вчера)')
     ap.add_argument('--data', default=str(API),
                     help='папка данных (по умолчанию data/wb_api; WB2 — data/wb_api/wb2)')
-    ap.add_argument('--out', default=str(OUT),
+    ap.add_argument('--out', default=None,
                     help='папка для сводки (по умолчанию outputs/briefs; WB2 — outputs/briefs/wb2)')
     ap.add_argument('--no-raketa', action='store_true',
                     help='не брать маржу из Ракеты (автоматически, если --data не data/wb_api)')
@@ -116,10 +116,11 @@ def main():
     data_dir = Path(args.data)
     if not data_dir.is_absolute():
         data_dir = ROOT / data_dir if not data_dir.exists() else data_dir.resolve()
-    out_dir = Path(args.out)
+    shop1 = data_dir.resolve() == API.resolve()
+    # без --out сводка второго магазина не перезаписывает файл магазина 1: outputs/briefs/<папка данных>/
+    out_dir = Path(args.out) if args.out else (OUT if shop1 else OUT / data_dir.name)
     if not out_dir.is_absolute():
         out_dir = ROOT / out_dir
-    shop1 = data_dir.resolve() == API.resolve()
     use_raketa = shop1 and not args.no_raketa
     non_profile = NON_PROFILE if shop1 else NON_PROFILE_WB2
     API = data_dir
