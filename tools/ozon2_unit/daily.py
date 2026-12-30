@@ -5,12 +5,13 @@
   prices  <results.json> <ID>               → JSON {product_id: {"price":..,"min_analog":..,"site": цена на сайте с Ozon-картой}}
   drr     <results.json> <PERF-ID> <AN-ID>  → JSON {sku: [расход ₽, сумма заказов ₽, шт]} за вчера
   compare <unit.json> <history.json> <DD.MM.YYYY> → JSON {"comments": [[текст, дата]...], "history": [[...]...]}
+  stocks  <results.json> <STK-ID>         → JSON {product_id: остаток FBO, доступно к продаже}
   orders  <results.json> <AN-ID>          → JSON {sku: заказов шт} за период запроса (наши заказы за 7 дн)
   ads     <results.json> <PERF-IDs через запятую> <AN-IDs через запятую> <bids.json> → JSON строк для листа
           «Реклама по дням» (дата serial, SKU, товар, кампании, ставка, показы, клики, CTR, расход, CPC,
           заказы шт, сумма заказов, ДРР, CPO); bids.json — значения 'Ozon2 Реклама'!A2:L Журнала
 results.json — значения листа «Результаты команд» (A ID, B часть, C текст), unit.json — 'Юнитка'!A4:AI,
-history.json — 'История'!A2:M. unit.json — 'Юнитка'!A4:AN (с 21.12).
+history.json — 'История'!A2:M. unit.json — 'Юнитка'!A4:AO (с 30.12).
 """
 import collections, datetime, json, sys
 
@@ -87,9 +88,12 @@ def num(s):
 # колонки 'Юнитка' (0 = A). С 21.12.2026 после AG вставлены AH «Наши заказы вчера», AI «7 дн» — индексы ниже не меняются.
 # С 19.12.2026 после E вставлены F:H (цены К1–К3 с СПП), остальное сдвинуто на 3:
 # СПП I, ДРР J, маржа K, ROI M, мин. аналог O, топ-3 P, наши заказы 28 дн AG.
-A, B, C, D, E = range(5)
-F, G, H, J, L, M = 8, 9, 10, 12, 14, 15
-AD = 32
+# С 30.12.2026 после C вставлен D «Наш остаток» → всё с D и правее +1: цена кабинета E, цена с СПП F, СПП J, ДРР K,
+# маржа L, ROI N, мин. аналог P, топ-3 Q, наши заказы 28 дн AH.
+A, B, C = range(3)
+D, E = 4, 5
+F, G, H, J, L, M = 9, 10, 11, 13, 15, 16
+AD = 33
 
 def cmd_compare(unit_path, hist_path, today):
     unit = json.load(open(unit_path)).get("values", [])
@@ -100,7 +104,7 @@ def cmd_compare(unit_path, hist_path, today):
             last[str(r[1])] = r
     comments, history = [], []
     for r in unit:
-        r = r + [""] * (40 - len(r))
+        r = r + [""] * (41 - len(r))
         sku = str(r[A]).replace(" ", "")
         if not sku:
             comments.append(["", today]); history.append(None); continue
@@ -145,7 +149,7 @@ def cmd_drr(path, perf_id, an_id):
     всех заказов товара за день (по нашей цене, как в аналитике Ozon). Нет рекламы → ДРР 0.
     perf_id — GET api-performance /api/client/statistics/daily/json (dateFrom=dateTo=вчера), название
     кампании начинается с SKU; an_id — /v1/analytics/data (dimension sku, metrics revenue, ordered_units).
-    Выход: {sku: [расход ₽, сумма заказов ₽, заказов шт]} — в 'Юнитка'!BU:BW (с 21.12)."""
+    Выход: {sku: [расход ₽, сумма заказов ₽, заказов шт]} — в 'Юнитка'!BV:BX (с 30.12)."""
     out = collections.defaultdict(lambda: [0.0, 0.0, 0])
     for r in parts(path, perf_id).get("rows", []):
         sku = (r.get("title") or "").split()[0] if r.get("title") else ""
@@ -164,6 +168,15 @@ def cmd_orders(path, an_id):
     out = collections.defaultdict(int)
     for x in (parts(path, an_id).get("result") or {}).get("data", []):
         out[str(x["dimensions"][0]["id"])] += int((x.get("metrics") or [0])[0] or 0)
+    print(json.dumps(out, ensure_ascii=False))
+
+def cmd_stocks(path, cid):
+    """Наш остаток FBO, доступно к продаже = present − reserved по /v4/product/info/stocks (type fbo)
+    → {product_id: шт} для 'Юнитка'!D (просьба владельца 30.12.2026)."""
+    out = {}
+    for x in parts(path, cid):
+        out[str(x["product_id"])] = sum(int(s.get("present") or 0) - int(s.get("reserved") or 0)
+                                        for s in x.get("stocks") or [] if s.get("type") == "fbo")
     print(json.dumps(out, ensure_ascii=False))
 
 def num_ru(x):
@@ -224,4 +237,4 @@ def cmd_ads(path, perf_ids, an_ids, bids_path):
 
 if __name__ == "__main__":
     c, *a = sys.argv[1:]
-    {"sales": cmd_sales, "prices": cmd_prices, "compare": cmd_compare, "drr": cmd_drr, "ads": cmd_ads, "orders": cmd_orders}[c](*a)
+    {"sales": cmd_sales, "prices": cmd_prices, "compare": cmd_compare, "drr": cmd_drr, "ads": cmd_ads, "orders": cmd_orders, "stocks": cmd_stocks}[c](*a)
