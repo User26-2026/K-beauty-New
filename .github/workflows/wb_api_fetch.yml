@@ -11,8 +11,14 @@ on:
 permissions:
   contents: write  # нужно для git push результатов
 
+# Две параллельные job: магазин 1 (WB Коротич, секрет WB_TOKEN → data/wb_api/)
+# и магазин 2 (WB Крона, WB2, секрет WB2_TOKEN → data/wb_api/wb2/).
+# Каждая коммитит только свою папку; перед push — git pull --rebase с повтором,
+# чтобы job не мешали друг другу и коммитам других ботов.
+
 jobs:
   fetch:
+    name: WB Коротич (магазин 1)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -35,6 +41,56 @@ jobs:
         run: |
           git config user.name  "wb-api-bot"
           git config user.email "wb-api-bot@noreply"
-          git add data/wb_api/
-          git diff --cached --quiet || git commit -m "data: WB API snapshot $(date -u +%Y-%m-%d)"
-          git push
+          # только файлы магазина 1; подпапку wb2/ коммитит своя job
+          git add data/wb_api/*.json
+          if git diff --cached --quiet; then echo "Изменений нет"; exit 0; fi
+          git commit -m "data: WB API snapshot $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase origin "$GITHUB_REF_NAME" && git push; then exit 0; fi
+            echo "push не удался (попытка $i) — повтор через $((i * 10)) с"
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 10))
+          done
+          exit 1
+
+  fetch_wb2:
+    name: WB Крона (магазин 2, WB2)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests python-dotenv
+
+      # Если секрет WB2_TOKEN не задан — шаг пропускается без ошибки.
+      - name: Fetch WB API data — WB2 (read-only)
+        env:
+          WB_TOKEN: ${{ secrets.WB2_TOKEN }}
+        run: |
+          if [ -z "$WB_TOKEN" ]; then
+            echo "Секрет WB2_TOKEN не задан — второй магазин ВБ (WB2) пропускаю"
+            exit 0
+          fi
+          python tools/wb_api/fetch_data.py --out data/wb_api/wb2
+
+      - name: Commit & push data — WB2
+        if: always()  # коммитим то, что скачалось, даже при частичных ошибках
+        run: |
+          if [ ! -d data/wb_api/wb2 ]; then echo "Папки data/wb_api/wb2 нет — коммитить нечего"; exit 0; fi
+          git config user.name  "wb-api-bot"
+          git config user.email "wb-api-bot@noreply"
+          git add data/wb_api/wb2/
+          if git diff --cached --quiet; then echo "Изменений нет"; exit 0; fi
+          git commit -m "data: WB2 API snapshot $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase origin "$GITHUB_REF_NAME" && git push; then exit 0; fi
+            echo "push не удался (попытка $i) — повтор через $((i * 10)) с"
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 10))
+          done
+          exit 1

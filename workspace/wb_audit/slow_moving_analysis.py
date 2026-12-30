@@ -13,7 +13,9 @@
   идут через основную карточку на другой организации.
 
 Использование:
-    python slow_moving_analysis.py <остатки.xlsx> [--out outputs/файл.xlsx]
+    python slow_moving_analysis.py <остатки.xlsx> [--out outputs/файл.xlsx] [--data data/wb_api]
+    # второй магазин ВБ (WB2, «WB Крона»): продажи из data/wb_api/wb2
+    python slow_moving_analysis.py <остатки_WB2.xlsx> --data data/wb_api/wb2 --out outputs/slow_moving_wb2.xlsx
 """
 import json, sys, argparse, datetime as dt
 from collections import defaultdict
@@ -58,8 +60,11 @@ def read_stock(path):
     return stock
 
 
-def read_sales(today, days=90):
-    sales = json.load(open(ROOT / 'data/wb_api/sales.json'))
+def read_sales(today, days=90, data_dir=None):
+    data_dir = Path(data_dir) if data_dir else ROOT / 'data' / 'wb_api'
+    if not data_dir.is_absolute() and not data_dir.exists():
+        data_dir = ROOT / data_dir
+    sales = json.load(open(data_dir / 'sales.json'))
     sold = defaultdict(int)
     sold30 = defaultdict(int)
     for s in sales:
@@ -98,11 +103,13 @@ def main():
     ap.add_argument('stock_file')
     ap.add_argument('--out', default=str(ROOT / 'outputs' / 'slow_moving.xlsx'))
     ap.add_argument('--today', default=str(dt.date.today()))
+    ap.add_argument('--data', default=str(ROOT / 'data' / 'wb_api'),
+                    help='папка с sales.json (по умолчанию data/wb_api; WB2 — data/wb_api/wb2)')
     a = ap.parse_args()
     today = dt.date.fromisoformat(a.today)
 
     stock = read_stock(a.stock_file)
-    sold, sold30 = read_sales(today)
+    sold, sold30 = read_sales(today, data_dir=a.data)
     rows = analyze(stock, sold, sold30)
 
     target = [r for r in rows if r['price'] >= PRICE_MIN and is_slow(r)]

@@ -13,6 +13,12 @@
 Запуск:
   python3 tools/wb_api/daily_brief.py              # markdown в stdout + outputs/briefs/
   python3 tools/wb_api/daily_brief.py --date 2026-12-08
+  # второй магазин ВБ (WB2, «WB Крона»): свои данные и папка, без маржи Ракеты
+  python3 tools/wb_api/daily_brief.py --data data/wb_api/wb2 --out outputs/briefs/wb2
+
+Ракета есть только у магазина 1 (WB Коротич). При --data, отличном от data/wb_api,
+или с флагом --no-raketa маржа из Ракеты не подставляется (для WB2 маржа —
+лист «WB2 Юнитка» + общая «Себестоимость»).
 """
 from __future__ import annotations
 
@@ -34,6 +40,8 @@ DRR_STOP = 25.0        # стоп-порог зрелой карточки, %
 COVER_MIN_DAYS = 14    # минимум запаса остатка, дней
 NON_PROFILE = ['sBotW', 'dm7dm', 'Lamp_', 'Рация', 'Триммер', 'Скалер',
                'GAMEstick', 'Пистолет', 'Массажер', 'КРОНА']
+# Для второго магазина (WB Крона) слово «КРОНА» — это сам магазин, а не непрофильный товар.
+NON_PROFILE_WB2 = [k for k in NON_PROFILE if k != 'КРОНА']
 
 
 def load(name):
@@ -94,16 +102,34 @@ def stock_by_nm(stocks) -> dict[int, int]:
 
 
 def main():
+    global API
     ap = argparse.ArgumentParser()
     ap.add_argument('--date', help='день сводки (по умолчанию — вчера)')
+    ap.add_argument('--data', default=str(API),
+                    help='папка данных (по умолчанию data/wb_api; WB2 — data/wb_api/wb2)')
+    ap.add_argument('--out', default=str(OUT),
+                    help='папка для сводки (по умолчанию outputs/briefs; WB2 — outputs/briefs/wb2)')
+    ap.add_argument('--no-raketa', action='store_true',
+                    help='не брать маржу из Ракеты (автоматически, если --data не data/wb_api)')
     args = ap.parse_args()
+
+    data_dir = Path(args.data)
+    if not data_dir.is_absolute():
+        data_dir = ROOT / data_dir if not data_dir.exists() else data_dir.resolve()
+    out_dir = Path(args.out)
+    if not out_dir.is_absolute():
+        out_dir = ROOT / out_dir
+    shop1 = data_dir.resolve() == API.resolve()
+    use_raketa = shop1 and not args.no_raketa
+    non_profile = NON_PROFILE if shop1 else NON_PROFILE_WB2
+    API = data_dir
 
     meta = load('fetch_meta') or {}
     orders = load('orders') or []
     upd = load('adv_upd') or []
     bal = load('adv_balance') or {}
     stocks = load('stocks')
-    margin = load_margin()
+    margin = load_margin() if use_raketa else {}
 
     fetched = meta.get('fetched_at', '')
     fetched_d = day(fetched) if fetched else None
@@ -119,7 +145,7 @@ def main():
         if o.get('isCancel'):
             continue
         name = f"{o.get('brand', '')} {o.get('subject', '')} {o.get('supplierArticle', '')}"
-        if any(k.lower() in name.lower() for k in NON_PROFILE):
+        if any(k.lower() in name.lower() for k in non_profile):
             continue
         nm = o.get('nmId')
         d = day(o['date'])
@@ -145,7 +171,7 @@ def main():
     r_7 = tot(rev, last7)
 
     L = []
-    L.append(f'# Сводка WB за {target.strftime("%d.%m.%Y")}')
+    L.append(f'# Сводка WB за {target.strftime("%d.%m.%Y")}' + ('' if shop1 else f' — {data_dir.name.upper()}'))
     L.append('')
     errs = meta.get('errors') or []
     sub = meta.get('sub_errors') or []
@@ -222,8 +248,13 @@ def main():
                      f'{fmt(cpo)} | {fmt(mg)} | {", ".join(fl)} |')
     else:
         L.append('- Проблемных SKU нет')
-    L.append('- CPO здесь общий: расход / все заказы SKU (не только рекламные). '
-             'Маржа/шт — из Ракеты (raketa_unit_econ_by_sku.tsv), до рекламы; если данные старые — пересчитать юнитку.')
+    if use_raketa:
+        L.append('- CPO здесь общий: расход / все заказы SKU (не только рекламные). '
+                 'Маржа/шт — из Ракеты (raketa_unit_econ_by_sku.tsv), до рекламы; если данные старые — пересчитать юнитку.')
+    else:
+        L.append('- CPO здесь общий: расход / все заказы SKU (не только рекламные). '
+                 'Маржа из Ракеты не подставлена (Ракета есть только у магазина 1); '
+                 'для сравнения CPO с маржой — лист «WB2 Юнитка» + «Себестоимость».')
     L.append('')
 
     # Остатки
@@ -249,8 +280,8 @@ def main():
     L.append('')
 
     text = '\n'.join(L)
-    OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / f'brief_{target.isoformat()}.md').write_text(text, encoding='utf-8')
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / f'brief_{target.isoformat()}.md').write_text(text, encoding='utf-8')
     print(text)
 
 

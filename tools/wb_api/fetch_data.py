@@ -1,4 +1,8 @@
-"""Сбор данных из WB API (только чтение) → data/wb_api/.
+"""Сбор данных из WB API (только чтение) → data/wb_api/ (магазин 1, WB Коротич).
+
+Второй магазин ВБ (WB2, «WB Крона») — тот же скрипт со своим токеном и папкой:
+  WB_TOKEN=<WB2_TOKEN> python tools/wb_api/fetch_data.py --out data/wb_api/wb2
+Папку вывода можно задать и переменной окружения WB_OUT_DIR (аргумент --out важнее).
 
 Из GitHub Actions резолвятся:
   - statistics-api.wildberries.ru      (продажи, заказы)
@@ -15,7 +19,7 @@ suppliers-api.wildberries.ru не резолвится из облачных run
 Пустой ответ API (None, [], {}) никогда не затирает прошлый файл: файл
 остаётся как был, а в fetch_meta.json пишется ошибка «пустой ответ».
 """
-import os, json, time, datetime, requests
+import os, json, time, datetime, argparse, requests
 from pathlib import Path
 
 WB_TOKEN = os.getenv('WB_TOKEN', '')
@@ -30,8 +34,11 @@ BASE_ADV   = 'https://advert-api.wildberries.ru'
 # чтобы ежедневная сводка видела частичные сбои, а не только упавшие задачи.
 SUB_ERRORS = []
 
-OUT = Path(__file__).parent.parent.parent / 'data' / 'wb_api'
-OUT.mkdir(parents=True, exist_ok=True)
+ROOT = Path(__file__).parent.parent.parent
+DEFAULT_OUT = ROOT / 'data' / 'wb_api'
+# Папка вывода. По умолчанию — data/wb_api (магазин 1); переопределяется
+# переменной окружения WB_OUT_DIR или аргументом --out. Создаётся в main.
+OUT = Path(os.getenv('WB_OUT_DIR') or DEFAULT_OUT)
 
 
 def headers():
@@ -398,7 +405,16 @@ TASKS = [
 
 
 if __name__ == '__main__':
-    print(f'WB API fetch — {datetime.date.today()}')
+    ap = argparse.ArgumentParser(description='Сбор данных WB API (только чтение)')
+    ap.add_argument('--out', help='папка вывода (по умолчанию data/wb_api или WB_OUT_DIR); '
+                                  'для WB2 — data/wb_api/wb2')
+    args = ap.parse_args()
+    if args.out:
+        OUT = Path(args.out)
+    if not OUT.is_absolute():
+        OUT = Path.cwd() / OUT
+    OUT.mkdir(parents=True, exist_ok=True)
+    print(f'WB API fetch — {datetime.date.today()} → {OUT}')
     if not WB_TOKEN:
         raise SystemExit('WB_TOKEN не задан — выход')
 
