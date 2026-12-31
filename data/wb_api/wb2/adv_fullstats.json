@@ -1,5 +1,76 @@
 [
   {
+    "advertId": 37631001,
+    "atbs": 0,
+    "boosterStats": [
+      {
+        "avg_position": 14,
+        "date": "2026-12-06",
+        "nm": 1139040138
+      }
+    ],
+    "canceled": 0,
+    "clicks": 0,
+    "cpc": 0,
+    "cr": 0,
+    "ctr": 0,
+    "currency": "RUB",
+    "days": [
+      {
+        "apps": [
+          {
+            "appType": 64,
+            "atbs": 0,
+            "canceled": 0,
+            "clicks": 0,
+            "cpc": 0,
+            "cr": 0,
+            "ctr": 0,
+            "nms": [
+              {
+                "atbs": 0,
+                "canceled": 0,
+                "clicks": 0,
+                "cpc": 0,
+                "cr": 0,
+                "ctr": 0,
+                "name": "",
+                "nmId": 1139040138,
+                "orders": 0,
+                "shks": 0,
+                "sum": 0.52,
+                "sum_price": 0,
+                "views": 1
+              }
+            ],
+            "orders": 0,
+            "shks": 0,
+            "sum": 0.52,
+            "sum_price": 0,
+            "views": 1
+          }
+        ],
+        "atbs": 0,
+        "canceled": 0,
+        "clicks": 0,
+        "cpc": 0,
+        "cr": 0,
+        "ctr": 0,
+        "date": "2026-12-06T00:00:00Z",
+        "orders": 0,
+        "shks": 0,
+        "sum": 0.52,
+        "sum_price": 0,
+        "views": 1
+      }
+    ],
+    "orders": 0,
+    "shks": 0,
+    "sum": 0.52,
+    "sum_price": 0,
+    "views": 1
+  },
+  {
     "advertId": 37765368,
     "atbs": 0,
     "boosterStats": [
@@ -280,77 +351,6 @@
     "orders": 0,
     "shks": 0,
     "sum": 0.64,
-    "sum_price": 0,
-    "views": 1
-  },
-  {
-    "advertId": 37631001,
-    "atbs": 0,
-    "boosterStats": [
-      {
-        "avg_position": 14,
-        "date": "2026-12-06",
-        "nm": 1139040138
-      }
-    ],
-    "canceled": 0,
-    "clicks": 0,
-    "cpc": 0,
-    "cr": 0,
-    "ctr": 0,
-    "currency": "RUB",
-    "days": [
-      {
-        "apps": [
-          {
-            "appType": 64,
-            "atbs": 0,
-            "canceled": 0,
-            "clicks": 0,
-            "cpc": 0,
-            "cr": 0,
-            "ctr": 0,
-            "nms": [
-              {
-                "atbs": 0,
-                "canceled": 0,
-                "clicks": 0,
-                "cpc": 0,
-                "cr": 0,
-                "ctr": 0,
-                "name": "",
-                "nmId": 1139040138,
-                "orders": 0,
-                "shks": 0,
-                "sum": 0.52,
-                "sum_price": 0,
-                "views": 1
-              }
-            ],
-            "orders": 0,
-            "shks": 0,
-            "sum": 0.52,
-            "sum_price": 0,
-            "views": 1
-          }
-        ],
-        "atbs": 0,
-        "canceled": 0,
-        "clicks": 0,
-        "cpc": 0,
-        "cr": 0,
-        "ctr": 0,
-        "date": "2026-12-06T00:00:00Z",
-        "orders": 0,
-        "shks": 0,
-        "sum": 0.52,
-        "sum_price": 0,
-        "views": 1
-      }
-    ],
-    "orders": 0,
-    "shks": 0,
-    "sum": 0.52,
     "sum_price": 0,
     "views": 1
   }

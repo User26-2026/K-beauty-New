@@ -63,7 +63,7 @@
     "warehouses": [
       {
         "warehouseName": "В пути до получателей",
-        "quantity": 2
+        "quantity": 1
       },
       {
         "warehouseName": "Всего находится на складах",
@@ -347,10 +347,6 @@
     "barcode": "2052171652388",
     "volume": 0.73,
     "warehouses": [
-      {
-        "warehouseName": "В пути до получателей",
-        "quantity": 1
-      },
       {
         "warehouseName": "Всего находится на складах",
         "quantity": 330
