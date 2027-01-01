@@ -282,12 +282,8 @@
     "volume": 0.18,
     "warehouses": [
       {
-        "warehouseName": "В пути возвраты на склад WB",
-        "quantity": 1
-      },
-      {
         "warehouseName": "Всего находится на складах",
-        "quantity": 336
+        "quantity": 337
       },
       {
         "warehouseName": "Склад WB РФ ДФО",
@@ -295,6 +291,10 @@
       },
       {
         "warehouseName": "Склад WB РФ СФО",
+        "quantity": 1
+      },
+      {
+        "warehouseName": "Склад WB РФ УФО",
         "quantity": 1
       },
       {

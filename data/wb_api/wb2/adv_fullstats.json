@@ -1,5 +1,147 @@
 [
   {
+    "advertId": 37525478,
+    "atbs": 0,
+    "boosterStats": [
+      {
+        "avg_position": 1,
+        "date": "2026-12-02",
+        "nm": 1126626550
+      }
+    ],
+    "canceled": 0,
+    "clicks": 0,
+    "cpc": 0,
+    "cr": 0,
+    "ctr": 0,
+    "currency": "RUB",
+    "days": [
+      {
+        "apps": [
+          {
+            "appType": 64,
+            "atbs": 0,
+            "canceled": 0,
+            "clicks": 0,
+            "cpc": 0,
+            "cr": 0,
+            "ctr": 0,
+            "nms": [
+              {
+                "atbs": 0,
+                "canceled": 0,
+                "clicks": 0,
+                "cpc": 0,
+                "cr": 0,
+                "ctr": 0,
+                "name": "",
+                "nmId": 1126626550,
+                "orders": 0,
+                "shks": 0,
+                "sum": 0.35,
+                "sum_price": 0,
+                "views": 1
+              }
+            ],
+            "orders": 0,
+            "shks": 0,
+            "sum": 0.35,
+            "sum_price": 0,
+            "views": 1
+          }
+        ],
+        "atbs": 0,
+        "canceled": 0,
+        "clicks": 0,
+        "cpc": 0,
+        "cr": 0,
+        "ctr": 0,
+        "date": "2026-12-02T00:00:00Z",
+        "orders": 0,
+        "shks": 0,
+        "sum": 0.35,
+        "sum_price": 0,
+        "views": 1
+      }
+    ],
+    "orders": 0,
+    "shks": 0,
+    "sum": 0.35,
+    "sum_price": 0,
+    "views": 1
+  },
+  {
+    "advertId": 37525562,
+    "atbs": 0,
+    "boosterStats": [
+      {
+        "avg_position": 28,
+        "date": "2026-12-11",
+        "nm": 1126690112
+      }
+    ],
+    "canceled": 0,
+    "clicks": 0,
+    "cpc": 0,
+    "cr": 0,
+    "ctr": 0,
+    "currency": "RUB",
+    "days": [
+      {
+        "apps": [
+          {
+            "appType": 64,
+            "atbs": 0,
+            "canceled": 0,
+            "clicks": 0,
+            "cpc": 0,
+            "cr": 0,
+            "ctr": 0,
+            "nms": [
+              {
+                "atbs": 0,
+                "canceled": 0,
+                "clicks": 0,
+                "cpc": 0,
+                "cr": 0,
+                "ctr": 0,
+                "name": "",
+                "nmId": 1126690112,
+                "orders": 0,
+                "shks": 0,
+                "sum": 0.64,
+                "sum_price": 0,
+                "views": 1
+              }
+            ],
+            "orders": 0,
+            "shks": 0,
+            "sum": 0.64,
+            "sum_price": 0,
+            "views": 1
+          }
+        ],
+        "atbs": 0,
+        "canceled": 0,
+        "clicks": 0,
+        "cpc": 0,
+        "cr": 0,
+        "ctr": 0,
+        "date": "2026-12-11T00:00:00Z",
+        "orders": 0,
+        "shks": 0,
+        "sum": 0.64,
+        "sum_price": 0,
+        "views": 1
+      }
+    ],
+    "orders": 0,
+    "shks": 0,
+    "sum": 0.64,
+    "sum_price": 0,
+    "views": 1
+  },
+  {
     "advertId": 37631001,
     "atbs": 0,
     "boosterStats": [
@@ -209,148 +351,6 @@
     "orders": 0,
     "shks": 0,
     "sum": 0.52,
-    "sum_price": 0,
-    "views": 1
-  },
-  {
-    "advertId": 37525478,
-    "atbs": 0,
-    "boosterStats": [
-      {
-        "avg_position": 1,
-        "date": "2026-12-02",
-        "nm": 1126626550
-      }
-    ],
-    "canceled": 0,
-    "clicks": 0,
-    "cpc": 0,
-    "cr": 0,
-    "ctr": 0,
-    "currency": "RUB",
-    "days": [
-      {
-        "apps": [
-          {
-            "appType": 64,
-            "atbs": 0,
-            "canceled": 0,
-            "clicks": 0,
-            "cpc": 0,
-            "cr": 0,
-            "ctr": 0,
-            "nms": [
-              {
-                "atbs": 0,
-                "canceled": 0,
-                "clicks": 0,
-                "cpc": 0,
-                "cr": 0,
-                "ctr": 0,
-                "name": "",
-                "nmId": 1126626550,
-                "orders": 0,
-                "shks": 0,
-                "sum": 0.35,
-                "sum_price": 0,
-                "views": 1
-              }
-            ],
-            "orders": 0,
-            "shks": 0,
-            "sum": 0.35,
-            "sum_price": 0,
-            "views": 1
-          }
-        ],
-        "atbs": 0,
-        "canceled": 0,
-        "clicks": 0,
-        "cpc": 0,
-        "cr": 0,
-        "ctr": 0,
-        "date": "2026-12-02T00:00:00Z",
-        "orders": 0,
-        "shks": 0,
-        "sum": 0.35,
-        "sum_price": 0,
-        "views": 1
-      }
-    ],
-    "orders": 0,
-    "shks": 0,
-    "sum": 0.35,
-    "sum_price": 0,
-    "views": 1
-  },
-  {
-    "advertId": 37525562,
-    "atbs": 0,
-    "boosterStats": [
-      {
-        "avg_position": 28,
-        "date": "2026-12-11",
-        "nm": 1126690112
-      }
-    ],
-    "canceled": 0,
-    "clicks": 0,
-    "cpc": 0,
-    "cr": 0,
-    "ctr": 0,
-    "currency": "RUB",
-    "days": [
-      {
-        "apps": [
-          {
-            "appType": 64,
-            "atbs": 0,
-            "canceled": 0,
-            "clicks": 0,
-            "cpc": 0,
-            "cr": 0,
-            "ctr": 0,
-            "nms": [
-              {
-                "atbs": 0,
-                "canceled": 0,
-                "clicks": 0,
-                "cpc": 0,
-                "cr": 0,
-                "ctr": 0,
-                "name": "",
-                "nmId": 1126690112,
-                "orders": 0,
-                "shks": 0,
-                "sum": 0.64,
-                "sum_price": 0,
-                "views": 1
-              }
-            ],
-            "orders": 0,
-            "shks": 0,
-            "sum": 0.64,
-            "sum_price": 0,
-            "views": 1
-          }
-        ],
-        "atbs": 0,
-        "canceled": 0,
-        "clicks": 0,
-        "cpc": 0,
-        "cr": 0,
-        "ctr": 0,
-        "date": "2026-12-11T00:00:00Z",
-        "orders": 0,
-        "shks": 0,
-        "sum": 0.64,
-        "sum_price": 0,
-        "views": 1
-      }
-    ],
-    "orders": 0,
-    "shks": 0,
-    "sum": 0.64,
     "sum_price": 0,
     "views": 1
   }

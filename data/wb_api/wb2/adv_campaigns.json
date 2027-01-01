@@ -2,6 +2,17 @@
   "adverts": [
     {
       "type": 9,
+      "status": 4,
+      "count": 1,
+      "advert_list": [
+        {
+          "advertId": 39785130,
+          "changeTime": "2026-08-27T16:56:07.144957+03:00"
+        }
+      ]
+    },
+    {
+      "type": 9,
       "status": 11,
       "count": 27,
       "advert_list": [
@@ -112,17 +123,6 @@
         {
           "advertId": 38124236,
           "changeTime": "2026-07-14T07:26:29.285793+03:00"
-        }
-      ]
-    },
-    {
-      "type": 9,
-      "status": 4,
-      "count": 1,
-      "advert_list": [
-        {
-          "advertId": 39785130,
-          "changeTime": "2026-08-27T16:56:07.144957+03:00"
         }
       ]
     }
