@@ -1,2237 +1,5 @@
 [
   {
-    "advertId": 28482325,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12000
-          }
-        ],
-        "nmId": 212757456,
-        "subject": {
-          "id": 359,
-          "name": "лосьоны"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "212757456 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-09-09T15:15:47.09365+03:00",
-      "ended": null,
-      "started": "2026-11-21T01:16:34.367563+03:00",
-      "updated": "2026-11-21T01:16:34.367563+03:00"
-    }
-  },
-  {
-    "advertId": 38605347,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "recommendations",
-            "value": 12000
-          }
-        ],
-        "nmId": 255574453,
-        "subject": {
-          "id": 1526,
-          "name": "маски тканевые косметические"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "255574453 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "recommendations"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2026-07-16T11:54:17.031211+03:00",
-      "ended": null,
-      "started": "2026-10-01T03:50:19.883358+03:00",
-      "updated": "2026-10-01T03:50:19.883358+03:00"
-    }
-  },
-  {
-    "advertId": 26718628,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "search",
-            "value": 55000
-          }
-        ],
-        "nmId": 198147185,
-        "subject": {
-          "id": 372,
-          "name": "сыворотки"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "198147185 поиск",
-      "paymentType": "cpm",
-      "placements": [
-        "search"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-07-03T16:28:16.205978+03:00",
-      "ended": null,
-      "started": "2026-09-28T04:06:50.723839+03:00",
-      "updated": "2026-11-28T22:42:05.050476+03:00"
-    }
-  },
-  {
-    "advertId": 22387881,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12000
-          }
-        ],
-        "nmId": 151313163,
-        "subject": {
-          "id": 361,
-          "name": "скрабы"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "151313163 Полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-01-02T13:55:08.859596+03:00",
-      "ended": null,
-      "started": "2027-01-01T01:53:56.183344+03:00",
-      "updated": "2027-01-01T01:53:56.183344+03:00"
-    }
-  },
-  {
-    "advertId": 25891370,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12400
-          }
-        ],
-        "nmId": 226115248,
-        "subject": {
-          "id": 4775,
-          "name": "маски гидрогелевые"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "226115248 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-05-29T23:12:24.27347+03:00",
-      "ended": null,
-      "started": "2026-12-26T01:54:11.388874+03:00",
-      "updated": "2026-12-26T01:54:11.388874+03:00"
-    }
-  },
-  {
-    "advertId": 34167047,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "recommendations",
-            "value": 11300
-          }
-        ],
-        "nmId": 212889028,
-        "subject": {
-          "id": 353,
-          "name": "корректоры"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "212889028 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "recommendations"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2026-02-18T16:50:22.319363+03:00",
-      "ended": null,
-      "started": "2026-10-11T04:08:08.271971+03:00",
-      "updated": "2026-10-11T04:08:08.271971+03:00"
-    }
-  },
-  {
-    "advertId": 40602955,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "recommendations",
-            "value": 15000
-          }
-        ],
-        "nmId": 207476777,
-        "subject": {
-          "id": 361,
-          "name": "скрабы"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "207476777 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "recommendations"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2026-10-01T11:43:18.649698+03:00",
-      "ended": null,
-      "started": "2026-12-21T21:16:47.15788+03:00",
-      "updated": "2026-12-21T21:16:47.15788+03:00"
-    }
-  },
-  {
-    "advertId": 30045393,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "recommendations",
-            "value": 15000
-          }
-        ],
-        "nmId": 207476309,
-        "subject": {
-          "id": 358,
-          "name": "шампуни"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "207476309 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "recommendations"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-11-05T15:52:12.101467+03:00",
-      "ended": null,
-      "started": "2026-12-05T00:19:46.209203+03:00",
-      "updated": "2026-12-05T00:19:46.209203+03:00"
-    }
-  },
-  {
-    "advertId": 25911259,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "search",
-            "value": 51000
-          }
-        ],
-        "nmId": 419630142,
-        "subject": {
-          "id": 372,
-          "name": "сыворотки"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "419630142 поиск",
-      "paymentType": "cpm",
-      "placements": [
-        "search"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-05-30T16:43:27.304734+03:00",
-      "ended": null,
-      "started": "2026-10-01T11:10:13.826008+03:00",
-      "updated": "2026-10-01T11:10:13.826008+03:00"
-    }
-  },
-  {
-    "advertId": 26718562,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "search",
-            "value": 52000
-          }
-        ],
-        "nmId": 198156698,
-        "subject": {
-          "id": 1963,
-          "name": "гидрофильные масла"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "198156698 поиск",
-      "paymentType": "cpm",
-      "placements": [
-        "search"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-07-03T16:26:27.504283+03:00",
-      "ended": null,
-      "started": "2026-10-01T03:54:16.844411+03:00",
-      "updated": "2026-11-28T22:42:05.096537+03:00"
-    }
-  },
-  {
-    "advertId": 33986232,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "recommendations",
-            "value": 10500
-          }
-        ],
-        "nmId": 226115141,
-        "subject": {
-          "id": 4775,
-          "name": "маски гидрогелевые"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "226115141 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "recommendations"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2026-02-13T14:42:11.129728+03:00",
-      "ended": null,
-      "started": "2026-12-02T23:21:50.753889+03:00",
-      "updated": "2026-12-02T23:21:50.753889+03:00"
-    }
-  },
-  {
-    "advertId": 22388024,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12000
-          }
-        ],
-        "nmId": 204258828,
-        "subject": {
-          "id": 367,
-          "name": "пенки"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "204258828 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-01-02T14:05:59.302314+03:00",
-      "ended": null,
-      "started": "2026-12-29T00:20:53.878078+03:00",
-      "updated": "2026-12-29T00:20:53.878078+03:00"
-    }
-  },
-  {
-    "advertId": 27321308,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12000
-          }
-        ],
-        "nmId": 205054338,
-        "subject": {
-          "id": 366,
-          "name": "тоники"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "205054338 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-07-28T16:22:17.566083+03:00",
-      "ended": null,
-      "started": "2026-11-30T10:56:56.031221+03:00",
-      "updated": "2026-11-30T10:56:56.031221+03:00"
-    }
-  },
-  {
-    "advertId": 30045435,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "search",
-            "value": 52000
-          }
-        ],
-        "nmId": 207476309,
-        "subject": {
-          "id": 358,
-          "name": "шампуни"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "207476309 поиск",
-      "paymentType": "cpm",
-      "placements": [
-        "search"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-11-05T15:53:18.23746+03:00",
-      "ended": null,
-      "started": "2026-12-05T00:19:48.963655+03:00",
-      "updated": "2026-12-05T22:17:53.024348+03:00"
-    }
-  },
-  {
-    "advertId": 26517661,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12000
-          }
-        ],
-        "nmId": 151132052,
-        "subject": {
-          "id": 348,
-          "name": "тональные кремы"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "151132052 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-06-25T17:15:12.243409+03:00",
-      "ended": null,
-      "started": "2026-12-21T20:53:28.891539+03:00",
-      "updated": "2026-12-21T20:53:28.891539+03:00"
-    }
-  },
-  {
-    "advertId": 22387845,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "search",
-            "value": 50000
-          }
-        ],
-        "nmId": 151313163,
-        "subject": {
-          "id": 361,
-          "name": "скрабы"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "151313163 Поиск",
-      "paymentType": "cpm",
-      "placements": [
-        "search"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-01-02T13:52:06.39656+03:00",
-      "ended": null,
-      "started": "2026-12-01T00:14:26.192493+03:00",
-      "updated": "2026-12-15T10:18:54.357326+03:00"
-    }
-  },
-  {
-    "advertId": 25888373,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12000
-          }
-        ],
-        "nmId": 170198337,
-        "subject": {
-          "id": 348,
-          "name": "тональные кремы"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "170198337 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-05-29T19:13:33.961985+03:00",
-      "ended": null,
-      "started": "2026-12-26T01:54:10.055031+03:00",
-      "updated": "2026-12-30T09:58:06.557389+03:00"
-    }
-  },
-  {
-    "advertId": 25767341,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12000
-          }
-        ],
-        "nmId": 212760119,
-        "subject": {
-          "id": 359,
-          "name": "лосьоны"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "212760119 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-05-25T00:00:59.521213+03:00",
-      "ended": null,
-      "started": "2026-11-21T01:52:56.057973+03:00",
-      "updated": "2026-11-21T01:52:56.057973+03:00"
-    }
-  },
-  {
-    "advertId": 26718743,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "search",
-            "value": 100000
-          }
-        ],
-        "nmId": 205054338,
-        "subject": {
-          "id": 366,
-          "name": "тоники"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "205054338 поиск",
-      "paymentType": "cpm",
-      "placements": [
-        "search"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-07-03T16:31:40.372204+03:00",
-      "ended": null,
-      "started": "2026-11-26T12:01:23.290465+03:00",
-      "updated": "2026-11-28T22:42:05.053637+03:00"
-    }
-  },
-  {
-    "advertId": 27141280,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 16000
-          }
-        ],
-        "nmId": 168956391,
-        "subject": {
-          "id": 372,
-          "name": "сыворотки"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "168956391 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-07-21T14:45:36.835935+03:00",
-      "ended": null,
-      "started": "2026-09-28T03:53:40.718822+03:00",
-      "updated": "2026-12-09T18:00:44.33434+03:00"
-    }
-  },
-  {
-    "advertId": 27321062,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12000
-          }
-        ],
-        "nmId": 198156698,
-        "subject": {
-          "id": 1963,
-          "name": "гидрофильные масла"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "198156698 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-07-28T16:15:01.009589+03:00",
-      "ended": null,
-      "started": "2026-10-01T03:54:20.629651+03:00",
-      "updated": "2026-10-01T03:54:20.629651+03:00"
-    }
-  },
-  {
-    "advertId": 27317403,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 16500
-          }
-        ],
-        "nmId": 198156472,
-        "subject": {
-          "id": 372,
-          "name": "сыворотки"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "198156472 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-07-28T14:43:07.522058+03:00",
-      "ended": null,
-      "started": "2026-11-30T22:37:37.367074+03:00",
-      "updated": "2026-11-30T22:37:37.367074+03:00"
-    }
-  },
-  {
-    "advertId": 25891362,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 15200
-          }
-        ],
-        "nmId": 207483780,
-        "subject": {
-          "id": 357,
-          "name": "кремы"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "207483780 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-05-29T23:11:41.125891+03:00",
-      "ended": null,
-      "started": "2027-01-01T01:57:07.929883+03:00",
-      "updated": "2027-01-01T01:57:07.929883+03:00"
-    }
-  },
-  {
-    "advertId": 22502184,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "search",
-            "value": 64800
-          }
-        ],
-        "nmId": 207469760,
-        "subject": {
-          "id": 357,
-          "name": "кремы"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "207469760 поиск",
-      "paymentType": "cpm",
-      "placements": [
-        "search"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-01-10T15:29:37.679217+03:00",
-      "ended": null,
-      "started": "2026-10-11T04:03:10.609876+03:00",
-      "updated": "2026-11-28T22:42:05.046226+03:00"
-    }
-  },
-  {
-    "advertId": 34167026,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "recommendations",
-            "value": 11300
-          }
-        ],
-        "nmId": 212889027,
-        "subject": {
-          "id": 353,
-          "name": "корректоры"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "212889027 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "recommendations"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2026-02-18T16:49:49.58926+03:00",
-      "ended": null,
-      "started": "2026-10-11T04:08:19.000064+03:00",
-      "updated": "2026-10-11T04:08:19.000064+03:00"
-    }
-  },
-  {
-    "advertId": 42446037,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12000
-          }
-        ],
-        "nmId": 868575374,
-        "subject": {
-          "id": 367,
-          "name": "пенки"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "868575374 ★ Пенка",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2026-12-02T23:16:19.915995+03:00",
-      "ended": null,
-      "started": "2026-12-02T23:16:19.986477+03:00",
-      "updated": "2026-12-02T23:16:19.986477+03:00"
-    }
-  },
-  {
-    "advertId": 35972422,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "search",
-            "value": 60600
-          }
-        ],
-        "nmId": 868575374,
-        "subject": {
-          "id": 367,
-          "name": "пенки"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "868575374 поиск",
-      "paymentType": "cpm",
-      "placements": [
-        "search"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2026-04-20T15:29:30.786394+03:00",
-      "ended": null,
-      "started": "2026-11-30T22:59:49.528052+03:00",
-      "updated": "2026-11-30T22:59:49.528052+03:00"
-    }
-  },
-  {
-    "advertId": 22502179,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "search",
-            "value": 51000
-          }
-        ],
-        "nmId": 207475898,
-        "subject": {
-          "id": 358,
-          "name": "шампуни"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "207475898 поиск",
-      "paymentType": "cpm",
-      "placements": [
-        "search"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-01-10T15:29:24.597551+03:00",
-      "ended": null,
-      "started": "2027-01-01T01:55:25.737051+03:00",
-      "updated": "2027-01-01T01:55:25.737051+03:00"
-    }
-  },
-  {
-    "advertId": 32083299,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "search",
-            "value": 51000
-          }
-        ],
-        "nmId": 212889027,
-        "subject": {
-          "id": 353,
-          "name": "корректоры"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "212889027 поиск",
-      "paymentType": "cpm",
-      "placements": [
-        "search"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-12-22T07:45:18.325074+03:00",
-      "ended": null,
-      "started": "2026-12-13T17:40:56.446717+03:00",
-      "updated": "2026-12-13T17:40:56.446717+03:00"
-    }
-  },
-  {
-    "advertId": 41022695,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 8000
-          }
-        ],
-        "nmId": 214964091,
-        "subject": {
-          "id": 1526,
-          "name": "маски тканевые косметические"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "214964091 ★ Маска тканевая косметическая",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2026-10-15T22:22:47.028023+03:00",
-      "ended": null,
-      "started": "2026-12-26T01:54:06.29474+03:00",
-      "updated": "2026-12-26T01:54:06.29474+03:00"
-    }
-  },
-  {
-    "advertId": 25891358,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12000
-          }
-        ],
-        "nmId": 207796789,
-        "subject": {
-          "id": 348,
-          "name": "тональные кремы"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "207796789 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-05-29T23:11:30.748174+03:00",
-      "ended": null,
-      "started": "2026-11-30T22:56:24.821436+03:00",
-      "updated": "2026-11-30T22:56:24.821436+03:00"
-    }
-  },
-  {
-    "advertId": 36382101,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "recommendations",
-            "value": 12500
-          }
-        ],
-        "nmId": 238415286,
-        "subject": {
-          "id": 357,
-          "name": "кремы"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "238415286 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "recommendations"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2026-05-06T11:03:33.73603+03:00",
-      "ended": null,
-      "started": "2026-09-24T14:29:27.227752+03:00",
-      "updated": "2026-11-15T23:19:15.485812+03:00"
-    }
-  },
-  {
-    "advertId": 27149138,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "search",
-            "value": 71000
-          }
-        ],
-        "nmId": 168956391,
-        "subject": {
-          "id": 372,
-          "name": "сыворотки"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "168956391 поиск",
-      "paymentType": "cpm",
-      "placements": [
-        "search"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-07-21T18:13:25.550605+03:00",
-      "ended": null,
-      "started": "2026-09-28T03:53:37.211341+03:00",
-      "updated": "2026-12-29T09:58:05.856068+03:00"
-    }
-  },
-  {
-    "advertId": 25891398,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12000
-          }
-        ],
-        "nmId": 180992464,
-        "subject": {
-          "id": 3356,
-          "name": "патчи"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "180992464 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-05-29T23:13:54.881936+03:00",
-      "ended": null,
-      "started": "2026-12-13T18:53:39.893577+03:00",
-      "updated": "2026-12-13T18:53:39.893577+03:00"
-    }
-  },
-  {
-    "advertId": 28593924,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "search",
-            "value": 51000
-          }
-        ],
-        "nmId": 207472742,
-        "subject": {
-          "id": 358,
-          "name": "шампуни"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "207472742 поиск",
-      "paymentType": "cpm",
-      "placements": [
-        "search"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-09-12T16:53:51.269968+03:00",
-      "ended": null,
-      "started": "2026-10-29T10:44:02.7444+03:00",
-      "updated": "2026-11-28T22:42:05.084984+03:00"
-    }
-  },
-  {
-    "advertId": 27320236,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 15000
-          }
-        ],
-        "nmId": 198147185,
-        "subject": {
-          "id": 372,
-          "name": "сыворотки"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "198147185 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-07-28T15:53:39.892711+03:00",
-      "ended": null,
-      "started": "2026-12-05T00:07:40.938733+03:00",
-      "updated": "2026-12-05T00:07:40.938733+03:00"
-    }
-  },
-  {
-    "advertId": 22556374,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 11000
-          }
-        ],
-        "nmId": 180711104,
-        "subject": {
-          "id": 3356,
-          "name": "патчи"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "180711104 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-01-13T23:41:14.350101+03:00",
-      "ended": null,
-      "started": "2026-12-26T01:54:10.791009+03:00",
-      "updated": "2026-12-26T01:54:10.791009+03:00"
-    }
-  },
-  {
-    "advertId": 25767297,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "search",
-            "value": 51000
-          }
-        ],
-        "nmId": 207482718,
-        "subject": {
-          "id": 357,
-          "name": "кремы"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "207482718 поиск",
-      "paymentType": "cpm",
-      "placements": [
-        "search"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-05-24T23:55:07.380807+03:00",
-      "ended": null,
-      "started": "2026-12-21T20:46:53.170271+03:00",
-      "updated": "2026-12-22T09:47:08.22923+03:00"
-    }
-  },
-  {
-    "advertId": 29901646,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "recommendations",
-            "value": 12000
-          }
-        ],
-        "nmId": 179611231,
-        "subject": {
-          "id": 3356,
-          "name": "патчи"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "179611231 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "recommendations"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-10-31T15:26:57.665872+03:00",
-      "ended": null,
-      "started": "2026-12-21T20:52:19.102038+03:00",
-      "updated": "2026-12-26T01:54:07.031513+03:00"
-    }
-  },
-  {
-    "advertId": 42349343,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "recommendations",
-            "value": 12000
-          }
-        ],
-        "nmId": 198143251,
-        "subject": {
-          "id": 366,
-          "name": "тоники"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "198143251 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "recommendations"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2026-11-30T10:27:56.110337+03:00",
-      "ended": null,
-      "started": "2026-12-21T21:28:12.517719+03:00",
-      "updated": "2026-12-21T21:28:12.517719+03:00"
-    }
-  },
-  {
-    "advertId": 25891357,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 13000
-          }
-        ],
-        "nmId": 207483179,
-        "subject": {
-          "id": 357,
-          "name": "кремы"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "207483179 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-05-29T23:11:26.819984+03:00",
-      "ended": null,
-      "started": "2026-12-09T16:51:56.716475+03:00",
-      "updated": "2026-12-09T16:51:56.716475+03:00"
-    }
-  },
-  {
-    "advertId": 25891378,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 15000
-          }
-        ],
-        "nmId": 179611304,
-        "subject": {
-          "id": 3356,
-          "name": "патчи"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "179611304 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-05-29T23:13:13.157751+03:00",
-      "ended": null,
-      "started": "2027-01-01T01:55:56.437619+03:00",
-      "updated": "2027-01-01T01:55:56.437619+03:00"
-    }
-  },
-  {
-    "advertId": 36792658,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "recommendations",
-            "value": 10500
-          }
-        ],
-        "nmId": 437242640,
-        "subject": {
-          "id": 357,
-          "name": "кремы"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "437242640 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "recommendations"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2026-05-21T11:06:26.296779+03:00",
-      "ended": null,
-      "started": "2026-11-06T00:04:06.130303+03:00",
-      "updated": "2026-11-06T00:04:06.130303+03:00"
-    }
-  },
-  {
-    "advertId": 25911263,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 15000
-          }
-        ],
-        "nmId": 419630142,
-        "subject": {
-          "id": 372,
-          "name": "сыворотки"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "419630142 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-05-30T16:43:31.711808+03:00",
-      "ended": null,
-      "started": "2026-10-01T11:10:16.204879+03:00",
-      "updated": "2026-10-01T11:10:16.204879+03:00"
-    }
-  },
-  {
-    "advertId": 30497443,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "recommendations",
-            "value": 12000
-          }
-        ],
-        "nmId": 150925322,
-        "subject": {
-          "id": 348,
-          "name": "тональные кремы"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "150925322 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "recommendations"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-11-17T09:51:15.271829+03:00",
-      "ended": null,
-      "started": "2026-12-12T00:10:43.082641+03:00",
-      "updated": "2026-12-12T00:10:43.082641+03:00"
-    }
-  },
-  {
-    "advertId": 34120611,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "recommendations",
-            "value": 10000
-          }
-        ],
-        "nmId": 212885914,
-        "subject": {
-          "id": 372,
-          "name": "сыворотки"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "212885914 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "recommendations"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2026-02-17T14:45:56.715384+03:00",
-      "ended": null,
-      "started": "2026-12-12T00:10:06.960233+03:00",
-      "updated": "2026-12-12T00:10:06.960233+03:00"
-    }
-  },
-  {
-    "advertId": 22497508,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12000
-          }
-        ],
-        "nmId": 207472742,
-        "subject": {
-          "id": 358,
-          "name": "шампуни"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "207472742 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-01-10T13:13:47.089799+03:00",
-      "ended": null,
-      "started": "2026-09-28T03:59:08.343419+03:00",
-      "updated": "2026-09-28T03:59:08.343419+03:00"
-    }
-  },
-  {
-    "advertId": 25767296,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 13000
-          }
-        ],
-        "nmId": 207482718,
-        "subject": {
-          "id": 357,
-          "name": "кремы"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "207482718 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-05-24T23:54:54.036638+03:00",
-      "ended": null,
-      "started": "2026-09-29T20:02:23.921627+03:00",
-      "updated": "2026-12-09T16:48:35.521844+03:00"
-    }
-  },
-  {
-    "advertId": 22502183,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12500
-          }
-        ],
-        "nmId": 207469760,
-        "subject": {
-          "id": 357,
-          "name": "кремы"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "207469760 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-01-10T15:29:36.789509+03:00",
-      "ended": null,
-      "started": "2026-09-28T04:05:54.432903+03:00",
-      "updated": "2026-09-28T04:05:54.432903+03:00"
-    }
-  },
-  {
-    "advertId": 25891368,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 15000
-          }
-        ],
-        "nmId": 226114935,
-        "subject": {
-          "id": 4775,
-          "name": "маски гидрогелевые"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "226114935 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-05-29T23:12:19.715925+03:00",
-      "ended": null,
-      "started": "2026-12-28T01:04:06.471145+03:00",
-      "updated": "2026-12-28T01:04:06.471145+03:00"
-    }
-  },
-  {
-    "advertId": 42339608,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12000
-          }
-        ],
-        "nmId": 868700077,
-        "subject": {
-          "id": 372,
-          "name": "сыворотки"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "868700077 ★ Сыворотка",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2026-11-29T20:21:56.331676+03:00",
-      "ended": null,
-      "started": "2026-11-29T20:21:56.399625+03:00",
-      "updated": "2026-11-29T20:21:56.399625+03:00"
-    }
-  },
-  {
-    "advertId": 22502178,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12000
-          }
-        ],
-        "nmId": 207475898,
-        "subject": {
-          "id": 358,
-          "name": "шампуни"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "207475898 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-01-10T15:29:23.809321+03:00",
-      "ended": null,
-      "started": "2026-12-02T23:18:00.384666+03:00",
-      "updated": "2026-12-02T23:18:00.384666+03:00"
-    }
-  },
-  {
-    "advertId": 25891392,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12000
-          }
-        ],
-        "nmId": 180988755,
-        "subject": {
-          "id": 3356,
-          "name": "патчи"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "180988755 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-05-29T23:13:45.797132+03:00",
-      "ended": null,
-      "started": "2026-12-26T03:28:10.768027+03:00",
-      "updated": "2026-12-26T03:28:10.768027+03:00"
-    }
-  },
-  {
-    "advertId": 42349302,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "search",
-            "value": 65200
-          }
-        ],
-        "nmId": 198143251,
-        "subject": {
-          "id": 366,
-          "name": "тоники"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "198143251 поиск",
-      "paymentType": "cpm",
-      "placements": [
-        "search"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2026-11-30T10:26:54.684364+03:00",
-      "ended": null,
-      "started": "2026-11-30T10:26:54.859311+03:00",
-      "updated": "2026-11-30T10:27:20.433153+03:00"
-    }
-  },
-  {
-    "advertId": 29896293,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "search",
-            "value": 35000
-          }
-        ],
-        "nmId": 179611231,
-        "subject": {
-          "id": 3356,
-          "name": "патчи"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "179611231 поиск",
-      "paymentType": "cpm",
-      "placements": [
-        "search"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-10-31T13:43:51.26205+03:00",
-      "ended": null,
-      "started": "2026-12-26T03:28:35.206483+03:00",
-      "updated": "2026-12-26T03:28:35.206483+03:00"
-    }
-  },
-  {
-    "advertId": 25767326,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12000
-          }
-        ],
-        "nmId": 151132051,
-        "subject": {
-          "id": 348,
-          "name": "тональные кремы"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "151132051 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-05-24T23:59:15.714113+03:00",
-      "ended": null,
-      "started": "2026-12-25T22:57:32.344763+03:00",
-      "updated": "2026-12-25T22:57:32.344763+03:00"
-    }
-  },
-  {
-    "advertId": 34435608,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "recommendations",
-            "value": 11000
-          }
-        ],
-        "nmId": 214311963,
-        "subject": {
-          "id": 372,
-          "name": "сыворотки"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "214311963 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "recommendations"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2026-02-25T13:40:37.439948+03:00",
-      "ended": null,
-      "started": "2026-12-29T00:16:45.390725+03:00",
-      "updated": "2026-12-29T00:16:45.390725+03:00"
-    }
-  },
-  {
-    "advertId": 34435257,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "recommendations",
-            "value": 11000
-          }
-        ],
-        "nmId": 214312149,
-        "subject": {
-          "id": 360,
-          "name": "маски косметические"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "214312149 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "recommendations"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2026-02-25T13:33:11.848115+03:00",
-      "ended": null,
-      "started": "2026-12-01T23:44:59.819437+03:00",
-      "updated": "2026-12-01T23:44:59.819437+03:00"
-    }
-  },
-  {
-    "advertId": 35619101,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "search",
-            "value": 51000
-          }
-        ],
-        "nmId": 868700077,
-        "subject": {
-          "id": 372,
-          "name": "сыворотки"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "868700077 поиск",
-      "paymentType": "cpm",
-      "placements": [
-        "search"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2026-04-07T22:19:52.375145+03:00",
-      "ended": null,
-      "started": "2026-11-29T20:21:41.842275+03:00",
-      "updated": "2026-11-29T20:21:41.842275+03:00"
-    }
-  },
-  {
-    "advertId": 31529947,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "search",
-            "value": 50000
-          }
-        ],
-        "nmId": 170198337,
-        "subject": {
-          "id": 348,
-          "name": "тональные кремы"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "170198337 поиск",
-      "paymentType": "cpm",
-      "placements": [
-        "search"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-12-10T09:12:08.031558+03:00",
-      "ended": null,
-      "started": "2027-01-01T02:02:16.954434+03:00",
-      "updated": "2027-01-01T02:02:16.954434+03:00"
-    }
-  },
-  {
-    "advertId": 26718603,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "search",
-            "value": 52000
-          }
-        ],
-        "nmId": 198156472,
-        "subject": {
-          "id": 372,
-          "name": "сыворотки"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "198156472 поиск",
-      "paymentType": "cpm",
-      "placements": [
-        "search"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-07-03T16:27:38.086752+03:00",
-      "ended": null,
-      "started": "2026-10-01T10:48:33.637466+03:00",
-      "updated": "2026-11-28T22:42:05.034991+03:00"
-    }
-  },
-  {
-    "advertId": 25767343,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 12000
-          }
-        ],
-        "nmId": 212883090,
-        "subject": {
-          "id": 359,
-          "name": "лосьоны"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "212883090 полки",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 9,
-    "timestamps": {
-      "created": "2025-05-25T00:01:06.933106+03:00",
-      "ended": null,
-      "started": "2026-11-21T01:09:50.490774+03:00",
-      "updated": "2026-11-21T01:09:50.490774+03:00"
-    }
-  },
-  {
     "advertId": 42446127,
     "currency": "RUB",
     "nms": [
@@ -5189,6 +2957,42 @@
     }
   },
   {
+    "advertId": 27321308,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12000
+          }
+        ],
+        "nmId": 205054338,
+        "subject": {
+          "id": 366,
+          "name": "тоники"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "205054338 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 11,
+    "timestamps": {
+      "created": "2025-07-28T16:22:17.566083+03:00",
+      "ended": null,
+      "started": "2026-11-30T10:56:56.031221+03:00",
+      "updated": "2027-01-01T18:03:08.709492+03:00"
+    }
+  },
+  {
     "advertId": 26734064,
     "currency": "RUB",
     "nms": [
@@ -5294,6 +3098,42 @@
       "ended": null,
       "started": null,
       "updated": "2026-07-30T10:01:00.837591+03:00"
+    }
+  },
+  {
+    "advertId": 26517661,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12000
+          }
+        ],
+        "nmId": 151132052,
+        "subject": {
+          "id": 348,
+          "name": "тональные кремы"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "151132052 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 11,
+    "timestamps": {
+      "created": "2025-06-25T17:15:12.243409+03:00",
+      "ended": null,
+      "started": "2026-12-21T20:53:28.891539+03:00",
+      "updated": "2027-01-02T00:36:04.447117+03:00"
     }
   },
   {
@@ -6590,6 +4430,42 @@
       "ended": null,
       "started": "2025-01-21T16:00:06.001787+03:00",
       "updated": "2026-07-30T10:37:57.080569+03:00"
+    }
+  },
+  {
+    "advertId": 26718743,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "search",
+            "value": 100000
+          }
+        ],
+        "nmId": 205054338,
+        "subject": {
+          "id": 366,
+          "name": "тоники"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "205054338 поиск",
+      "paymentType": "cpm",
+      "placements": [
+        "search"
+      ]
+    },
+    "status": 11,
+    "timestamps": {
+      "created": "2025-07-03T16:31:40.372204+03:00",
+      "ended": null,
+      "started": "2026-11-26T12:01:23.290465+03:00",
+      "updated": "2027-01-01T18:03:07.988779+03:00"
     }
   },
   {
@@ -8102,42 +5978,6 @@
       "ended": null,
       "started": "2025-04-24T14:15:59.343497+03:00",
       "updated": "2026-02-24T13:41:45.69036+03:00"
-    }
-  },
-  {
-    "advertId": 42728291,
-    "currency": "RUB",
-    "nms": [
-      {
-        "bids": [
-          {
-            "type": "combined",
-            "value": 8000
-          }
-        ],
-        "nmId": 214977901,
-        "subject": {
-          "id": 1526,
-          "name": "маски тканевые косметические"
-        }
-      }
-    ],
-    "restrictions": {
-      "canChangeNms": true
-    },
-    "settings": {
-      "name": "214977901 ★ Маска тканевая косметическая",
-      "paymentType": "cpm",
-      "placements": [
-        "combined"
-      ]
-    },
-    "status": 11,
-    "timestamps": {
-      "created": "2026-12-12T00:12:31.570527+03:00",
-      "ended": null,
-      "started": "2027-01-01T01:57:31.171493+03:00",
-      "updated": "2027-01-01T01:59:15.983423+03:00"
     }
   },
   {
@@ -11561,6 +9401,42 @@
     }
   },
   {
+    "advertId": 25767326,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12000
+          }
+        ],
+        "nmId": 151132051,
+        "subject": {
+          "id": 348,
+          "name": "тональные кремы"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "151132051 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 11,
+    "timestamps": {
+      "created": "2025-05-24T23:59:15.714113+03:00",
+      "ended": null,
+      "started": "2026-12-25T22:57:32.344763+03:00",
+      "updated": "2027-01-01T22:30:05.815823+03:00"
+    }
+  },
+  {
     "advertId": 27231288,
     "currency": "RUB",
     "nms": [
@@ -12682,6 +10558,42 @@
     }
   },
   {
+    "advertId": 31529947,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "search",
+            "value": 50000
+          }
+        ],
+        "nmId": 170198337,
+        "subject": {
+          "id": 348,
+          "name": "тональные кремы"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "170198337 поиск",
+      "paymentType": "cpm",
+      "placements": [
+        "search"
+      ]
+    },
+    "status": 11,
+    "timestamps": {
+      "created": "2025-12-10T09:12:08.031558+03:00",
+      "ended": null,
+      "started": "2027-01-01T02:02:16.954434+03:00",
+      "updated": "2027-01-02T02:30:05.435793+03:00"
+    }
+  },
+  {
     "advertId": 41022594,
     "currency": "RUB",
     "nms": [
@@ -12787,6 +10699,2094 @@
       "ended": null,
       "started": "2026-12-05T22:27:36.751034+03:00",
       "updated": "2026-12-06T16:14:06.789169+03:00"
+    }
+  },
+  {
+    "advertId": 28482325,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12000
+          }
+        ],
+        "nmId": 212757456,
+        "subject": {
+          "id": 359,
+          "name": "лосьоны"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "212757456 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-09-09T15:15:47.09365+03:00",
+      "ended": null,
+      "started": "2026-11-21T01:16:34.367563+03:00",
+      "updated": "2026-11-21T01:16:34.367563+03:00"
+    }
+  },
+  {
+    "advertId": 38605347,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "recommendations",
+            "value": 12000
+          }
+        ],
+        "nmId": 255574453,
+        "subject": {
+          "id": 1526,
+          "name": "маски тканевые косметические"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "255574453 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "recommendations"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2026-07-16T11:54:17.031211+03:00",
+      "ended": null,
+      "started": "2026-10-01T03:50:19.883358+03:00",
+      "updated": "2026-10-01T03:50:19.883358+03:00"
+    }
+  },
+  {
+    "advertId": 26718628,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "search",
+            "value": 55000
+          }
+        ],
+        "nmId": 198147185,
+        "subject": {
+          "id": 372,
+          "name": "сыворотки"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "198147185 поиск",
+      "paymentType": "cpm",
+      "placements": [
+        "search"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-07-03T16:28:16.205978+03:00",
+      "ended": null,
+      "started": "2026-09-28T04:06:50.723839+03:00",
+      "updated": "2026-11-28T22:42:05.050476+03:00"
+    }
+  },
+  {
+    "advertId": 22387881,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12000
+          }
+        ],
+        "nmId": 151313163,
+        "subject": {
+          "id": 361,
+          "name": "скрабы"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "151313163 Полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-01-02T13:55:08.859596+03:00",
+      "ended": null,
+      "started": "2027-01-01T01:53:56.183344+03:00",
+      "updated": "2027-01-01T01:53:56.183344+03:00"
+    }
+  },
+  {
+    "advertId": 25891370,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12400
+          }
+        ],
+        "nmId": 226115248,
+        "subject": {
+          "id": 4775,
+          "name": "маски гидрогелевые"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "226115248 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-05-29T23:12:24.27347+03:00",
+      "ended": null,
+      "started": "2026-12-26T01:54:11.388874+03:00",
+      "updated": "2026-12-26T01:54:11.388874+03:00"
+    }
+  },
+  {
+    "advertId": 34167047,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "recommendations",
+            "value": 11300
+          }
+        ],
+        "nmId": 212889028,
+        "subject": {
+          "id": 353,
+          "name": "корректоры"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "212889028 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "recommendations"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2026-02-18T16:50:22.319363+03:00",
+      "ended": null,
+      "started": "2026-10-11T04:08:08.271971+03:00",
+      "updated": "2026-10-11T04:08:08.271971+03:00"
+    }
+  },
+  {
+    "advertId": 40602955,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "recommendations",
+            "value": 15000
+          }
+        ],
+        "nmId": 207476777,
+        "subject": {
+          "id": 361,
+          "name": "скрабы"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "207476777 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "recommendations"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2026-10-01T11:43:18.649698+03:00",
+      "ended": null,
+      "started": "2026-12-21T21:16:47.15788+03:00",
+      "updated": "2026-12-21T21:16:47.15788+03:00"
+    }
+  },
+  {
+    "advertId": 30045393,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "recommendations",
+            "value": 15000
+          }
+        ],
+        "nmId": 207476309,
+        "subject": {
+          "id": 358,
+          "name": "шампуни"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "207476309 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "recommendations"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-11-05T15:52:12.101467+03:00",
+      "ended": null,
+      "started": "2026-12-05T00:19:46.209203+03:00",
+      "updated": "2026-12-05T00:19:46.209203+03:00"
+    }
+  },
+  {
+    "advertId": 25911259,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "search",
+            "value": 51000
+          }
+        ],
+        "nmId": 419630142,
+        "subject": {
+          "id": 372,
+          "name": "сыворотки"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "419630142 поиск",
+      "paymentType": "cpm",
+      "placements": [
+        "search"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-05-30T16:43:27.304734+03:00",
+      "ended": null,
+      "started": "2026-10-01T11:10:13.826008+03:00",
+      "updated": "2026-10-01T11:10:13.826008+03:00"
+    }
+  },
+  {
+    "advertId": 26718562,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "search",
+            "value": 52000
+          }
+        ],
+        "nmId": 198156698,
+        "subject": {
+          "id": 1963,
+          "name": "гидрофильные масла"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "198156698 поиск",
+      "paymentType": "cpm",
+      "placements": [
+        "search"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-07-03T16:26:27.504283+03:00",
+      "ended": null,
+      "started": "2026-10-01T03:54:16.844411+03:00",
+      "updated": "2026-11-28T22:42:05.096537+03:00"
+    }
+  },
+  {
+    "advertId": 33986232,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "recommendations",
+            "value": 10500
+          }
+        ],
+        "nmId": 226115141,
+        "subject": {
+          "id": 4775,
+          "name": "маски гидрогелевые"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "226115141 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "recommendations"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2026-02-13T14:42:11.129728+03:00",
+      "ended": null,
+      "started": "2026-12-02T23:21:50.753889+03:00",
+      "updated": "2026-12-02T23:21:50.753889+03:00"
+    }
+  },
+  {
+    "advertId": 22388024,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12000
+          }
+        ],
+        "nmId": 204258828,
+        "subject": {
+          "id": 367,
+          "name": "пенки"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "204258828 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-01-02T14:05:59.302314+03:00",
+      "ended": null,
+      "started": "2026-12-29T00:20:53.878078+03:00",
+      "updated": "2026-12-29T00:20:53.878078+03:00"
+    }
+  },
+  {
+    "advertId": 30045435,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "search",
+            "value": 52000
+          }
+        ],
+        "nmId": 207476309,
+        "subject": {
+          "id": 358,
+          "name": "шампуни"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "207476309 поиск",
+      "paymentType": "cpm",
+      "placements": [
+        "search"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-11-05T15:53:18.23746+03:00",
+      "ended": null,
+      "started": "2026-12-05T00:19:48.963655+03:00",
+      "updated": "2026-12-05T22:17:53.024348+03:00"
+    }
+  },
+  {
+    "advertId": 22387845,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "search",
+            "value": 50000
+          }
+        ],
+        "nmId": 151313163,
+        "subject": {
+          "id": 361,
+          "name": "скрабы"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "151313163 Поиск",
+      "paymentType": "cpm",
+      "placements": [
+        "search"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-01-02T13:52:06.39656+03:00",
+      "ended": null,
+      "started": "2026-12-01T00:14:26.192493+03:00",
+      "updated": "2026-12-15T10:18:54.357326+03:00"
+    }
+  },
+  {
+    "advertId": 25888373,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12000
+          }
+        ],
+        "nmId": 170198337,
+        "subject": {
+          "id": 348,
+          "name": "тональные кремы"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "170198337 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-05-29T19:13:33.961985+03:00",
+      "ended": null,
+      "started": "2026-12-26T01:54:10.055031+03:00",
+      "updated": "2026-12-30T09:58:06.557389+03:00"
+    }
+  },
+  {
+    "advertId": 25767341,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12000
+          }
+        ],
+        "nmId": 212760119,
+        "subject": {
+          "id": 359,
+          "name": "лосьоны"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "212760119 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-05-25T00:00:59.521213+03:00",
+      "ended": null,
+      "started": "2026-11-21T01:52:56.057973+03:00",
+      "updated": "2026-11-21T01:52:56.057973+03:00"
+    }
+  },
+  {
+    "advertId": 27141280,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 16000
+          }
+        ],
+        "nmId": 168956391,
+        "subject": {
+          "id": 372,
+          "name": "сыворотки"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "168956391 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-07-21T14:45:36.835935+03:00",
+      "ended": null,
+      "started": "2026-09-28T03:53:40.718822+03:00",
+      "updated": "2026-12-09T18:00:44.33434+03:00"
+    }
+  },
+  {
+    "advertId": 27321062,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12000
+          }
+        ],
+        "nmId": 198156698,
+        "subject": {
+          "id": 1963,
+          "name": "гидрофильные масла"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "198156698 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-07-28T16:15:01.009589+03:00",
+      "ended": null,
+      "started": "2026-10-01T03:54:20.629651+03:00",
+      "updated": "2026-10-01T03:54:20.629651+03:00"
+    }
+  },
+  {
+    "advertId": 27317403,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 16500
+          }
+        ],
+        "nmId": 198156472,
+        "subject": {
+          "id": 372,
+          "name": "сыворотки"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "198156472 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-07-28T14:43:07.522058+03:00",
+      "ended": null,
+      "started": "2026-11-30T22:37:37.367074+03:00",
+      "updated": "2026-11-30T22:37:37.367074+03:00"
+    }
+  },
+  {
+    "advertId": 25891362,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 15200
+          }
+        ],
+        "nmId": 207483780,
+        "subject": {
+          "id": 357,
+          "name": "кремы"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "207483780 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-05-29T23:11:41.125891+03:00",
+      "ended": null,
+      "started": "2027-01-01T01:57:07.929883+03:00",
+      "updated": "2027-01-01T01:57:07.929883+03:00"
+    }
+  },
+  {
+    "advertId": 22502184,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "search",
+            "value": 64800
+          }
+        ],
+        "nmId": 207469760,
+        "subject": {
+          "id": 357,
+          "name": "кремы"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "207469760 поиск",
+      "paymentType": "cpm",
+      "placements": [
+        "search"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-01-10T15:29:37.679217+03:00",
+      "ended": null,
+      "started": "2026-10-11T04:03:10.609876+03:00",
+      "updated": "2026-11-28T22:42:05.046226+03:00"
+    }
+  },
+  {
+    "advertId": 34167026,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "recommendations",
+            "value": 11300
+          }
+        ],
+        "nmId": 212889027,
+        "subject": {
+          "id": 353,
+          "name": "корректоры"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "212889027 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "recommendations"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2026-02-18T16:49:49.58926+03:00",
+      "ended": null,
+      "started": "2026-10-11T04:08:19.000064+03:00",
+      "updated": "2026-10-11T04:08:19.000064+03:00"
+    }
+  },
+  {
+    "advertId": 42446037,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12000
+          }
+        ],
+        "nmId": 868575374,
+        "subject": {
+          "id": 367,
+          "name": "пенки"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "868575374 ★ Пенка",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2026-12-02T23:16:19.915995+03:00",
+      "ended": null,
+      "started": "2026-12-02T23:16:19.986477+03:00",
+      "updated": "2026-12-02T23:16:19.986477+03:00"
+    }
+  },
+  {
+    "advertId": 35972422,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "search",
+            "value": 60600
+          }
+        ],
+        "nmId": 868575374,
+        "subject": {
+          "id": 367,
+          "name": "пенки"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "868575374 поиск",
+      "paymentType": "cpm",
+      "placements": [
+        "search"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2026-04-20T15:29:30.786394+03:00",
+      "ended": null,
+      "started": "2026-11-30T22:59:49.528052+03:00",
+      "updated": "2026-11-30T22:59:49.528052+03:00"
+    }
+  },
+  {
+    "advertId": 22502179,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "search",
+            "value": 51000
+          }
+        ],
+        "nmId": 207475898,
+        "subject": {
+          "id": 358,
+          "name": "шампуни"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "207475898 поиск",
+      "paymentType": "cpm",
+      "placements": [
+        "search"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-01-10T15:29:24.597551+03:00",
+      "ended": null,
+      "started": "2027-01-01T01:55:25.737051+03:00",
+      "updated": "2027-01-01T01:55:25.737051+03:00"
+    }
+  },
+  {
+    "advertId": 32083299,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "search",
+            "value": 51000
+          }
+        ],
+        "nmId": 212889027,
+        "subject": {
+          "id": 353,
+          "name": "корректоры"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "212889027 поиск",
+      "paymentType": "cpm",
+      "placements": [
+        "search"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-12-22T07:45:18.325074+03:00",
+      "ended": null,
+      "started": "2026-12-13T17:40:56.446717+03:00",
+      "updated": "2026-12-13T17:40:56.446717+03:00"
+    }
+  },
+  {
+    "advertId": 41022695,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 8000
+          }
+        ],
+        "nmId": 214964091,
+        "subject": {
+          "id": 1526,
+          "name": "маски тканевые косметические"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "214964091 ★ Маска тканевая косметическая",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2026-10-15T22:22:47.028023+03:00",
+      "ended": null,
+      "started": "2027-01-02T09:56:09.253188+03:00",
+      "updated": "2027-01-02T09:56:09.253188+03:00"
+    }
+  },
+  {
+    "advertId": 42728291,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 8000
+          }
+        ],
+        "nmId": 214977901,
+        "subject": {
+          "id": 1526,
+          "name": "маски тканевые косметические"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "214977901 ★ Маска тканевая косметическая",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2026-12-12T00:12:31.570527+03:00",
+      "ended": null,
+      "started": "2027-01-01T16:58:11.487354+03:00",
+      "updated": "2027-01-01T16:58:11.487354+03:00"
+    }
+  },
+  {
+    "advertId": 25891358,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12000
+          }
+        ],
+        "nmId": 207796789,
+        "subject": {
+          "id": 348,
+          "name": "тональные кремы"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "207796789 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-05-29T23:11:30.748174+03:00",
+      "ended": null,
+      "started": "2026-11-30T22:56:24.821436+03:00",
+      "updated": "2026-11-30T22:56:24.821436+03:00"
+    }
+  },
+  {
+    "advertId": 36382101,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "recommendations",
+            "value": 12500
+          }
+        ],
+        "nmId": 238415286,
+        "subject": {
+          "id": 357,
+          "name": "кремы"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "238415286 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "recommendations"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2026-05-06T11:03:33.73603+03:00",
+      "ended": null,
+      "started": "2026-09-24T14:29:27.227752+03:00",
+      "updated": "2026-11-15T23:19:15.485812+03:00"
+    }
+  },
+  {
+    "advertId": 27149138,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "search",
+            "value": 71000
+          }
+        ],
+        "nmId": 168956391,
+        "subject": {
+          "id": 372,
+          "name": "сыворотки"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "168956391 поиск",
+      "paymentType": "cpm",
+      "placements": [
+        "search"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-07-21T18:13:25.550605+03:00",
+      "ended": null,
+      "started": "2026-09-28T03:53:37.211341+03:00",
+      "updated": "2026-12-29T09:58:05.856068+03:00"
+    }
+  },
+  {
+    "advertId": 25891398,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12000
+          }
+        ],
+        "nmId": 180992464,
+        "subject": {
+          "id": 3356,
+          "name": "патчи"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "180992464 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-05-29T23:13:54.881936+03:00",
+      "ended": null,
+      "started": "2026-12-13T18:53:39.893577+03:00",
+      "updated": "2026-12-13T18:53:39.893577+03:00"
+    }
+  },
+  {
+    "advertId": 28593924,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "search",
+            "value": 51000
+          }
+        ],
+        "nmId": 207472742,
+        "subject": {
+          "id": 358,
+          "name": "шампуни"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "207472742 поиск",
+      "paymentType": "cpm",
+      "placements": [
+        "search"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-09-12T16:53:51.269968+03:00",
+      "ended": null,
+      "started": "2026-10-29T10:44:02.7444+03:00",
+      "updated": "2026-11-28T22:42:05.084984+03:00"
+    }
+  },
+  {
+    "advertId": 27320236,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 15000
+          }
+        ],
+        "nmId": 198147185,
+        "subject": {
+          "id": 372,
+          "name": "сыворотки"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "198147185 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-07-28T15:53:39.892711+03:00",
+      "ended": null,
+      "started": "2026-12-05T00:07:40.938733+03:00",
+      "updated": "2026-12-05T00:07:40.938733+03:00"
+    }
+  },
+  {
+    "advertId": 22556374,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 11000
+          }
+        ],
+        "nmId": 180711104,
+        "subject": {
+          "id": 3356,
+          "name": "патчи"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "180711104 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-01-13T23:41:14.350101+03:00",
+      "ended": null,
+      "started": "2026-12-26T01:54:10.791009+03:00",
+      "updated": "2026-12-26T01:54:10.791009+03:00"
+    }
+  },
+  {
+    "advertId": 25767297,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "search",
+            "value": 51000
+          }
+        ],
+        "nmId": 207482718,
+        "subject": {
+          "id": 357,
+          "name": "кремы"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "207482718 поиск",
+      "paymentType": "cpm",
+      "placements": [
+        "search"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-05-24T23:55:07.380807+03:00",
+      "ended": null,
+      "started": "2026-12-21T20:46:53.170271+03:00",
+      "updated": "2026-12-22T09:47:08.22923+03:00"
+    }
+  },
+  {
+    "advertId": 29901646,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "recommendations",
+            "value": 12000
+          }
+        ],
+        "nmId": 179611231,
+        "subject": {
+          "id": 3356,
+          "name": "патчи"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "179611231 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "recommendations"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-10-31T15:26:57.665872+03:00",
+      "ended": null,
+      "started": "2026-12-21T20:52:19.102038+03:00",
+      "updated": "2026-12-26T01:54:07.031513+03:00"
+    }
+  },
+  {
+    "advertId": 42349343,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "recommendations",
+            "value": 12000
+          }
+        ],
+        "nmId": 198143251,
+        "subject": {
+          "id": 366,
+          "name": "тоники"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "198143251 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "recommendations"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2026-11-30T10:27:56.110337+03:00",
+      "ended": null,
+      "started": "2026-12-21T21:28:12.517719+03:00",
+      "updated": "2026-12-21T21:28:12.517719+03:00"
+    }
+  },
+  {
+    "advertId": 25891357,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 13000
+          }
+        ],
+        "nmId": 207483179,
+        "subject": {
+          "id": 357,
+          "name": "кремы"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "207483179 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-05-29T23:11:26.819984+03:00",
+      "ended": null,
+      "started": "2026-12-09T16:51:56.716475+03:00",
+      "updated": "2026-12-09T16:51:56.716475+03:00"
+    }
+  },
+  {
+    "advertId": 25891378,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 15000
+          }
+        ],
+        "nmId": 179611304,
+        "subject": {
+          "id": 3356,
+          "name": "патчи"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "179611304 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-05-29T23:13:13.157751+03:00",
+      "ended": null,
+      "started": "2027-01-01T01:55:56.437619+03:00",
+      "updated": "2027-01-01T01:55:56.437619+03:00"
+    }
+  },
+  {
+    "advertId": 36792658,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "recommendations",
+            "value": 10500
+          }
+        ],
+        "nmId": 437242640,
+        "subject": {
+          "id": 357,
+          "name": "кремы"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "437242640 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "recommendations"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2026-05-21T11:06:26.296779+03:00",
+      "ended": null,
+      "started": "2026-11-06T00:04:06.130303+03:00",
+      "updated": "2026-11-06T00:04:06.130303+03:00"
+    }
+  },
+  {
+    "advertId": 25911263,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 15000
+          }
+        ],
+        "nmId": 419630142,
+        "subject": {
+          "id": 372,
+          "name": "сыворотки"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "419630142 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-05-30T16:43:31.711808+03:00",
+      "ended": null,
+      "started": "2026-10-01T11:10:16.204879+03:00",
+      "updated": "2026-10-01T11:10:16.204879+03:00"
+    }
+  },
+  {
+    "advertId": 30497443,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "recommendations",
+            "value": 12000
+          }
+        ],
+        "nmId": 150925322,
+        "subject": {
+          "id": 348,
+          "name": "тональные кремы"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "150925322 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "recommendations"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-11-17T09:51:15.271829+03:00",
+      "ended": null,
+      "started": "2026-12-12T00:10:43.082641+03:00",
+      "updated": "2026-12-12T00:10:43.082641+03:00"
+    }
+  },
+  {
+    "advertId": 34120611,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "recommendations",
+            "value": 10000
+          }
+        ],
+        "nmId": 212885914,
+        "subject": {
+          "id": 372,
+          "name": "сыворотки"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "212885914 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "recommendations"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2026-02-17T14:45:56.715384+03:00",
+      "ended": null,
+      "started": "2026-12-12T00:10:06.960233+03:00",
+      "updated": "2026-12-12T00:10:06.960233+03:00"
+    }
+  },
+  {
+    "advertId": 22497508,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12000
+          }
+        ],
+        "nmId": 207472742,
+        "subject": {
+          "id": 358,
+          "name": "шампуни"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "207472742 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-01-10T13:13:47.089799+03:00",
+      "ended": null,
+      "started": "2026-09-28T03:59:08.343419+03:00",
+      "updated": "2026-09-28T03:59:08.343419+03:00"
+    }
+  },
+  {
+    "advertId": 25767296,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 13000
+          }
+        ],
+        "nmId": 207482718,
+        "subject": {
+          "id": 357,
+          "name": "кремы"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "207482718 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-05-24T23:54:54.036638+03:00",
+      "ended": null,
+      "started": "2026-09-29T20:02:23.921627+03:00",
+      "updated": "2026-12-09T16:48:35.521844+03:00"
+    }
+  },
+  {
+    "advertId": 22502183,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12500
+          }
+        ],
+        "nmId": 207469760,
+        "subject": {
+          "id": 357,
+          "name": "кремы"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "207469760 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-01-10T15:29:36.789509+03:00",
+      "ended": null,
+      "started": "2026-09-28T04:05:54.432903+03:00",
+      "updated": "2026-09-28T04:05:54.432903+03:00"
+    }
+  },
+  {
+    "advertId": 25891368,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 15000
+          }
+        ],
+        "nmId": 226114935,
+        "subject": {
+          "id": 4775,
+          "name": "маски гидрогелевые"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "226114935 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-05-29T23:12:19.715925+03:00",
+      "ended": null,
+      "started": "2026-12-28T01:04:06.471145+03:00",
+      "updated": "2026-12-28T01:04:06.471145+03:00"
+    }
+  },
+  {
+    "advertId": 42339608,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12000
+          }
+        ],
+        "nmId": 868700077,
+        "subject": {
+          "id": 372,
+          "name": "сыворотки"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "868700077 ★ Сыворотка",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2026-11-29T20:21:56.331676+03:00",
+      "ended": null,
+      "started": "2026-11-29T20:21:56.399625+03:00",
+      "updated": "2026-11-29T20:21:56.399625+03:00"
+    }
+  },
+  {
+    "advertId": 22502178,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12000
+          }
+        ],
+        "nmId": 207475898,
+        "subject": {
+          "id": 358,
+          "name": "шампуни"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "207475898 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-01-10T15:29:23.809321+03:00",
+      "ended": null,
+      "started": "2026-12-02T23:18:00.384666+03:00",
+      "updated": "2026-12-02T23:18:00.384666+03:00"
+    }
+  },
+  {
+    "advertId": 25891392,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12000
+          }
+        ],
+        "nmId": 180988755,
+        "subject": {
+          "id": 3356,
+          "name": "патчи"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "180988755 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-05-29T23:13:45.797132+03:00",
+      "ended": null,
+      "started": "2026-12-26T03:28:10.768027+03:00",
+      "updated": "2026-12-26T03:28:10.768027+03:00"
+    }
+  },
+  {
+    "advertId": 42349302,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "search",
+            "value": 65200
+          }
+        ],
+        "nmId": 198143251,
+        "subject": {
+          "id": 366,
+          "name": "тоники"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "198143251 поиск",
+      "paymentType": "cpm",
+      "placements": [
+        "search"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2026-11-30T10:26:54.684364+03:00",
+      "ended": null,
+      "started": "2026-11-30T10:26:54.859311+03:00",
+      "updated": "2026-11-30T10:27:20.433153+03:00"
+    }
+  },
+  {
+    "advertId": 29896293,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "search",
+            "value": 35000
+          }
+        ],
+        "nmId": 179611231,
+        "subject": {
+          "id": 3356,
+          "name": "патчи"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "179611231 поиск",
+      "paymentType": "cpm",
+      "placements": [
+        "search"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-10-31T13:43:51.26205+03:00",
+      "ended": null,
+      "started": "2026-12-26T03:28:35.206483+03:00",
+      "updated": "2027-01-01T19:56:08.110578+03:00"
+    }
+  },
+  {
+    "advertId": 34435608,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "recommendations",
+            "value": 11000
+          }
+        ],
+        "nmId": 214311963,
+        "subject": {
+          "id": 372,
+          "name": "сыворотки"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "214311963 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "recommendations"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2026-02-25T13:40:37.439948+03:00",
+      "ended": null,
+      "started": "2026-12-29T00:16:45.390725+03:00",
+      "updated": "2026-12-29T00:16:45.390725+03:00"
+    }
+  },
+  {
+    "advertId": 34435257,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "recommendations",
+            "value": 11000
+          }
+        ],
+        "nmId": 214312149,
+        "subject": {
+          "id": 360,
+          "name": "маски косметические"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "214312149 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "recommendations"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2026-02-25T13:33:11.848115+03:00",
+      "ended": null,
+      "started": "2026-12-01T23:44:59.819437+03:00",
+      "updated": "2026-12-01T23:44:59.819437+03:00"
+    }
+  },
+  {
+    "advertId": 35619101,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "search",
+            "value": 51000
+          }
+        ],
+        "nmId": 868700077,
+        "subject": {
+          "id": 372,
+          "name": "сыворотки"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "868700077 поиск",
+      "paymentType": "cpm",
+      "placements": [
+        "search"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2026-04-07T22:19:52.375145+03:00",
+      "ended": null,
+      "started": "2026-11-29T20:21:41.842275+03:00",
+      "updated": "2026-11-29T20:21:41.842275+03:00"
+    }
+  },
+  {
+    "advertId": 26718603,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "search",
+            "value": 52000
+          }
+        ],
+        "nmId": 198156472,
+        "subject": {
+          "id": 372,
+          "name": "сыворотки"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "198156472 поиск",
+      "paymentType": "cpm",
+      "placements": [
+        "search"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-07-03T16:27:38.086752+03:00",
+      "ended": null,
+      "started": "2026-10-01T10:48:33.637466+03:00",
+      "updated": "2026-11-28T22:42:05.034991+03:00"
+    }
+  },
+  {
+    "advertId": 25767343,
+    "currency": "RUB",
+    "nms": [
+      {
+        "bids": [
+          {
+            "type": "combined",
+            "value": 12000
+          }
+        ],
+        "nmId": 212883090,
+        "subject": {
+          "id": 359,
+          "name": "лосьоны"
+        }
+      }
+    ],
+    "restrictions": {
+      "canChangeNms": true
+    },
+    "settings": {
+      "name": "212883090 полки",
+      "paymentType": "cpm",
+      "placements": [
+        "combined"
+      ]
+    },
+    "status": 9,
+    "timestamps": {
+      "created": "2025-05-25T00:01:06.933106+03:00",
+      "ended": null,
+      "started": "2026-11-21T01:09:50.490774+03:00",
+      "updated": "2026-11-21T01:09:50.490774+03:00"
     }
   }
 ]
